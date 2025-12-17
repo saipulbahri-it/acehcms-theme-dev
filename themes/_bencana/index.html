@@ -342,31 +342,32 @@
     </header>
     <main role="main">
       <div class="container-fluid">
-         <div class="row">
+         <div class="row d-none">
           <div class="col-md-12 px-20 ceudah-banner">
+            <div class="mb-4 d-none">
+        		<div class="w-100"> <img src="/media/2025.12/laporan_lokasi_terdampak1.png" class="w-100"></div>
+    		</div>
             <cms:render>return generate_banner()</cms:render>
           </div>
         </div>
         <div class="row">
-          <div class="col-md-8 pr-md-4">
-            <div class="row mb-4">
-              <div
-                id="tableauViz"
-                src="https://public.tableau.com/views/PerkembanganBanjirProvinsiAceh/Story1?:showVizHome=no&amp;:embed=true"
-                hide-tabs=""
-                style="width: 100%; display: flex; justify-content: center; align-items: center; margin: 20px 0;"
-              >
-                <iframe
-                  title="Data Visualization: Perkembangan Banjir Provinsi Aceh: Story 1"
-                  allowtransparency="true"
-                  allowfullscreen="true"
-                  id="tableauViz"
-                  name="tableauViz"
-                  src="https://public.tableau.com/views/PerkembanganBanjirProvinsiAceh/Story1?%3Aembed=y&amp;%3AapiID=embhost1&amp;%3AshowVizHome=n&amp;%3AapiInternalVersion=1.162.0&amp;%3AapiExternalVersion=0.0.0&amp;navType=0&amp;navSrc=Opt&amp;%3AdisableUrlActionsPopups=n&amp;%3Atabs=n&amp;%3Atoolbar=bottom&amp;%3Adevice=default&amp;mobile=n&amp;%3AhideEditButton=n&amp;%3AhideEditInDesktopButton=n&amp;%3AsuppressDefaultEditBehavior=n&amp;%3Ajsdebug=n"
-                  style="margin: 0px; padding: 0px; border: none; position: relative; height: 1227px; width: 820px;"
-                ></iframe>
-              </div>
-            </div>
+         <div class="col-md-9 pr-md-3" id="list-dashboard"> 
+             <div class="row mb-4">
+          <div style="width: 100%; display: flex; justify-content: center; align-items: center; margin: 20px 0;">
+            <iframe
+              title="INFORMASI BENCANA HIDROMETEOROLOGI KABUPATEN/KOTA DI PROVINSI ACEH 2025"
+              allowtransparency="true"
+              allowfullscreen="true"
+              src="https://lookerstudio.google.com/embed/reporting/b5c5b744-259f-40a0-be9c-17ed105d7b65/page/TlJ0C "
+              style="margin: 0; padding: 0; border: none; position: relative; height: 1260px; width: 90%;"
+            ></iframe>
+          </div>
+        </div>
+             <div class="row mb-4">
+          <div style="width: 100%; display: flex; justify-content: center; align-items: center; margin: 20px 0;">
+            <div class='tableauPlaceholder' id='viz1765772246426' style='position: relative'><noscript><a href='#'><img alt='Story 1 ' src='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Pe&#47;PerkembanganBanjirProvinsiAceh&#47;Story1&#47;1_rss.png' style='border: none' /></a></noscript><object class='tableauViz'  style='display:none;'><param name='host_url' value='https%3A%2F%2Fpublic.tableau.com%2F' /> <param name='embed_code_version' value='3' /> <param name='site_root' value='' /><param name='name' value='PerkembanganBanjirProvinsiAceh&#47;Story1' /><param name='tabs' value='no' /><param name='toolbar' value='yes' /><param name='static_image' value='https:&#47;&#47;public.tableau.com&#47;static&#47;images&#47;Pe&#47;PerkembanganBanjirProvinsiAceh&#47;Story1&#47;1.png' /> <param name='animate_transition' value='yes' /><param name='display_static_image' value='yes' /><param name='display_spinner' value='yes' /><param name='display_overlay' value='yes' /><param name='display_count' value='yes' /><param name='language' value='en-US' /></object></div>                <script type='text/javascript'>                    var divElement = document.getElementById('viz1765772246426');                    var vizElement = divElement.getElementsByTagName('object')[0];                    vizElement.style.width='820px';vizElement.style.height='1227px';                    var scriptElement = document.createElement('script');                    scriptElement.src = 'https://public.tableau.com/javascripts/api/viz_v1.js';                    vizElement.parentNode.insertBefore(scriptElement, vizElement);                </script>
+          </div>
+        </div>
             <div class="row">
               <div class="col-md-6">
                 <cms:widgets name="widget_home_kiri_atas"></cms:widgets>
@@ -383,7 +384,7 @@
               </div>
             </div>
           </div>
-          <div class="col-md-4">
+          <div class="col-md-3">
             <cms:widgets name="widget_sidebar_home"></cms:widgets>
           </div>
         </div>
@@ -479,5 +480,6 @@
           }
       }
     </script>
+
   </body>
 </html>
