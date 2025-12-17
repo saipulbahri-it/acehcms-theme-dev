@@ -1,0 +1,4481 @@
+/* Button Styles
+------------------------------------*/
+/* General Button Styles */
+.btn {
+    position: relative;
+    -webkit-transition: .2s ease;
+    -o-transition: .2s ease;
+    transition: .2s ease;
+    cursor: pointer;
+}
+
+.btn:focus, .btn:active:focus, .btn.active:focus {
+    outline: 0 none;
+    -webkit-box-shadow: none;
+    box-shadow: none;
+}
+
+/* Button Content
+------------------------------------*/
+.rf-btn-content {
+    white-space: normal;
+}
+
+/* Buttons Only Icon (O)
+------------------------------------*/
+.rf-btn-only-icon {
+    position: relative;
+}
+
+.rf-btn-only-icon i {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    -webkit-transform: translateX(-50%) translateY(-50%);
+    -ms-transform: translateX(-50%) translateY(-50%);
+    transform: translateX(-50%) translateY(-50%);
+}
+
+/* Button Sizes
+------------------------------------*/
+/* Extra Small */
+.btn-xs {
+    line-height: 1.4;
+    padding: 0.14286rem 0.5rem;
+    font-size: 0.78571rem;
+}
+
+/* Medium */
+.btn-md {
+    line-height: 1.4;
+    padding: 0.57143rem 1.42857rem;
+    font-size: 1.07143rem;
+}
+
+/* Extra Large */
+.btn-xl {
+    line-height: 1.4;
+    padding: 0.92857rem 1.85714rem;
+    font-size: 1.28571rem;
+}
+
+/* Extramly Large */
+.btn-xxl {
+    line-height: 1.4;
+    padding: 1.07143rem 2.14286rem;
+    font-size: 1.5rem;
+}
+
+/* Button Types
+------------------------------------*/
+/* Inset Buttons */
+.rf-btn-inset {
+    position: relative;
+}
+
+.rf-btn-inset::before {
+    position: absolute;
+    top: 0.14286rem;
+    right: 0.14286rem;
+    bottom: 0.14286rem;
+    left: 0.14286rem;
+    content: "";
+    border: solid 1px #fff;
+    border-radius: 1px;
+}
+
+.rf-btn-inset--rounded::before {
+    border-radius: 50px;
+}
+
+/* 3d Buttons */
+.rf-btn-3d {
+    border-bottom: solid 3px rgba(0, 0, 0, 0.2);
+}
+
+.rf-btn-3d:hover {
+    border-bottom-color: rgba(0, 0, 0, 0.3);
+}
+
+/* Skew Button */
+.rf-btn-skew {
+    -webkit-transform: skewX(-20deg);
+    -ms-transform: skewX(-20deg);
+    transform: skewX(-20deg);
+}
+
+.rf-btn-skew__inner {
+    -webkit-transform: skewX(20deg);
+    -ms-transform: skewX(20deg);
+    transform: skewX(20deg);
+    display: block;
+}
+
+/* Button Hovers
+------------------------------------*/
+[class*="u-btn-hover"] {
+    z-index: 1;
+}
+
+[class*="u-btn-hover"]:hover {
+    text-decoration: none;
+}
+
+[class*="u-btn-hover"]:focus {
+    text-decoration: none;
+}
+
+[class*="u-btn-hover"]::after {
+    position: absolute;
+    content: "";
+    z-index: -1;
+    -webkit-transition: all .3s;
+    -o-transition: all .3s;
+    transition: all .3s;
+}
+
+/* Hover v1-1 */
+.rf-btn-hover-v1-1::after {
+    top: 0;
+    left: 0;
+    height: 0;
+    width: 100%;
+}
+
+.rf-btn-hover-v1-1:hover::after {
+    height: 100%;
+}
+
+/* Hover v1-2 */
+.rf-btn-hover-v1-2::after {
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 100%;
+}
+
+.rf-btn-hover-v1-2:hover::after {
+    width: 100%;
+}
+
+/* Hover v1-3 */
+.rf-btn-hover-v1-3::after {
+    bottom: 0;
+    left: 0;
+    height: 0;
+    width: 100%;
+}
+
+.rf-btn-hover-v1-3:hover::after {
+    height: 100%;
+}
+
+/* Hover v1-4 */
+.rf-btn-hover-v1-4::after {
+    top: 0;
+    left: 0;
+    width: 0;
+    height: 100%;
+}
+
+.rf-btn-hover-v1-4:hover::after {
+    width: 100%;
+}
+
+/* Hover v2-1 */
+.rf-btn-hover-v2-1::after {
+    top: 0;
+    right: 0;
+    width: 0;
+    height: 100%;
+}
+
+.rf-btn-hover-v2-1:hover::after {
+    left: 0;
+    width: 100%;
+}
+
+/* Hover v2-2 */
+.rf-btn-hover-v2-2::after {
+    left: 0;
+    bottom: 0;
+    height: 0;
+    width: 100%;
+}
+
+.rf-btn-hover-v2-2:hover::after {
+    top: 0;
+    height: 100%;
+}
+
+/* Button Primary */
+.rf-btn-primary {
+    color: #fff;
+    background-color: #72c02c;
+}
+
+.rf-btn-primary:hover, .rf-btn-primary.active {
+    border-color: #8cd54a;
+    background-color: #8cd54a;
+}
+
+.rf-btn-primary:hover, .rf-btn-primary:focus, .rf-btn-primary.active {
+    color: #fff;
+}
+
+.rf-btn-primary.g-btn-hover-reset:hover, .rf-btn-primary.g-btn-hover-reset.active {
+    background-color: #72c02c;
+    border-color: #72c02c;
+}
+
+.rf-btn-primary.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-primary.rf-btn-hover-v1-1::after, .rf-btn-primary.rf-btn-hover-v1-1:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-primary.rf-btn-hover-v1-1:hover {
+    background-color: #72c02c;
+    overflow: hidden;
+}
+
+.rf-btn-primary.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-primary.rf-btn-hover-v1-2::after, .rf-btn-primary.rf-btn-hover-v1-2:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-primary.rf-btn-hover-v1-2:hover {
+    background-color: #72c02c;
+    overflow: hidden;
+}
+
+.rf-btn-primary.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-primary.rf-btn-hover-v1-3::after, .rf-btn-primary.rf-btn-hover-v1-3:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-primary.rf-btn-hover-v1-3:hover {
+    background-color: #72c02c;
+    overflow: hidden;
+}
+
+.rf-btn-primary.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-primary.rf-btn-hover-v1-4::after, .rf-btn-primary.rf-btn-hover-v1-4:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-primary.rf-btn-hover-v1-4:hover {
+    background-color: #72c02c;
+    overflow: hidden;
+}
+
+.rf-btn-primary.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-primary.rf-btn-hover-v2-1::after, .rf-btn-primary.rf-btn-hover-v2-1:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-primary.rf-btn-hover-v2-1:hover {
+    background-color: #72c02c;
+    overflow: hidden;
+}
+
+.rf-btn-primary.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-primary.rf-btn-hover-v2-2::after, .rf-btn-primary.rf-btn-hover-v2-2:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-primary.rf-btn-hover-v2-2:hover {
+    background-color: #72c02c;
+    overflow: hidden;
+}
+
+/* Button White */
+.rf-btn-white {
+    color: #555;
+    background-color: #fff;
+}
+
+.rf-btn-white:hover, .rf-btn-white.active {
+    border-color: white;
+    background-color: white;
+}
+
+.rf-btn-white:hover, .rf-btn-white:focus, .rf-btn-white.active {
+    color: #555;
+}
+
+.rf-btn-white.g-btn-hover-reset:hover, .rf-btn-white.g-btn-hover-reset.active {
+    background-color: #fff;
+    border-color: #fff;
+}
+
+.rf-btn-white.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-white.rf-btn-hover-v1-1::after, .rf-btn-white.rf-btn-hover-v1-1:hover::after {
+    background-color: white;
+}
+
+.rf-btn-white.rf-btn-hover-v1-1:hover {
+    background-color: #fff;
+    overflow: hidden;
+}
+
+.rf-btn-white.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-white.rf-btn-hover-v1-2::after, .rf-btn-white.rf-btn-hover-v1-2:hover::after {
+    background-color: white;
+}
+
+.rf-btn-white.rf-btn-hover-v1-2:hover {
+    background-color: #fff;
+    overflow: hidden;
+}
+
+.rf-btn-white.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-white.rf-btn-hover-v1-3::after, .rf-btn-white.rf-btn-hover-v1-3:hover::after {
+    background-color: white;
+}
+
+.rf-btn-white.rf-btn-hover-v1-3:hover {
+    background-color: #fff;
+    overflow: hidden;
+}
+
+.rf-btn-white.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-white.rf-btn-hover-v1-4::after, .rf-btn-white.rf-btn-hover-v1-4:hover::after {
+    background-color: white;
+}
+
+.rf-btn-white.rf-btn-hover-v1-4:hover {
+    background-color: #fff;
+    overflow: hidden;
+}
+
+.rf-btn-white.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-white.rf-btn-hover-v2-1::after, .rf-btn-white.rf-btn-hover-v2-1:hover::after {
+    background-color: white;
+}
+
+.rf-btn-white.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-white.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-white.rf-btn-hover-v2-2::after, .rf-btn-white.rf-btn-hover-v2-2:hover::after {
+    background-color: white;
+}
+
+.rf-btn-white.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Button Black */
+.rf-btn-black {
+    color: #fff;
+    background-color: #000;
+}
+
+.rf-btn-black:hover, .rf-btn-black.active {
+    border-color: #1a1a1a;
+    background-color: #1a1a1a;
+}
+
+.rf-btn-black:hover, .rf-btn-black:focus, .rf-btn-black.active {
+    color: #fff;
+}
+
+.rf-btn-black.g-btn-hover-reset:hover, .rf-btn-black.g-btn-hover-reset.active {
+    background-color: #000;
+    border-color: #000;
+}
+
+.rf-btn-black.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-black.rf-btn-hover-v1-1::after, .rf-btn-black.rf-btn-hover-v1-1:hover::after {
+    background-color: #0d0d0d;
+}
+
+.rf-btn-black.rf-btn-hover-v1-1:hover {
+    background-color: #000;
+    overflow: hidden;
+}
+
+.rf-btn-black.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-black.rf-btn-hover-v1-2::after, .rf-btn-black.rf-btn-hover-v1-2:hover::after {
+    background-color: #0d0d0d;
+}
+
+.rf-btn-black.rf-btn-hover-v1-2:hover {
+    background-color: #000;
+    overflow: hidden;
+}
+
+.rf-btn-black.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-black.rf-btn-hover-v1-3::after, .rf-btn-black.rf-btn-hover-v1-3:hover::after {
+    background-color: #0d0d0d;
+}
+
+.rf-btn-black.rf-btn-hover-v1-3:hover {
+    background-color: #000;
+    overflow: hidden;
+}
+
+.rf-btn-black.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-black.rf-btn-hover-v1-4::after, .rf-btn-black.rf-btn-hover-v1-4:hover::after {
+    background-color: #0d0d0d;
+}
+
+.rf-btn-black.rf-btn-hover-v1-4:hover {
+    background-color: #000;
+    overflow: hidden;
+}
+
+.rf-btn-black.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-black.rf-btn-hover-v2-1::after, .rf-btn-black.rf-btn-hover-v2-1:hover::after {
+    background-color: #0d0d0d;
+}
+
+.rf-btn-black.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-black.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-black.rf-btn-hover-v2-2::after, .rf-btn-black.rf-btn-hover-v2-2:hover::after {
+    background-color: #0d0d0d;
+}
+
+.rf-btn-black.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Button Dark Gray */
+.rf-btn-darkgray {
+    color: #fff;
+    background-color: #333;
+}
+
+.rf-btn-darkgray:hover, .rf-btn-darkgray.active {
+    border-color: #4d4d4d;
+    background-color: #4d4d4d;
+}
+
+.rf-btn-darkgray:hover, .rf-btn-darkgray:focus, .rf-btn-darkgray.active {
+    color: #fff;
+}
+
+.rf-btn-darkgray.g-btn-hover-reset:hover, .rf-btn-darkgray.g-btn-hover-reset.active {
+    background-color: #333;
+    border-color: #333;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v1-1::after, .rf-btn-darkgray.rf-btn-hover-v1-1:hover::after {
+    background-color: #404040;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v1-1:hover {
+    background-color: #333;
+    overflow: hidden;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v1-2::after, .rf-btn-darkgray.rf-btn-hover-v1-2:hover::after {
+    background-color: #404040;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v1-2:hover {
+    background-color: #333;
+    overflow: hidden;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v1-3::after, .rf-btn-darkgray.rf-btn-hover-v1-3:hover::after {
+    background-color: #404040;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v1-3:hover {
+    background-color: #333;
+    overflow: hidden;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v1-4::after, .rf-btn-darkgray.rf-btn-hover-v1-4:hover::after {
+    background-color: #404040;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v1-4:hover {
+    background-color: #333;
+    overflow: hidden;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v2-1::after, .rf-btn-darkgray.rf-btn-hover-v2-1:hover::after {
+    background-color: #404040;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v2-1:hover {
+    background-color: #333;
+    overflow: hidden;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v2-2::after, .rf-btn-darkgray.rf-btn-hover-v2-2:hover::after {
+    background-color: #404040;
+}
+
+.rf-btn-darkgray.rf-btn-hover-v2-2:hover {
+    background-color: #333;
+    overflow: hidden;
+}
+
+/* Button Red */
+.rf-btn-red {
+    color: #fff;
+    background-color: #f00;
+}
+
+.rf-btn-red:hover, .rf-btn-red.active {
+    border-color: #ff3333;
+    background-color: #ff3333;
+}
+
+.rf-btn-red:hover, .rf-btn-red:focus, .rf-btn-red.active {
+    color: #fff;
+}
+
+.rf-btn-red.g-btn-hover-reset:hover, .rf-btn-red.g-btn-hover-reset.active {
+    background-color: #f00;
+    border-color: #f00;
+}
+
+.rf-btn-red.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-red.rf-btn-hover-v1-1::after, .rf-btn-red.rf-btn-hover-v1-1:hover::after {
+    background-color: #ff1a1a;
+}
+
+.rf-btn-red.rf-btn-hover-v1-1:hover {
+    background-color: #f00;
+    overflow: hidden;
+}
+
+.rf-btn-red.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-red.rf-btn-hover-v1-2::after, .rf-btn-red.rf-btn-hover-v1-2:hover::after {
+    background-color: #ff1a1a;
+}
+
+.rf-btn-red.rf-btn-hover-v1-2:hover {
+    background-color: #f00;
+    overflow: hidden;
+}
+
+.rf-btn-red.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-red.rf-btn-hover-v1-3::after, .rf-btn-red.rf-btn-hover-v1-3:hover::after {
+    background-color: #ff1a1a;
+}
+
+.rf-btn-red.rf-btn-hover-v1-3:hover {
+    background-color: #f00;
+    overflow: hidden;
+}
+
+.rf-btn-red.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-red.rf-btn-hover-v1-4::after, .rf-btn-red.rf-btn-hover-v1-4:hover::after {
+    background-color: #ff1a1a;
+}
+
+.rf-btn-red.rf-btn-hover-v1-4:hover {
+    background-color: #f00;
+    overflow: hidden;
+}
+
+.rf-btn-red.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-red.rf-btn-hover-v2-1::after, .rf-btn-red.rf-btn-hover-v2-1:hover::after {
+    background-color: #ff1a1a;
+}
+
+.rf-btn-red.rf-btn-hover-v2-1:hover {
+    background-color: #f00;
+    overflow: hidden;
+}
+
+.rf-btn-red.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-red.rf-btn-hover-v2-2::after, .rf-btn-red.rf-btn-hover-v2-2:hover::after {
+    background-color: #ff1a1a;
+}
+
+.rf-btn-red.rf-btn-hover-v2-2:hover {
+    background-color: #f00;
+    overflow: hidden;
+}
+
+/* Button Red Tomato */
+.rf-btn-lightred {
+    color: #fff;
+    background-color: #e64b3b;
+}
+
+.rf-btn-lightred:hover, .rf-btn-lightred.active {
+    border-color: #ec7568;
+    background-color: #ec7568;
+}
+
+.rf-btn-lightred:hover, .rf-btn-lightred:focus, .rf-btn-lightred.active {
+    color: #fff;
+}
+
+.rf-btn-lightred.g-btn-hover-reset:hover, .rf-btn-lightred.g-btn-hover-reset.active {
+    background-color: #e64b3b;
+    border-color: #e64b3b;
+}
+
+.rf-btn-lightred.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-lightred.rf-btn-hover-v1-1::after, .rf-btn-lightred.rf-btn-hover-v1-1:hover::after {
+    background-color: #e96052;
+}
+
+.rf-btn-lightred.rf-btn-hover-v1-1:hover {
+    background-color: #e64b3b;
+    overflow: hidden;
+}
+
+.rf-btn-lightred.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-lightred.rf-btn-hover-v1-2::after, .rf-btn-lightred.rf-btn-hover-v1-2:hover::after {
+    background-color: #e96052;
+}
+
+.rf-btn-lightred.rf-btn-hover-v1-2:hover {
+    background-color: #e64b3b;
+    overflow: hidden;
+}
+
+.rf-btn-lightred.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-lightred.rf-btn-hover-v1-3::after, .rf-btn-lightred.rf-btn-hover-v1-3:hover::after {
+    background-color: #e96052;
+}
+
+.rf-btn-lightred.rf-btn-hover-v1-3:hover {
+    background-color: #e64b3b;
+    overflow: hidden;
+}
+
+.rf-btn-lightred.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-lightred.rf-btn-hover-v1-4::after, .rf-btn-lightred.rf-btn-hover-v1-4:hover::after {
+    background-color: #e96052;
+}
+
+.rf-btn-lightred.rf-btn-hover-v1-4:hover {
+    background-color: #e64b3b;
+    overflow: hidden;
+}
+
+.rf-btn-lightred.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-lightred.rf-btn-hover-v2-1::after, .rf-btn-lightred.rf-btn-hover-v2-1:hover::after {
+    background-color: #e96052;
+}
+
+.rf-btn-lightred.rf-btn-hover-v2-1:hover {
+    background-color: #e64b3b;
+    overflow: hidden;
+}
+
+.rf-btn-lightred.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-lightred.rf-btn-hover-v2-2::after, .rf-btn-lightred.rf-btn-hover-v2-2:hover::after {
+    background-color: #e96052;
+}
+
+.rf-btn-lightred.rf-btn-hover-v2-2:hover {
+    background-color: #e64b3b;
+    overflow: hidden;
+}
+
+/* Button Dark Red */
+.rf-btn-darkred {
+    color: #fff;
+    background-color: #a10f2b;
+}
+
+.rf-btn-darkred:hover, .rf-btn-darkred.active {
+    border-color: #d01337;
+    background-color: #d01337;
+}
+
+.rf-btn-darkred:hover, .rf-btn-darkred:focus, .rf-btn-darkred.active {
+    color: #fff;
+}
+
+.rf-btn-darkred.g-btn-hover-reset:hover, .rf-btn-darkred.g-btn-hover-reset.active {
+    background-color: #a10f2b;
+    border-color: #a10f2b;
+}
+
+.rf-btn-darkred.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-darkred.rf-btn-hover-v1-1::after, .rf-btn-darkred.rf-btn-hover-v1-1:hover::after {
+    background-color: #b81131;
+}
+
+.rf-btn-darkred.rf-btn-hover-v1-1:hover {
+    background-color: #a10f2b;
+    overflow: hidden;
+}
+
+.rf-btn-darkred.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-darkred.rf-btn-hover-v1-2::after, .rf-btn-darkred.rf-btn-hover-v1-2:hover::after {
+    background-color: #b81131;
+}
+
+.rf-btn-darkred.rf-btn-hover-v1-2:hover {
+    background-color: #a10f2b;
+    overflow: hidden;
+}
+
+.rf-btn-darkred.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-darkred.rf-btn-hover-v1-3::after, .rf-btn-darkred.rf-btn-hover-v1-3:hover::after {
+    background-color: #b81131;
+}
+
+.rf-btn-darkred.rf-btn-hover-v1-3:hover {
+    background-color: #a10f2b;
+    overflow: hidden;
+}
+
+.rf-btn-darkred.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-darkred.rf-btn-hover-v1-4::after, .rf-btn-darkred.rf-btn-hover-v1-4:hover::after {
+    background-color: #b81131;
+}
+
+.rf-btn-darkred.rf-btn-hover-v1-4:hover {
+    background-color: #a10f2b;
+    overflow: hidden;
+}
+
+.rf-btn-darkred.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-darkred.rf-btn-hover-v2-1::after, .rf-btn-darkred.rf-btn-hover-v2-1:hover::after {
+    background-color: #b81131;
+}
+
+.rf-btn-darkred.rf-btn-hover-v2-1:hover {
+    background-color: #a10f2b;
+    overflow: hidden;
+}
+
+.rf-btn-darkred.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-darkred.rf-btn-hover-v2-2::after, .rf-btn-darkred.rf-btn-hover-v2-2:hover::after {
+    background-color: #b81131;
+}
+
+.rf-btn-darkred.rf-btn-hover-v2-2:hover {
+    background-color: #a10f2b;
+    overflow: hidden;
+}
+
+/* Button Blue */
+.rf-btn-blue {
+    color: #fff;
+    background-color: #3398dc;
+}
+
+.rf-btn-blue:hover, .rf-btn-blue.active {
+    border-color: #5faee3;
+    background-color: #5faee3;
+}
+
+.rf-btn-blue:hover, .rf-btn-blue:focus, .rf-btn-blue.active {
+    color: #fff;
+}
+
+.rf-btn-blue.g-btn-hover-reset:hover, .rf-btn-blue.g-btn-hover-reset.active {
+    background-color: #3398dc;
+    border-color: #3398dc;
+}
+
+.rf-btn-blue.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-blue.rf-btn-hover-v1-1::after, .rf-btn-blue.rf-btn-hover-v1-1:hover::after {
+    background-color: #49a3e0;
+}
+
+.rf-btn-blue.rf-btn-hover-v1-1:hover {
+    background-color: #3398dc;
+    overflow: hidden;
+}
+
+.rf-btn-blue.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-blue.rf-btn-hover-v1-2::after, .rf-btn-blue.rf-btn-hover-v1-2:hover::after {
+    background-color: #49a3e0;
+}
+
+.rf-btn-blue.rf-btn-hover-v1-2:hover {
+    background-color: #3398dc;
+    overflow: hidden;
+}
+
+.rf-btn-blue.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-blue.rf-btn-hover-v1-3::after, .rf-btn-blue.rf-btn-hover-v1-3:hover::after {
+    background-color: #49a3e0;
+}
+
+.rf-btn-blue.rf-btn-hover-v1-3:hover {
+    background-color: #3398dc;
+    overflow: hidden;
+}
+
+.rf-btn-blue.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-blue.rf-btn-hover-v1-4::after, .rf-btn-blue.rf-btn-hover-v1-4:hover::after {
+    background-color: #49a3e0;
+}
+
+.rf-btn-blue.rf-btn-hover-v1-4:hover {
+    background-color: #3398dc;
+    overflow: hidden;
+}
+
+.rf-btn-blue.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-blue.rf-btn-hover-v2-1::after, .rf-btn-blue.rf-btn-hover-v2-1:hover::after {
+    background-color: #49a3e0;
+}
+
+.rf-btn-blue.rf-btn-hover-v2-1:hover {
+    background-color: #3398dc;
+    overflow: hidden;
+}
+
+.rf-btn-blue.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-blue.rf-btn-hover-v2-2::after, .rf-btn-blue.rf-btn-hover-v2-2:hover::after {
+    background-color: #49a3e0;
+}
+
+.rf-btn-blue.rf-btn-hover-v2-2:hover {
+    background-color: #3398dc;
+    overflow: hidden;
+}
+
+/* Button Indigo */
+.rf-btn-indigo {
+    color: #fff;
+    background-color: #4263a3;
+}
+
+.rf-btn-indigo:hover, .rf-btn-indigo.active {
+    border-color: #5b7cbd;
+    background-color: #5b7cbd;
+}
+
+.rf-btn-indigo:hover, .rf-btn-indigo:focus, .rf-btn-indigo.active {
+    color: #fff;
+}
+
+.rf-btn-indigo.g-btn-hover-reset:hover, .rf-btn-indigo.g-btn-hover-reset.active {
+    background-color: #4263a3;
+    border-color: #4263a3;
+}
+
+.rf-btn-indigo.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-indigo.rf-btn-hover-v1-1::after, .rf-btn-indigo.rf-btn-hover-v1-1:hover::after {
+    background-color: #496eb5;
+}
+
+.rf-btn-indigo.rf-btn-hover-v1-1:hover {
+    background-color: #4263a3;
+    overflow: hidden;
+}
+
+.rf-btn-indigo.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-indigo.rf-btn-hover-v1-2::after, .rf-btn-indigo.rf-btn-hover-v1-2:hover::after {
+    background-color: #496eb5;
+}
+
+.rf-btn-indigo.rf-btn-hover-v1-2:hover {
+    background-color: #4263a3;
+    overflow: hidden;
+}
+
+.rf-btn-indigo.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-indigo.rf-btn-hover-v1-3::after, .rf-btn-indigo.rf-btn-hover-v1-3:hover::after {
+    background-color: #496eb5;
+}
+
+.rf-btn-indigo.rf-btn-hover-v1-3:hover {
+    background-color: #4263a3;
+    overflow: hidden;
+}
+
+.rf-btn-indigo.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-indigo.rf-btn-hover-v1-4::after, .rf-btn-indigo.rf-btn-hover-v1-4:hover::after {
+    background-color: #496eb5;
+}
+
+.rf-btn-indigo.rf-btn-hover-v1-4:hover {
+    background-color: #4263a3;
+    overflow: hidden;
+}
+
+.rf-btn-indigo.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-indigo.rf-btn-hover-v2-1::after, .rf-btn-indigo.rf-btn-hover-v2-1:hover::after {
+    background-color: #496eb5;
+}
+
+.rf-btn-indigo.rf-btn-hover-v2-1:hover {
+    background-color: #4263a3;
+    overflow: hidden;
+}
+
+.rf-btn-indigo.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-indigo.rf-btn-hover-v2-2::after, .rf-btn-indigo.rf-btn-hover-v2-2:hover::after {
+    background-color: #496eb5;
+}
+
+.rf-btn-indigo.rf-btn-hover-v2-2:hover {
+    background-color: #4263a3;
+    overflow: hidden;
+}
+
+/* Button Purple */
+.rf-btn-purple {
+    color: #fff;
+    background-color: #9a69cb;
+}
+
+.rf-btn-purple:hover, .rf-btn-purple.active {
+    border-color: #b48fd8;
+    background-color: #b48fd8;
+}
+
+.rf-btn-purple:hover, .rf-btn-purple:focus, .rf-btn-purple.active {
+    color: #fff;
+}
+
+.rf-btn-purple.g-btn-hover-reset:hover, .rf-btn-purple.g-btn-hover-reset.active {
+    background-color: #9a69cb;
+    border-color: #9a69cb;
+}
+
+.rf-btn-purple.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-purple.rf-btn-hover-v1-1::after, .rf-btn-purple.rf-btn-hover-v1-1:hover::after {
+    background-color: #a77cd2;
+}
+
+.rf-btn-purple.rf-btn-hover-v1-1:hover {
+    background-color: #9a69cb;
+    overflow: hidden;
+}
+
+.rf-btn-purple.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-purple.rf-btn-hover-v1-2::after, .rf-btn-purple.rf-btn-hover-v1-2:hover::after {
+    background-color: #a77cd2;
+}
+
+.rf-btn-purple.rf-btn-hover-v1-2:hover {
+    background-color: #9a69cb;
+    overflow: hidden;
+}
+
+.rf-btn-purple.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-purple.rf-btn-hover-v1-3::after, .rf-btn-purple.rf-btn-hover-v1-3:hover::after {
+    background-color: #a77cd2;
+}
+
+.rf-btn-purple.rf-btn-hover-v1-3:hover {
+    background-color: #9a69cb;
+    overflow: hidden;
+}
+
+.rf-btn-purple.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-purple.rf-btn-hover-v1-4::after, .rf-btn-purple.rf-btn-hover-v1-4:hover::after {
+    background-color: #a77cd2;
+}
+
+.rf-btn-purple.rf-btn-hover-v1-4:hover {
+    background-color: #9a69cb;
+    overflow: hidden;
+}
+
+.rf-btn-purple.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-purple.rf-btn-hover-v2-1::after, .rf-btn-purple.rf-btn-hover-v2-1:hover::after {
+    background-color: #a77cd2;
+}
+
+.rf-btn-purple.rf-btn-hover-v2-1:hover {
+    background-color: #9a69cb;
+    overflow: hidden;
+}
+
+.rf-btn-purple.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-purple.rf-btn-hover-v2-2::after, .rf-btn-purple.rf-btn-hover-v2-2:hover::after {
+    background-color: #a77cd2;
+}
+
+.rf-btn-purple.rf-btn-hover-v2-2:hover {
+    background-color: #9a69cb;
+    overflow: hidden;
+}
+
+/* Button Dark Purple */
+.rf-btn-darkpurple {
+    color: #fff;
+    background-color: #6639b6;
+}
+
+.rf-btn-darkpurple:hover, .rf-btn-darkpurple.active {
+    border-color: #8157cb;
+    background-color: #8157cb;
+}
+
+.rf-btn-darkpurple:hover, .rf-btn-darkpurple:focus, .rf-btn-darkpurple.active {
+    color: #fff;
+}
+
+.rf-btn-darkpurple.g-btn-hover-reset:hover, .rf-btn-darkpurple.g-btn-hover-reset.active {
+    background-color: #6639b6;
+    border-color: #6639b6;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v1-1::after, .rf-btn-darkpurple.rf-btn-hover-v1-1:hover::after {
+    background-color: #7244c4;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v1-1:hover {
+    background-color: #6639b6;
+    overflow: hidden;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v1-2::after, .rf-btn-darkpurple.rf-btn-hover-v1-2:hover::after {
+    background-color: #7244c4;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v1-2:hover {
+    background-color: #6639b6;
+    overflow: hidden;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v1-3::after, .rf-btn-darkpurple.rf-btn-hover-v1-3:hover::after {
+    background-color: #7244c4;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v1-3:hover {
+    background-color: #6639b6;
+    overflow: hidden;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v1-4::after, .rf-btn-darkpurple.rf-btn-hover-v1-4:hover::after {
+    background-color: #7244c4;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v1-4:hover {
+    background-color: #6639b6;
+    overflow: hidden;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v2-1::after, .rf-btn-darkpurple.rf-btn-hover-v2-1:hover::after {
+    background-color: #7244c4;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v2-1:hover {
+    background-color: #6639b6;
+    overflow: hidden;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v2-2::after, .rf-btn-darkpurple.rf-btn-hover-v2-2:hover::after {
+    background-color: #7244c4;
+}
+
+.rf-btn-darkpurple.rf-btn-hover-v2-2:hover {
+    background-color: #6639b6;
+    overflow: hidden;
+}
+
+/* Button Pink */
+.rf-btn-pink {
+    color: #fff;
+    background-color: #e81c62;
+}
+
+.rf-btn-pink:hover, .rf-btn-pink.active {
+    border-color: #ed4a82;
+    background-color: #ed4a82;
+}
+
+.rf-btn-pink:hover, .rf-btn-pink:focus, .rf-btn-pink.active {
+    color: #fff;
+}
+
+.rf-btn-pink.g-btn-hover-reset:hover, .rf-btn-pink.g-btn-hover-reset.active {
+    background-color: #e81c62;
+    border-color: #e81c62;
+}
+
+.rf-btn-pink.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-pink.rf-btn-hover-v1-1::after, .rf-btn-pink.rf-btn-hover-v1-1:hover::after {
+    background-color: #ea3372;
+}
+
+.rf-btn-pink.rf-btn-hover-v1-1:hover {
+    background-color: #e81c62;
+    overflow: hidden;
+}
+
+.rf-btn-pink.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-pink.rf-btn-hover-v1-2::after, .rf-btn-pink.rf-btn-hover-v1-2:hover::after {
+    background-color: #ea3372;
+}
+
+.rf-btn-pink.rf-btn-hover-v1-2:hover {
+    background-color: #e81c62;
+    overflow: hidden;
+}
+
+.rf-btn-pink.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-pink.rf-btn-hover-v1-3::after, .rf-btn-pink.rf-btn-hover-v1-3:hover::after {
+    background-color: #ea3372;
+}
+
+.rf-btn-pink.rf-btn-hover-v1-3:hover {
+    background-color: #e81c62;
+    overflow: hidden;
+}
+
+.rf-btn-pink.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-pink.rf-btn-hover-v1-4::after, .rf-btn-pink.rf-btn-hover-v1-4:hover::after {
+    background-color: #ea3372;
+}
+
+.rf-btn-pink.rf-btn-hover-v1-4:hover {
+    background-color: #e81c62;
+    overflow: hidden;
+}
+
+.rf-btn-pink.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-pink.rf-btn-hover-v2-1::after, .rf-btn-pink.rf-btn-hover-v2-1:hover::after {
+    background-color: #ea3372;
+}
+
+.rf-btn-pink.rf-btn-hover-v2-1:hover {
+    background-color: #e81c62;
+    overflow: hidden;
+}
+
+.rf-btn-pink.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-pink.rf-btn-hover-v2-2::after, .rf-btn-pink.rf-btn-hover-v2-2:hover::after {
+    background-color: #ea3372;
+}
+
+.rf-btn-pink.rf-btn-hover-v2-2:hover {
+    background-color: #e81c62;
+    overflow: hidden;
+}
+
+/* Button Orange */
+.rf-btn-orange {
+    color: #fff;
+    background-color: #e57d20;
+}
+
+.rf-btn-orange:hover, .rf-btn-orange.active {
+    border-color: #ea984e;
+    background-color: #ea984e;
+}
+
+.rf-btn-orange:hover, .rf-btn-orange:focus, .rf-btn-orange.active {
+    color: #fff;
+}
+
+.rf-btn-orange.g-btn-hover-reset:hover, .rf-btn-orange.g-btn-hover-reset.active {
+    background-color: #e57d20;
+    border-color: #e57d20;
+}
+
+.rf-btn-orange.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-orange.rf-btn-hover-v1-1::after, .rf-btn-orange.rf-btn-hover-v1-1:hover::after {
+    background-color: #e88a37;
+}
+
+.rf-btn-orange.rf-btn-hover-v1-1:hover {
+    background-color: #e57d20;
+    overflow: hidden;
+}
+
+.rf-btn-orange.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-orange.rf-btn-hover-v1-2::after, .rf-btn-orange.rf-btn-hover-v1-2:hover::after {
+    background-color: #e88a37;
+}
+
+.rf-btn-orange.rf-btn-hover-v1-2:hover {
+    background-color: #e57d20;
+    overflow: hidden;
+}
+
+.rf-btn-orange.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-orange.rf-btn-hover-v1-3::after, .rf-btn-orange.rf-btn-hover-v1-3:hover::after {
+    background-color: #e88a37;
+}
+
+.rf-btn-orange.rf-btn-hover-v1-3:hover {
+    background-color: #e57d20;
+    overflow: hidden;
+}
+
+.rf-btn-orange.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-orange.rf-btn-hover-v1-4::after, .rf-btn-orange.rf-btn-hover-v1-4:hover::after {
+    background-color: #e88a37;
+}
+
+.rf-btn-orange.rf-btn-hover-v1-4:hover {
+    background-color: #e57d20;
+    overflow: hidden;
+}
+
+.rf-btn-orange.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-orange.rf-btn-hover-v2-1::after, .rf-btn-orange.rf-btn-hover-v2-1:hover::after {
+    background-color: #e88a37;
+}
+
+.rf-btn-orange.rf-btn-hover-v2-1:hover {
+    background-color: #e57d20;
+    overflow: hidden;
+}
+
+.rf-btn-orange.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-orange.rf-btn-hover-v2-2::after, .rf-btn-orange.rf-btn-hover-v2-2:hover::after {
+    background-color: #e88a37;
+}
+
+.rf-btn-orange.rf-btn-hover-v2-2:hover {
+    background-color: #e57d20;
+    overflow: hidden;
+}
+
+/* Button Deep Orange */
+.rf-btn-deeporange {
+    color: #fff;
+    background-color: #fe541e;
+}
+
+.rf-btn-deeporange:hover, .rf-btn-deeporange.active {
+    border-color: #fe7b51;
+    background-color: #fe7b51;
+}
+
+.rf-btn-deeporange:hover, .rf-btn-deeporange:focus, .rf-btn-deeporange.active {
+    color: #fff;
+}
+
+.rf-btn-deeporange.g-btn-hover-reset:hover, .rf-btn-deeporange.g-btn-hover-reset.active {
+    background-color: #fe541e;
+    border-color: #fe541e;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v1-1::after, .rf-btn-deeporange.rf-btn-hover-v1-1:hover::after {
+    background-color: #fe6737;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v1-1:hover {
+    background-color: #fe541e;
+    overflow: hidden;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v1-2::after, .rf-btn-deeporange.rf-btn-hover-v1-2:hover::after {
+    background-color: #fe6737;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v1-2:hover {
+    background-color: #fe541e;
+    overflow: hidden;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v1-3::after, .rf-btn-deeporange.rf-btn-hover-v1-3:hover::after {
+    background-color: #fe6737;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v1-3:hover {
+    background-color: #fe541e;
+    overflow: hidden;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v1-4::after, .rf-btn-deeporange.rf-btn-hover-v1-4:hover::after {
+    background-color: #fe6737;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v1-4:hover {
+    background-color: #fe541e;
+    overflow: hidden;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v2-1::after, .rf-btn-deeporange.rf-btn-hover-v2-1:hover::after {
+    background-color: #fe6737;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v2-1:hover {
+    background-color: #fe541e;
+    overflow: hidden;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v2-2::after, .rf-btn-deeporange.rf-btn-hover-v2-2:hover::after {
+    background-color: #fe6737;
+}
+
+.rf-btn-deeporange.rf-btn-hover-v2-2:hover {
+    background-color: #fe541e;
+    overflow: hidden;
+}
+
+/* Button Yellow */
+.rf-btn-yellow {
+    color: #fff;
+    background-color: #ebc71d;
+}
+
+.rf-btn-yellow:hover, .rf-btn-yellow.active {
+    border-color: #efd34c;
+    background-color: #efd34c;
+}
+
+.rf-btn-yellow:hover, .rf-btn-yellow:focus, .rf-btn-yellow.active {
+    color: #fff;
+}
+
+.rf-btn-yellow.g-btn-hover-reset:hover, .rf-btn-yellow.g-btn-hover-reset.active {
+    background-color: #ebc71d;
+    border-color: #ebc71d;
+}
+
+.rf-btn-yellow.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-yellow.rf-btn-hover-v1-1::after, .rf-btn-yellow.rf-btn-hover-v1-1:hover::after {
+    background-color: #edcd34;
+}
+
+.rf-btn-yellow.rf-btn-hover-v1-1:hover {
+    background-color: #ebc71d;
+    overflow: hidden;
+}
+
+.rf-btn-yellow.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-yellow.rf-btn-hover-v1-2::after, .rf-btn-yellow.rf-btn-hover-v1-2:hover::after {
+    background-color: #edcd34;
+}
+
+.rf-btn-yellow.rf-btn-hover-v1-2:hover {
+    background-color: #ebc71d;
+    overflow: hidden;
+}
+
+.rf-btn-yellow.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-yellow.rf-btn-hover-v1-3::after, .rf-btn-yellow.rf-btn-hover-v1-3:hover::after {
+    background-color: #edcd34;
+}
+
+.rf-btn-yellow.rf-btn-hover-v1-3:hover {
+    background-color: #ebc71d;
+    overflow: hidden;
+}
+
+.rf-btn-yellow.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-yellow.rf-btn-hover-v1-4::after, .rf-btn-yellow.rf-btn-hover-v1-4:hover::after {
+    background-color: #edcd34;
+}
+
+.rf-btn-yellow.rf-btn-hover-v1-4:hover {
+    background-color: #ebc71d;
+    overflow: hidden;
+}
+
+.rf-btn-yellow.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-yellow.rf-btn-hover-v2-1::after, .rf-btn-yellow.rf-btn-hover-v2-1:hover::after {
+    background-color: #edcd34;
+}
+
+.rf-btn-yellow.rf-btn-hover-v2-1:hover {
+    background-color: #ebc71d;
+    overflow: hidden;
+}
+
+.rf-btn-yellow.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-yellow.rf-btn-hover-v2-2::after, .rf-btn-yellow.rf-btn-hover-v2-2:hover::after {
+    background-color: #edcd34;
+}
+
+.rf-btn-yellow.rf-btn-hover-v2-2:hover {
+    background-color: #ebc71d;
+    overflow: hidden;
+}
+
+/* Button Aqua */
+.rf-btn-aqua {
+    color: #fff;
+    background-color: #29d6e6;
+}
+
+.rf-btn-aqua:hover, .rf-btn-aqua.active {
+    border-color: #57dfeb;
+    background-color: #57dfeb;
+}
+
+.rf-btn-aqua:hover, .rf-btn-aqua:focus, .rf-btn-aqua.active {
+    color: #fff;
+}
+
+.rf-btn-aqua.g-btn-hover-reset:hover, .rf-btn-aqua.g-btn-hover-reset.active {
+    background-color: #29d6e6;
+    border-color: #29d6e6;
+}
+
+.rf-btn-aqua.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-aqua.rf-btn-hover-v1-1::after, .rf-btn-aqua.rf-btn-hover-v1-1:hover::after {
+    background-color: #40dae9;
+}
+
+.rf-btn-aqua.rf-btn-hover-v1-1:hover {
+    background-color: #29d6e6;
+    overflow: hidden;
+}
+
+.rf-btn-aqua.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-aqua.rf-btn-hover-v1-2::after, .rf-btn-aqua.rf-btn-hover-v1-2:hover::after {
+    background-color: #40dae9;
+}
+
+.rf-btn-aqua.rf-btn-hover-v1-2:hover {
+    background-color: #29d6e6;
+    overflow: hidden;
+}
+
+.rf-btn-aqua.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-aqua.rf-btn-hover-v1-3::after, .rf-btn-aqua.rf-btn-hover-v1-3:hover::after {
+    background-color: #40dae9;
+}
+
+.rf-btn-aqua.rf-btn-hover-v1-3:hover {
+    background-color: #29d6e6;
+    overflow: hidden;
+}
+
+.rf-btn-aqua.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-aqua.rf-btn-hover-v1-4::after, .rf-btn-aqua.rf-btn-hover-v1-4:hover::after {
+    background-color: #40dae9;
+}
+
+.rf-btn-aqua.rf-btn-hover-v1-4:hover {
+    background-color: #29d6e6;
+    overflow: hidden;
+}
+
+.rf-btn-aqua.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-aqua.rf-btn-hover-v2-1::after, .rf-btn-aqua.rf-btn-hover-v2-1:hover::after {
+    background-color: #40dae9;
+}
+
+.rf-btn-aqua.rf-btn-hover-v2-1:hover {
+    background-color: #29d6e6;
+    overflow: hidden;
+}
+
+.rf-btn-aqua.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-aqua.rf-btn-hover-v2-2::after, .rf-btn-aqua.rf-btn-hover-v2-2:hover::after {
+    background-color: #40dae9;
+}
+
+.rf-btn-aqua.rf-btn-hover-v2-2:hover {
+    background-color: #29d6e6;
+    overflow: hidden;
+}
+
+/* Button Cyan */
+.rf-btn-cyan {
+    color: #fff;
+    background-color: #00bed6;
+}
+
+.rf-btn-cyan:hover, .rf-btn-cyan.active {
+    border-color: #0ae4ff;
+    background-color: #0ae4ff;
+}
+
+.rf-btn-cyan:hover, .rf-btn-cyan:focus, .rf-btn-cyan.active {
+    color: #fff;
+}
+
+.rf-btn-cyan.g-btn-hover-reset:hover, .rf-btn-cyan.g-btn-hover-reset.active {
+    background-color: #00bed6;
+    border-color: #00bed6;
+}
+
+.rf-btn-cyan.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-cyan.rf-btn-hover-v1-1::after, .rf-btn-cyan.rf-btn-hover-v1-1:hover::after {
+    background-color: #00d5f0;
+}
+
+.rf-btn-cyan.rf-btn-hover-v1-1:hover {
+    background-color: #00bed6;
+    overflow: hidden;
+}
+
+.rf-btn-cyan.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-cyan.rf-btn-hover-v1-2::after, .rf-btn-cyan.rf-btn-hover-v1-2:hover::after {
+    background-color: #00d5f0;
+}
+
+.rf-btn-cyan.rf-btn-hover-v1-2:hover {
+    background-color: #00bed6;
+    overflow: hidden;
+}
+
+.rf-btn-cyan.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-cyan.rf-btn-hover-v1-3::after, .rf-btn-cyan.rf-btn-hover-v1-3:hover::after {
+    background-color: #00d5f0;
+}
+
+.rf-btn-cyan.rf-btn-hover-v1-3:hover {
+    background-color: #00bed6;
+    overflow: hidden;
+}
+
+.rf-btn-cyan.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-cyan.rf-btn-hover-v1-4::after, .rf-btn-cyan.rf-btn-hover-v1-4:hover::after {
+    background-color: #00d5f0;
+}
+
+.rf-btn-cyan.rf-btn-hover-v1-4:hover {
+    background-color: #00bed6;
+    overflow: hidden;
+}
+
+.rf-btn-cyan.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-cyan.rf-btn-hover-v2-1::after, .rf-btn-cyan.rf-btn-hover-v2-1:hover::after {
+    background-color: #00d5f0;
+}
+
+.rf-btn-cyan.rf-btn-hover-v2-1:hover {
+    background-color: #00bed6;
+    overflow: hidden;
+}
+
+.rf-btn-cyan.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-cyan.rf-btn-hover-v2-2::after, .rf-btn-cyan.rf-btn-hover-v2-2:hover::after {
+    background-color: #00d5f0;
+}
+
+.rf-btn-cyan.rf-btn-hover-v2-2:hover {
+    background-color: #00bed6;
+    overflow: hidden;
+}
+
+/* Button Teal */
+.rf-btn-teal {
+    color: #fff;
+    background-color: #18ba9b;
+}
+
+.rf-btn-teal:hover, .rf-btn-teal.active {
+    border-color: #22e3be;
+    background-color: #22e3be;
+}
+
+.rf-btn-teal:hover, .rf-btn-teal:focus, .rf-btn-teal.active {
+    color: #fff;
+}
+
+.rf-btn-teal.g-btn-hover-reset:hover, .rf-btn-teal.g-btn-hover-reset.active {
+    background-color: #18ba9b;
+    border-color: #18ba9b;
+}
+
+.rf-btn-teal.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-teal.rf-btn-hover-v1-1::after, .rf-btn-teal.rf-btn-hover-v1-1:hover::after {
+    background-color: #1bd1ae;
+}
+
+.rf-btn-teal.rf-btn-hover-v1-1:hover {
+    background-color: #18ba9b;
+    overflow: hidden;
+}
+
+.rf-btn-teal.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-teal.rf-btn-hover-v1-2::after, .rf-btn-teal.rf-btn-hover-v1-2:hover::after {
+    background-color: #1bd1ae;
+}
+
+.rf-btn-teal.rf-btn-hover-v1-2:hover {
+    background-color: #18ba9b;
+    overflow: hidden;
+}
+
+.rf-btn-teal.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-teal.rf-btn-hover-v1-3::after, .rf-btn-teal.rf-btn-hover-v1-3:hover::after {
+    background-color: #1bd1ae;
+}
+
+.rf-btn-teal.rf-btn-hover-v1-3:hover {
+    background-color: #18ba9b;
+    overflow: hidden;
+}
+
+.rf-btn-teal.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-teal.rf-btn-hover-v1-4::after, .rf-btn-teal.rf-btn-hover-v1-4:hover::after {
+    background-color: #1bd1ae;
+}
+
+.rf-btn-teal.rf-btn-hover-v1-4:hover {
+    background-color: #18ba9b;
+    overflow: hidden;
+}
+
+.rf-btn-teal.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-teal.rf-btn-hover-v2-1::after, .rf-btn-teal.rf-btn-hover-v2-1:hover::after {
+    background-color: #1bd1ae;
+}
+
+.rf-btn-teal.rf-btn-hover-v2-1:hover {
+    background-color: #18ba9b;
+    overflow: hidden;
+}
+
+.rf-btn-teal.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-teal.rf-btn-hover-v2-2::after, .rf-btn-teal.rf-btn-hover-v2-2:hover::after {
+    background-color: #1bd1ae;
+}
+
+.rf-btn-teal.rf-btn-hover-v2-2:hover {
+    background-color: #18ba9b;
+    overflow: hidden;
+}
+
+/* Button Brown */
+.rf-btn-brown {
+    color: #fff;
+    background-color: #9c8061;
+}
+
+.rf-btn-brown:hover, .rf-btn-brown.active {
+    border-color: #b09980;
+    background-color: #b09980;
+}
+
+.rf-btn-brown:hover, .rf-btn-brown:focus, .rf-btn-brown.active {
+    color: #fff;
+}
+
+.rf-btn-brown.g-btn-hover-reset:hover, .rf-btn-brown.g-btn-hover-reset.active {
+    background-color: #9c8061;
+    border-color: #9c8061;
+}
+
+.rf-btn-brown.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-brown.rf-btn-hover-v1-1::after, .rf-btn-brown.rf-btn-hover-v1-1:hover::after {
+    background-color: #a68d70;
+}
+
+.rf-btn-brown.rf-btn-hover-v1-1:hover {
+    background-color: #9c8061;
+    overflow: hidden;
+}
+
+.rf-btn-brown.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-brown.rf-btn-hover-v1-2::after, .rf-btn-brown.rf-btn-hover-v1-2:hover::after {
+    background-color: #a68d70;
+}
+
+.rf-btn-brown.rf-btn-hover-v1-2:hover {
+    background-color: #9c8061;
+    overflow: hidden;
+}
+
+.rf-btn-brown.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-brown.rf-btn-hover-v1-3::after, .rf-btn-brown.rf-btn-hover-v1-3:hover::after {
+    background-color: #a68d70;
+}
+
+.rf-btn-brown.rf-btn-hover-v1-3:hover {
+    background-color: #9c8061;
+    overflow: hidden;
+}
+
+.rf-btn-brown.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-brown.rf-btn-hover-v1-4::after, .rf-btn-brown.rf-btn-hover-v1-4:hover::after {
+    background-color: #a68d70;
+}
+
+.rf-btn-brown.rf-btn-hover-v1-4:hover {
+    background-color: #9c8061;
+    overflow: hidden;
+}
+
+.rf-btn-brown.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-brown.rf-btn-hover-v2-1::after, .rf-btn-brown.rf-btn-hover-v2-1:hover::after {
+    background-color: #a68d70;
+}
+
+.rf-btn-brown.rf-btn-hover-v2-1:hover {
+    background-color: #9c8061;
+    overflow: hidden;
+}
+
+.rf-btn-brown.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-brown.rf-btn-hover-v2-2::after, .rf-btn-brown.rf-btn-hover-v2-2:hover::after {
+    background-color: #a68d70;
+}
+
+.rf-btn-brown.rf-btn-hover-v2-2:hover {
+    background-color: #9c8061;
+    overflow: hidden;
+}
+
+/* Button Bluegrey */
+.rf-btn-bluegray {
+    color: #fff;
+    background-color: #585f69;
+}
+
+.rf-btn-bluegray:hover, .rf-btn-bluegray.active {
+    border-color: #6f7885;
+    background-color: #6f7885;
+}
+
+.rf-btn-bluegray:hover, .rf-btn-bluegray:focus, .rf-btn-bluegray.active {
+    color: #fff;
+}
+
+.rf-btn-bluegray.g-btn-hover-reset:hover, .rf-btn-bluegray.g-btn-hover-reset.active {
+    background-color: #585f69;
+    border-color: #585f69;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v1-1::after, .rf-btn-bluegray.rf-btn-hover-v1-1:hover::after {
+    background-color: #646c77;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v1-1:hover {
+    background-color: #585f69;
+    overflow: hidden;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v1-2::after, .rf-btn-bluegray.rf-btn-hover-v1-2:hover::after {
+    background-color: #646c77;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v1-2:hover {
+    background-color: #585f69;
+    overflow: hidden;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v1-3::after, .rf-btn-bluegray.rf-btn-hover-v1-3:hover::after {
+    background-color: #646c77;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v1-3:hover {
+    background-color: #585f69;
+    overflow: hidden;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v1-4::after, .rf-btn-bluegray.rf-btn-hover-v1-4:hover::after {
+    background-color: #646c77;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v1-4:hover {
+    background-color: #585f69;
+    overflow: hidden;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v2-1::after, .rf-btn-bluegray.rf-btn-hover-v2-1:hover::after {
+    background-color: #646c77;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v2-1:hover {
+    background-color: #585f69;
+    overflow: hidden;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v2-2::after, .rf-btn-bluegray.rf-btn-hover-v2-2:hover::after {
+    background-color: #646c77;
+}
+
+.rf-btn-bluegray.rf-btn-hover-v2-2:hover {
+    background-color: #585f69;
+    overflow: hidden;
+}
+
+/* Button Facebook */
+.rf-btn-facebook {
+    color: #fff;
+    background-color: #3b5998;
+}
+
+.rf-btn-facebook:hover, .rf-btn-facebook.active {
+    border-color: #4c70ba;
+    background-color: #4c70ba;
+}
+
+.rf-btn-facebook:hover, .rf-btn-facebook:focus, .rf-btn-facebook.active {
+    color: #fff;
+}
+
+.rf-btn-facebook.g-btn-hover-reset:hover, .rf-btn-facebook.g-btn-hover-reset.active {
+    background-color: #3b5998;
+    border-color: #3b5998;
+}
+
+/* Button Twitter */
+.rf-btn-twitter {
+    color: #fff;
+    background-color: #00acee;
+}
+
+.rf-btn-twitter:hover, .rf-btn-twitter.active {
+    border-color: #22c2ff;
+    background-color: #22c2ff;
+}
+
+.rf-btn-twitter:hover, .rf-btn-twitter:focus, .rf-btn-twitter.active {
+    color: #fff;
+}
+
+.rf-btn-twitter.g-btn-hover-reset:hover, .rf-btn-twitter.g-btn-hover-reset.active {
+    background-color: #00acee;
+    border-color: #00acee;
+}
+
+/* Button Instagram */
+.rf-btn-instagram {
+    color: #fff;
+    background-color: #3f729b;
+}
+
+.rf-btn-instagram:hover, .rf-btn-instagram.active {
+    border-color: #548cb9;
+    background-color: #548cb9;
+}
+
+.rf-btn-instagram:hover, .rf-btn-instagram:focus, .rf-btn-instagram.active {
+    color: #fff;
+}
+
+.rf-btn-instagram.g-btn-hover-reset:hover, .rf-btn-instagram.g-btn-hover-reset.active {
+    background-color: #3f729b;
+    border-color: #3f729b;
+}
+
+/* Button VK */
+.rf-btn-vk {
+    color: #fff;
+    background-color: #2b587a;
+}
+
+.rf-btn-vk:hover, .rf-btn-vk.active {
+    border-color: #3873a0;
+    background-color: #3873a0;
+}
+
+.rf-btn-vk:hover, .rf-btn-vk:focus, .rf-btn-vk.active {
+    color: #fff;
+}
+
+.rf-btn-vk.g-btn-hover-reset:hover, .rf-btn-vk.g-btn-hover-reset.active {
+    background-color: #2b587a;
+    border-color: #2b587a;
+}
+
+/* Button Google Plus */
+.rf-btn-google-plus {
+    color: #fff;
+    background-color: #dd4b39;
+}
+
+.rf-btn-google-plus:hover, .rf-btn-google-plus.active {
+    border-color: #e47365;
+    background-color: #e47365;
+}
+
+.rf-btn-google-plus:hover, .rf-btn-google-plus:focus, .rf-btn-google-plus.active {
+    color: #fff;
+}
+
+.rf-btn-google-plus.g-btn-hover-reset:hover, .rf-btn-google-plus.g-btn-hover-reset.active {
+    background-color: #dd4b39;
+    border-color: #dd4b39;
+}
+
+/* Outline Button Primary */
+.rf-btn-outline-primary {
+    color: #72c02c;
+    border-color: #72c02c;
+    background-color: transparent;
+}
+
+.rf-btn-outline-primary:focus, .rf-btn-outline-primary.active {
+    color: #fff;
+    background-color: #72c02c;
+}
+
+.rf-btn-outline-primary:hover {
+    color: #fff;
+    background-color: #72c02c;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v1-1::after, .rf-btn-outline-primary.rf-btn-hover-v1-1:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v1-2::after, .rf-btn-outline-primary.rf-btn-hover-v1-2:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v1-3::after, .rf-btn-outline-primary.rf-btn-hover-v1-3:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v1-4::after, .rf-btn-outline-primary.rf-btn-hover-v1-4:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v2-1::after, .rf-btn-outline-primary.rf-btn-hover-v2-1:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v2-2::after, .rf-btn-outline-primary.rf-btn-hover-v2-2:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v3-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v3-1::after, .rf-btn-outline-primary.rf-btn-hover-v3-1:hover::after {
+    background-color: #7fd135;
+}
+
+.rf-btn-outline-primary.rf-btn-hover-v3-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button White */
+.rf-btn-outline-white {
+    color: #fff;
+    border-color: #fff;
+    background-color: transparent;
+}
+
+.rf-btn-outline-white:focus, .rf-btn-outline-white.active {
+    color: #555;
+    background-color: #fff;
+}
+
+.rf-btn-outline-white:hover {
+    color: #555;
+    background-color: #fff;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v1-1::after, .rf-btn-outline-white.rf-btn-hover-v1-1:hover::after {
+    background-color: white;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v1-2::after, .rf-btn-outline-white.rf-btn-hover-v1-2:hover::after {
+    background-color: white;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v1-3::after, .rf-btn-outline-white.rf-btn-hover-v1-3:hover::after {
+    background-color: white;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v1-4::after, .rf-btn-outline-white.rf-btn-hover-v1-4:hover::after {
+    background-color: white;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v2-1::after, .rf-btn-outline-white.rf-btn-hover-v2-1:hover::after {
+    background-color: white;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v2-2::after, .rf-btn-outline-white.rf-btn-hover-v2-2:hover::after {
+    background-color: white;
+}
+
+.rf-btn-outline-white.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Black */
+.rf-btn-outline-black {
+    color: #000;
+    border-color: #000;
+    background-color: transparent;
+}
+
+.rf-btn-outline-black:focus, .rf-btn-outline-black.active {
+    color: #fff;
+    background-color: #000;
+}
+
+.rf-btn-outline-black:hover {
+    color: #fff;
+    background-color: #000;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v1-1::after, .rf-btn-outline-black.rf-btn-hover-v1-1:hover::after {
+    background-color: #0d0d0d;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v1-2::after, .rf-btn-outline-black.rf-btn-hover-v1-2:hover::after {
+    background-color: #0d0d0d;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v1-3::after, .rf-btn-outline-black.rf-btn-hover-v1-3:hover::after {
+    background-color: #0d0d0d;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v1-4::after, .rf-btn-outline-black.rf-btn-hover-v1-4:hover::after {
+    background-color: #0d0d0d;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v2-1::after, .rf-btn-outline-black.rf-btn-hover-v2-1:hover::after {
+    background-color: #0d0d0d;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v2-2::after, .rf-btn-outline-black.rf-btn-hover-v2-2:hover::after {
+    background-color: #0d0d0d;
+}
+
+.rf-btn-outline-black.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Dark Gray */
+.rf-btn-outline-darkgray {
+    color: #333;
+    border-color: #333;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkgray:focus, .rf-btn-outline-darkgray.active {
+    color: #fff;
+    background-color: #333;
+}
+
+.rf-btn-outline-darkgray:hover {
+    color: #fff;
+    background-color: #333;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v1-1::after, .rf-btn-outline-darkgray.rf-btn-hover-v1-1:hover::after {
+    background-color: #404040;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v1-2::after, .rf-btn-outline-darkgray.rf-btn-hover-v1-2:hover::after {
+    background-color: #404040;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v1-3::after, .rf-btn-outline-darkgray.rf-btn-hover-v1-3:hover::after {
+    background-color: #404040;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v1-4::after, .rf-btn-outline-darkgray.rf-btn-hover-v1-4:hover::after {
+    background-color: #404040;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v2-1::after, .rf-btn-outline-darkgray.rf-btn-hover-v2-1:hover::after {
+    background-color: #404040;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v2-2::after, .rf-btn-outline-darkgray.rf-btn-hover-v2-2:hover::after {
+    background-color: #404040;
+}
+
+.rf-btn-outline-darkgray.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Light Gray */
+.rf-btn-outline-lightgray {
+    color: #555;
+    border-color: #eee;
+    background-color: transparent;
+}
+
+.rf-btn-outline-lightgray:focus, .rf-btn-outline-lightgray.active {
+    color: #555;
+    background-color: #eee;
+}
+
+.rf-btn-outline-lightgray:hover {
+    color: #555;
+    background-color: #eee;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v1-1::after, .rf-btn-outline-lightgray.rf-btn-hover-v1-1:hover::after {
+    background-color: #fbfbfb;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v1-2::after, .rf-btn-outline-lightgray.rf-btn-hover-v1-2:hover::after {
+    background-color: #fbfbfb;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v1-3::after, .rf-btn-outline-lightgray.rf-btn-hover-v1-3:hover::after {
+    background-color: #fbfbfb;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v1-4::after, .rf-btn-outline-lightgray.rf-btn-hover-v1-4:hover::after {
+    background-color: #fbfbfb;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v2-1::after, .rf-btn-outline-lightgray.rf-btn-hover-v2-1:hover::after {
+    background-color: #fbfbfb;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v2-2::after, .rf-btn-outline-lightgray.rf-btn-hover-v2-2:hover::after {
+    background-color: #fbfbfb;
+}
+
+.rf-btn-outline-lightgray.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Button Outline Red */
+.rf-btn-outline-red {
+    color: #f00;
+    border-color: #f00;
+    background-color: transparent;
+}
+
+.rf-btn-outline-red:focus, .rf-btn-outline-red.active {
+    color: #fff;
+    background-color: #f00;
+}
+
+.rf-btn-outline-red:hover {
+    color: #fff;
+    background-color: #f00;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v1-1::after, .rf-btn-outline-red.rf-btn-hover-v1-1:hover::after {
+    background-color: #ff1a1a;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v1-2::after, .rf-btn-outline-red.rf-btn-hover-v1-2:hover::after {
+    background-color: #ff1a1a;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v1-3::after, .rf-btn-outline-red.rf-btn-hover-v1-3:hover::after {
+    background-color: #ff1a1a;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v1-4::after, .rf-btn-outline-red.rf-btn-hover-v1-4:hover::after {
+    background-color: #ff1a1a;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v2-1::after, .rf-btn-outline-red.rf-btn-hover-v2-1:hover::after {
+    background-color: #ff1a1a;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v2-2::after, .rf-btn-outline-red.rf-btn-hover-v2-2:hover::after {
+    background-color: #ff1a1a;
+}
+
+.rf-btn-outline-red.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Button Outline Red Tomato */
+.rf-btn-outline-lightred {
+    color: #e64b3b;
+    border-color: #e64b3b;
+    background-color: transparent;
+}
+
+.rf-btn-outline-lightred:focus, .rf-btn-outline-lightred.active {
+    color: #fff;
+    background-color: #e64b3b;
+}
+
+.rf-btn-outline-lightred:hover {
+    color: #fff;
+    background-color: #e64b3b;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v1-1::after, .rf-btn-outline-lightred.rf-btn-hover-v1-1:hover::after {
+    background-color: #e96052;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v1-2::after, .rf-btn-outline-lightred.rf-btn-hover-v1-2:hover::after {
+    background-color: #e96052;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v1-3::after, .rf-btn-outline-lightred.rf-btn-hover-v1-3:hover::after {
+    background-color: #e96052;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v1-4::after, .rf-btn-outline-lightred.rf-btn-hover-v1-4:hover::after {
+    background-color: #e96052;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v2-1::after, .rf-btn-outline-lightred.rf-btn-hover-v2-1:hover::after {
+    background-color: #e96052;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v2-2::after, .rf-btn-outline-lightred.rf-btn-hover-v2-2:hover::after {
+    background-color: #e96052;
+}
+
+.rf-btn-outline-lightred.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Dark Red */
+.rf-btn-outline-darkred {
+    color: #a10f2b;
+    border-color: #a10f2b;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkred:focus, .rf-btn-outline-darkred.active {
+    color: #fff;
+    background-color: #a10f2b;
+}
+
+.rf-btn-outline-darkred:hover {
+    color: #fff;
+    background-color: #a10f2b;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v1-1::after, .rf-btn-outline-darkred.rf-btn-hover-v1-1:hover::after {
+    background-color: #b81131;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v1-2::after, .rf-btn-outline-darkred.rf-btn-hover-v1-2:hover::after {
+    background-color: #b81131;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v1-3::after, .rf-btn-outline-darkred.rf-btn-hover-v1-3:hover::after {
+    background-color: #b81131;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v1-4::after, .rf-btn-outline-darkred.rf-btn-hover-v1-4:hover::after {
+    background-color: #b81131;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v2-1::after, .rf-btn-outline-darkred.rf-btn-hover-v2-1:hover::after {
+    background-color: #b81131;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v2-2::after, .rf-btn-outline-darkred.rf-btn-hover-v2-2:hover::after {
+    background-color: #b81131;
+}
+
+.rf-btn-outline-darkred.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Blue */
+.rf-btn-outline-blue {
+    color: #3398dc;
+    border-color: #3398dc;
+    background-color: transparent;
+}
+
+.rf-btn-outline-blue:focus, .rf-btn-outline-blue.active {
+    color: #fff;
+    background-color: #3398dc;
+}
+
+.rf-btn-outline-blue:hover {
+    color: #fff;
+    background-color: #3398dc;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v1-1::after, .rf-btn-outline-blue.rf-btn-hover-v1-1:hover::after {
+    background-color: #49a3e0;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v1-2::after, .rf-btn-outline-blue.rf-btn-hover-v1-2:hover::after {
+    background-color: #49a3e0;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v1-3::after, .rf-btn-outline-blue.rf-btn-hover-v1-3:hover::after {
+    background-color: #49a3e0;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v1-4::after, .rf-btn-outline-blue.rf-btn-hover-v1-4:hover::after {
+    background-color: #49a3e0;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v2-1::after, .rf-btn-outline-blue.rf-btn-hover-v2-1:hover::after {
+    background-color: #49a3e0;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v2-2::after, .rf-btn-outline-blue.rf-btn-hover-v2-2:hover::after {
+    background-color: #49a3e0;
+}
+
+.rf-btn-outline-blue.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Indigo */
+.rf-btn-outline-indigo {
+    color: #4263a3;
+    border-color: #4263a3;
+    background-color: transparent;
+}
+
+.rf-btn-outline-indigo:focus, .rf-btn-outline-indigo.active {
+    color: #fff;
+    background-color: #4263a3;
+}
+
+.rf-btn-outline-indigo:hover {
+    color: #fff;
+    background-color: #4263a3;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v1-1::after, .rf-btn-outline-indigo.rf-btn-hover-v1-1:hover::after {
+    background-color: #496eb5;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v1-2::after, .rf-btn-outline-indigo.rf-btn-hover-v1-2:hover::after {
+    background-color: #496eb5;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v1-3::after, .rf-btn-outline-indigo.rf-btn-hover-v1-3:hover::after {
+    background-color: #496eb5;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v1-4::after, .rf-btn-outline-indigo.rf-btn-hover-v1-4:hover::after {
+    background-color: #496eb5;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v2-1::after, .rf-btn-outline-indigo.rf-btn-hover-v2-1:hover::after {
+    background-color: #496eb5;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v2-2::after, .rf-btn-outline-indigo.rf-btn-hover-v2-2:hover::after {
+    background-color: #496eb5;
+}
+
+.rf-btn-outline-indigo.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Purple */
+.rf-btn-outline-purple {
+    color: #9a69cb;
+    border-color: #9a69cb;
+    background-color: transparent;
+}
+
+.rf-btn-outline-purple:focus, .rf-btn-outline-purple.active {
+    color: #fff;
+    background-color: #9a69cb;
+}
+
+.rf-btn-outline-purple:hover {
+    color: #fff;
+    background-color: #9a69cb;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v1-1::after, .rf-btn-outline-purple.rf-btn-hover-v1-1:hover::after {
+    background-color: #a77cd2;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v1-2::after, .rf-btn-outline-purple.rf-btn-hover-v1-2:hover::after {
+    background-color: #a77cd2;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v1-3::after, .rf-btn-outline-purple.rf-btn-hover-v1-3:hover::after {
+    background-color: #a77cd2;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v1-4::after, .rf-btn-outline-purple.rf-btn-hover-v1-4:hover::after {
+    background-color: #a77cd2;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v2-1::after, .rf-btn-outline-purple.rf-btn-hover-v2-1:hover::after {
+    background-color: #a77cd2;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v2-2::after, .rf-btn-outline-purple.rf-btn-hover-v2-2:hover::after {
+    background-color: #a77cd2;
+}
+
+.rf-btn-outline-purple.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Dark Purple */
+.rf-btn-outline-darkpurple {
+    color: #6639b6;
+    border-color: #6639b6;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkpurple:focus, .rf-btn-outline-darkpurple.active {
+    color: #fff;
+    background-color: #6639b6;
+}
+
+.rf-btn-outline-darkpurple:hover {
+    color: #fff;
+    background-color: #6639b6;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v1-1::after, .rf-btn-outline-darkpurple.rf-btn-hover-v1-1:hover::after {
+    background-color: #7244c4;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v1-2::after, .rf-btn-outline-darkpurple.rf-btn-hover-v1-2:hover::after {
+    background-color: #7244c4;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v1-3::after, .rf-btn-outline-darkpurple.rf-btn-hover-v1-3:hover::after {
+    background-color: #7244c4;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v1-4::after, .rf-btn-outline-darkpurple.rf-btn-hover-v1-4:hover::after {
+    background-color: #7244c4;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v2-1::after, .rf-btn-outline-darkpurple.rf-btn-hover-v2-1:hover::after {
+    background-color: #7244c4;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v2-2::after, .rf-btn-outline-darkpurple.rf-btn-hover-v2-2:hover::after {
+    background-color: #7244c4;
+}
+
+.rf-btn-outline-darkpurple.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Pink */
+.rf-btn-outline-pink {
+    color: #e81c62;
+    border-color: #e81c62;
+    background-color: transparent;
+}
+
+.rf-btn-outline-pink:focus, .rf-btn-outline-pink.active {
+    color: #fff;
+    background-color: #e81c62;
+}
+
+.rf-btn-outline-pink:hover {
+    color: #fff;
+    background-color: #e81c62;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v1-1::after, .rf-btn-outline-pink.rf-btn-hover-v1-1:hover::after {
+    background-color: #ea3372;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v1-2::after, .rf-btn-outline-pink.rf-btn-hover-v1-2:hover::after {
+    background-color: #ea3372;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v1-3::after, .rf-btn-outline-pink.rf-btn-hover-v1-3:hover::after {
+    background-color: #ea3372;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v1-4::after, .rf-btn-outline-pink.rf-btn-hover-v1-4:hover::after {
+    background-color: #ea3372;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v2-1::after, .rf-btn-outline-pink.rf-btn-hover-v2-1:hover::after {
+    background-color: #ea3372;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v2-2::after, .rf-btn-outline-pink.rf-btn-hover-v2-2:hover::after {
+    background-color: #ea3372;
+}
+
+.rf-btn-outline-pink.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Orange */
+.rf-btn-outline-orange {
+    color: #e57d20;
+    border-color: #e57d20;
+    background-color: transparent;
+}
+
+.rf-btn-outline-orange:focus, .rf-btn-outline-orange.active {
+    color: #fff;
+    background-color: #e57d20;
+}
+
+.rf-btn-outline-orange:hover {
+    color: #fff;
+    background-color: #e57d20;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v1-1::after, .rf-btn-outline-orange.rf-btn-hover-v1-1:hover::after {
+    background-color: #e88a37;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v1-2::after, .rf-btn-outline-orange.rf-btn-hover-v1-2:hover::after {
+    background-color: #e88a37;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v1-3::after, .rf-btn-outline-orange.rf-btn-hover-v1-3:hover::after {
+    background-color: #e88a37;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v1-4::after, .rf-btn-outline-orange.rf-btn-hover-v1-4:hover::after {
+    background-color: #e88a37;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v2-1::after, .rf-btn-outline-orange.rf-btn-hover-v2-1:hover::after {
+    background-color: #e88a37;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v2-2::after, .rf-btn-outline-orange.rf-btn-hover-v2-2:hover::after {
+    background-color: #e88a37;
+}
+
+.rf-btn-outline-orange.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Deep Orange */
+.rf-btn-outline-deeporange {
+    color: #fe541e;
+    border-color: #fe541e;
+    background-color: transparent;
+}
+
+.rf-btn-outline-deeporange:focus, .rf-btn-outline-deeporange.active {
+    color: #fff;
+    background-color: #fe541e;
+}
+
+.rf-btn-outline-deeporange:hover {
+    color: #fff;
+    background-color: #fe541e;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v1-1::after, .rf-btn-outline-deeporange.rf-btn-hover-v1-1:hover::after {
+    background-color: #fe6737;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v1-2::after, .rf-btn-outline-deeporange.rf-btn-hover-v1-2:hover::after {
+    background-color: #fe6737;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v1-3::after, .rf-btn-outline-deeporange.rf-btn-hover-v1-3:hover::after {
+    background-color: #fe6737;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v1-4::after, .rf-btn-outline-deeporange.rf-btn-hover-v1-4:hover::after {
+    background-color: #fe6737;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v2-1::after, .rf-btn-outline-deeporange.rf-btn-hover-v2-1:hover::after {
+    background-color: #fe6737;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v2-2::after, .rf-btn-outline-deeporange.rf-btn-hover-v2-2:hover::after {
+    background-color: #fe6737;
+}
+
+.rf-btn-outline-deeporange.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Yellow */
+.rf-btn-outline-yellow {
+    color: #555;
+    border-color: #ebc71d;
+    background-color: transparent;
+}
+
+.rf-btn-outline-yellow:focus, .rf-btn-outline-yellow.active {
+    color: #555;
+    background-color: #ebc71d;
+}
+
+.rf-btn-outline-yellow:hover {
+    color: #555;
+    background-color: #ebc71d;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v1-1::after, .rf-btn-outline-yellow.rf-btn-hover-v1-1:hover::after {
+    background-color: #edcd34;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v1-2::after, .rf-btn-outline-yellow.rf-btn-hover-v1-2:hover::after {
+    background-color: #edcd34;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v1-3::after, .rf-btn-outline-yellow.rf-btn-hover-v1-3:hover::after {
+    background-color: #edcd34;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v1-4::after, .rf-btn-outline-yellow.rf-btn-hover-v1-4:hover::after {
+    background-color: #edcd34;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v2-1::after, .rf-btn-outline-yellow.rf-btn-hover-v2-1:hover::after {
+    background-color: #edcd34;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v2-2::after, .rf-btn-outline-yellow.rf-btn-hover-v2-2:hover::after {
+    background-color: #edcd34;
+}
+
+.rf-btn-outline-yellow.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Aqua */
+.rf-btn-outline-aqua {
+    color: #29d6e6;
+    border-color: #29d6e6;
+    background-color: transparent;
+}
+
+.rf-btn-outline-aqua:focus, .rf-btn-outline-aqua.active {
+    color: #fff;
+    background-color: #29d6e6;
+}
+
+.rf-btn-outline-aqua:hover {
+    color: #fff;
+    background-color: #29d6e6;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v1-1::after, .rf-btn-outline-aqua.rf-btn-hover-v1-1:hover::after {
+    background-color: #40dae9;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v1-2::after, .rf-btn-outline-aqua.rf-btn-hover-v1-2:hover::after {
+    background-color: #40dae9;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v1-3::after, .rf-btn-outline-aqua.rf-btn-hover-v1-3:hover::after {
+    background-color: #40dae9;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v1-4::after, .rf-btn-outline-aqua.rf-btn-hover-v1-4:hover::after {
+    background-color: #40dae9;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v2-1::after, .rf-btn-outline-aqua.rf-btn-hover-v2-1:hover::after {
+    background-color: #40dae9;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v2-2::after, .rf-btn-outline-aqua.rf-btn-hover-v2-2:hover::after {
+    background-color: #40dae9;
+}
+
+.rf-btn-outline-aqua.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Cyan */
+.rf-btn-outline-cyan {
+    color: #00bed6;
+    border-color: #00bed6;
+    background-color: transparent;
+}
+
+.rf-btn-outline-cyan:focus, .rf-btn-outline-cyan.active {
+    color: #fff;
+    background-color: #00bed6;
+}
+
+.rf-btn-outline-cyan:hover {
+    color: #fff;
+    background-color: #00bed6;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v1-1::after, .rf-btn-outline-cyan.rf-btn-hover-v1-1:hover::after {
+    background-color: #00d5f0;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v1-2::after, .rf-btn-outline-cyan.rf-btn-hover-v1-2:hover::after {
+    background-color: #00d5f0;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v1-3::after, .rf-btn-outline-cyan.rf-btn-hover-v1-3:hover::after {
+    background-color: #00d5f0;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v1-4::after, .rf-btn-outline-cyan.rf-btn-hover-v1-4:hover::after {
+    background-color: #00d5f0;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v2-1::after, .rf-btn-outline-cyan.rf-btn-hover-v2-1:hover::after {
+    background-color: #00d5f0;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v2-2::after, .rf-btn-outline-cyan.rf-btn-hover-v2-2:hover::after {
+    background-color: #00d5f0;
+}
+
+.rf-btn-outline-cyan.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Teal */
+.rf-btn-outline-teal {
+    color: #18ba9b;
+    border-color: #18ba9b;
+    background-color: transparent;
+}
+
+.rf-btn-outline-teal:focus, .rf-btn-outline-teal.active {
+    color: #fff;
+    background-color: #18ba9b;
+}
+
+.rf-btn-outline-teal:hover {
+    color: #fff;
+    background-color: #18ba9b;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v1-1::after, .rf-btn-outline-teal.rf-btn-hover-v1-1:hover::after {
+    background-color: #1bd1ae;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v1-2::after, .rf-btn-outline-teal.rf-btn-hover-v1-2:hover::after {
+    background-color: #1bd1ae;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v1-3::after, .rf-btn-outline-teal.rf-btn-hover-v1-3:hover::after {
+    background-color: #1bd1ae;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v1-4::after, .rf-btn-outline-teal.rf-btn-hover-v1-4:hover::after {
+    background-color: #1bd1ae;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v2-1::after, .rf-btn-outline-teal.rf-btn-hover-v2-1:hover::after {
+    background-color: #1bd1ae;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v2-2::after, .rf-btn-outline-teal.rf-btn-hover-v2-2:hover::after {
+    background-color: #1bd1ae;
+}
+
+.rf-btn-outline-teal.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Brown */
+.rf-btn-outline-brown {
+    color: #9c8061;
+    border-color: #9c8061;
+    background-color: transparent;
+}
+
+.rf-btn-outline-brown:focus, .rf-btn-outline-brown.active {
+    color: #fff;
+    background-color: #9c8061;
+}
+
+.rf-btn-outline-brown:hover {
+    color: #fff;
+    background-color: #9c8061;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v1-1::after, .rf-btn-outline-brown.rf-btn-hover-v1-1:hover::after {
+    background-color: #a68d70;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v1-2::after, .rf-btn-outline-brown.rf-btn-hover-v1-2:hover::after {
+    background-color: #a68d70;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v1-3::after, .rf-btn-outline-brown.rf-btn-hover-v1-3:hover::after {
+    background-color: #a68d70;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v1-4::after, .rf-btn-outline-brown.rf-btn-hover-v1-4:hover::after {
+    background-color: #a68d70;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v2-1::after, .rf-btn-outline-brown.rf-btn-hover-v2-1:hover::after {
+    background-color: #a68d70;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v2-2::after, .rf-btn-outline-brown.rf-btn-hover-v2-2:hover::after {
+    background-color: #a68d70;
+}
+
+.rf-btn-outline-brown.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Outline Button Bluegrey */
+.rf-btn-outline-bluegray {
+    color: #585f69;
+    border-color: #585f69;
+    background-color: transparent;
+}
+
+.rf-btn-outline-bluegray:focus, .rf-btn-outline-bluegray.active {
+    color: #fff;
+    background-color: #585f69;
+}
+
+.rf-btn-outline-bluegray:hover {
+    color: #fff;
+    background-color: #585f69;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v1-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v1-1::after, .rf-btn-outline-bluegray.rf-btn-hover-v1-1:hover::after {
+    background-color: #646c77;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v1-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v1-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v1-2::after, .rf-btn-outline-bluegray.rf-btn-hover-v1-2:hover::after {
+    background-color: #646c77;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v1-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v1-3 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v1-3::after, .rf-btn-outline-bluegray.rf-btn-hover-v1-3:hover::after {
+    background-color: #646c77;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v1-3:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v1-4 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v1-4::after, .rf-btn-outline-bluegray.rf-btn-hover-v1-4:hover::after {
+    background-color: #646c77;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v1-4:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v2-1 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v2-1::after, .rf-btn-outline-bluegray.rf-btn-hover-v2-1:hover::after {
+    background-color: #646c77;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v2-1:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v2-2 {
+    overflow: hidden;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v2-2::after, .rf-btn-outline-bluegray.rf-btn-hover-v2-2:hover::after {
+    background-color: #646c77;
+}
+
+.rf-btn-outline-bluegray.rf-btn-hover-v2-2:hover {
+    overflow: hidden;
+    background-color: transparent;
+}
+
+/* Button Facebook */
+.rf-btn-outline-facebook {
+    color: #3b5998;
+    border-color: #3b5998;
+    background-color: transparent;
+}
+
+.rf-btn-outline-facebook:focus, .rf-btn-outline-facebook.active {
+    color: #fff;
+    background-color: #3b5998;
+}
+
+.rf-btn-outline-facebook:hover {
+    color: #fff;
+    background-color: #3b5998;
+}
+
+/* Button Twitter */
+.rf-btn-outline-twitter {
+    color: #00acee;
+    border-color: #00acee;
+    background-color: transparent;
+}
+
+.rf-btn-outline-twitter:focus, .rf-btn-outline-twitter.active {
+    color: #fff;
+    background-color: #00acee;
+}
+
+.rf-btn-outline-twitter:hover {
+    color: #fff;
+    background-color: #00acee;
+}
+
+/* Button Dribbble */
+.rf-btn-outline-dribbble {
+    color: #ea4c89;
+    border-color: #ea4c89;
+    background-color: transparent;
+}
+
+.rf-btn-outline-dribbble:focus, .rf-btn-outline-dribbble.active {
+    color: #fff;
+    background-color: #ea4c89;
+}
+
+.rf-btn-outline-dribbble:hover {
+    color: #fff;
+    background-color: #ea4c89;
+}
+
+/* Gradient Style v1 */
+.rf-btn-gradient-v1 {
+    color: #fff;
+    background: -webkit-gradient(linear, left top, right top, from(#4776E6), to(#8E54E9)) !important;
+    background: -webkit-linear-gradient(left, #4776E6 0%, #8E54E9 100%) !important;
+    background: -o-linear-gradient(left, #4776E6 0%, #8E54E9 100%) !important;
+    background: linear-gradient(to right, #4776E6 0%, #8E54E9 100%) !important;
+    -webkit-border-image: -webkit-gradient(linear, left top, right top, from(#4776E6), to(#8E54E9));
+    -webkit-border-image: -webkit-linear-gradient(left, #4776E6 0%, #8E54E9 100%);
+    -o-border-image: -o-linear-gradient(left, #4776E6 0%, #8E54E9 100%);
+    border-image: -webkit-gradient(linear, left top, right top, from(#4776E6), to(#8E54E9));
+    border-image: linear-gradient(to right, #4776E6 0%, #8E54E9 100%);
+    border-image-slice: 1;
+}
+
+.rf-btn-gradient-v1:hover, .rf-btn-gradient-v1:focus, .rf-btn-gradient-v1.active {
+    opacity: .9;
+    color: #fff;
+}
+
+/* Gradient Style v2 */
+.rf-btn-gradient-v2 {
+    color: #fff;
+    background: -webkit-gradient(linear, left top, right top, from(#E040FB), to(#00BCD4)) !important;
+    background: -webkit-linear-gradient(left, #E040FB 0%, #00BCD4 100%) !important;
+    background: -o-linear-gradient(left, #E040FB 0%, #00BCD4 100%) !important;
+    background: linear-gradient(to right, #E040FB 0%, #00BCD4 100%) !important;
+    -webkit-border-image: -webkit-gradient(linear, left top, right top, from(#E040FB), to(#00BCD4));
+    -webkit-border-image: -webkit-linear-gradient(left, #E040FB 0%, #00BCD4 100%);
+    -o-border-image: -o-linear-gradient(left, #E040FB 0%, #00BCD4 100%);
+    border-image: -webkit-gradient(linear, left top, right top, from(#E040FB), to(#00BCD4));
+    border-image: linear-gradient(to right, #E040FB 0%, #00BCD4 100%);
+    border-image-slice: 1;
+}
+
+.rf-btn-gradient-v2:hover, .rf-btn-gradient-v2:focus, .rf-btn-gradient-v2.active {
+    opacity: .9;
+    color: #fff;
+}
+
+/* Gradient Style v1 */
+.rf-btn-outline-gradient-v1 {
+    color: #555;
+    background: transparent;
+    -webkit-border-image: -webkit-gradient(linear, left top, right top, from(#4776E6), to(#8E54E9));
+    -webkit-border-image: -webkit-linear-gradient(left, #4776E6 0%, #8E54E9 100%);
+    -o-border-image: -o-linear-gradient(left, #4776E6 0%, #8E54E9 100%);
+    border-image: -webkit-gradient(linear, left top, right top, from(#4776E6), to(#8E54E9));
+    border-image: linear-gradient(to right, #4776E6 0%, #8E54E9 100%);
+    border-image-slice: 1;
+}
+
+.rf-btn-outline-gradient-v1:hover, .rf-btn-outline-gradient-v1:focus, .rf-btn-outline-gradient-v1.active {
+    background: -webkit-gradient(linear, left top, right top, from(#4776E6), to(#8E54E9));
+    background: -webkit-linear-gradient(left, #4776E6 0%, #8E54E9 100%);
+    background: -o-linear-gradient(left, #4776E6 0%, #8E54E9 100%);
+    background: linear-gradient(to right, #4776E6 0%, #8E54E9 100%);
+    color: #fff;
+}
+
+/* Gradient Style v2 */
+.rf-btn-outline-gradient-v2 {
+    color: #555;
+    background: transparent;
+    -webkit-border-image: -webkit-gradient(linear, left top, right top, from(#E040FB), to(#00BCD4));
+    -webkit-border-image: -webkit-linear-gradient(left, #E040FB 0%, #00BCD4 100%);
+    -o-border-image: -o-linear-gradient(left, #E040FB 0%, #00BCD4 100%);
+    border-image: -webkit-gradient(linear, left top, right top, from(#E040FB), to(#00BCD4));
+    border-image: linear-gradient(to right, #E040FB 0%, #00BCD4 100%);
+    border-image-slice: 1;
+}
+
+.rf-btn-outline-gradient-v2:hover, .rf-btn-outline-gradient-v2:focus, .rf-btn-outline-gradient-v2.active {
+    background: -webkit-gradient(linear, left top, right top, from(#E040FB), to(#00BCD4));
+    background: -webkit-linear-gradient(left, #E040FB 0%, #00BCD4 100%);
+    background: -o-linear-gradient(left, #E040FB 0%, #00BCD4 100%);
+    background: linear-gradient(to right, #E040FB 0%, #00BCD4 100%);
+    color: #fff;
+}
+
+/* Material Styles
+------------------------------------*/
+.rf-btn-raised,
+.rf-btn-raised:active:focus,
+.rf-btn-raised:focus {
+    -webkit-box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
+    box-shadow: 0 2px 2px 0 rgba(0, 0, 0, 0.14), 0 3px 1px -2px rgba(0, 0, 0, 0.2), 0 1px 5px 0 rgba(0, 0, 0, 0.12);
+}
+
+/*------------------------------------
+  Material: Floating
+------------------------------------*/
+.rf-btn-floating {
+    width: 2.85714rem;
+    height: 2.85714rem;
+    padding: 0;
+    border-radius: 50%;
+    vertical-align: middle;
+    overflow: hidden;
+    line-height: 2.85714rem;
+}
+
+.rf-btn-floating i {
+    font-size: 1.6rem;
+    line-height: 2.71429rem;
+}
+
+.rf-btn-floating.rf-halfway-fab {
+    position: absolute;
+    right: 1.71429rem;
+    bottom: -1.42857rem;
+}
+
+.rf-btn-floating.rf-halfway-fab--left {
+    right: auto;
+    left: 1.71429rem;
+}
+
+.rf-btn-floating--large {
+    width: 4rem;
+    height: 4rem;
+    line-height: 4rem;
+}
+
+.rf-btn-floating--large i {
+    font-size: 1.6rem;
+    line-height: 3.85714rem;
+}
+
+.rf-btn-floating--large.rf-halfway-fab {
+    bottom: -2rem;
+}
+
+button.rf-btn-floating {
+    border: none;
+}
+
+/*------------------------------------
+  Material: Flat
+------------------------------------*/
+.rf-btn-flat {
+    color: #555;
+    background-color: transparent;
+}
+
+.rf-btn-flat:hover {
+    background-color: rgba(221, 221, 221, 0.4);
+}
+
+.rf-btn-flat:hover, .rf-btn-flat:focus {
+    color: #555;
+}

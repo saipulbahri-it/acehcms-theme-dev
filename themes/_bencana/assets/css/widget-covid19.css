@@ -1,0 +1,112 @@
+   .small-card {
+    background: #fcfeff;
+    padding: 6px 16px;
+    position: relative;
+    border: 1px solid #e8f5fc;
+    border-radius: 4px;
+    margin-bottom: 30px;
+    min-height: 200px;
+    margin-top: 30px;
+}
+
+.margin-lr-min-16 {
+    margin-left: -16px; 
+    margin-right: -16px;
+}
+
+.card-inner i.small-card-icon {
+    font-size: 25pt;
+    font-weight: 200;
+    padding-top: 10px;
+}
+.font-weight-light {
+    font-weight: 300;
+    letter-spacing: 0.5px;
+    font-size: 11pt;
+}
+
+.card-inner-left h5 small {
+    font-size: 11pt;
+    margin-top: 8px;
+    display: inline-block;
+    letter-spacing: 0.9px;
+}
+
+.card-footer {
+    border-radius: 0px !important;
+    min-height: 105px;
+}
+
+.card-footer h5 small {
+    font-size: 9pt;
+    font-weight: 400;
+    letter-spacing: 0.8px;
+    margin-bottom: 5px;
+    display: inline-block;
+    color: #ffffff;
+    margin-left: -12px;
+    margin-right: -12px;
+}
+
+.card-inner-right {
+    margin: 15px 0px;
+}
+
+.card-inner-left {
+    margin: 10px 0px;
+    min-height: 97px;
+    text-align: left !important;
+    letter-spacing: 0.5px;
+}
+
+.card-inner-right h5 {
+    font-size: 22pt;
+    margin-top: 10px;
+}
+
+.bg-covid-pink{
+    background: #ff7c80;
+}
+
+.bg-covid-hijau{
+    background: #70ad46;
+}
+
+.bg-covid-merah{
+    background: #E71B44;
+}
+
+.bg-covid-kuning{
+    background: #f89709;
+}
+
+.bg-covid-biru{
+    background: #4d6bff;
+}
+
+.text-pink{
+    color: #ff7c80;
+}
+
+.text-hijau{
+    color: #70ad46;
+}
+
+.text-merah{
+    color: #E71B44;
+}
+
+.text-kuning{
+    color: #f89709;
+}
+
+.text-biru{
+    color: #4d6bff;
+}
+
+.card-footer big {
+    display: inline-block;
+    margin-top: 12px;
+    color: #ffffff;
+    /*font-size: 15pt;*/
+}

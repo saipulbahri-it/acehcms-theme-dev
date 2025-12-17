@@ -1,0 +1,130 @@
+<footer class="mt-4 pt-4">
+    <div class="slim-line"></div>
+    <div class="end-footer pt-3">
+        <div class="container">
+            <div class="row justify-content-end">
+                <div class="col-lg-4 rf-mb-30 rf-my-30--md">
+                    <cms:widgets name="widget_footer_1"></cms:widgets>
+                </div>
+
+                <div class="col-sm-10 col-lg-6 ml-auto rf-mb-30 rf-my-30--md">
+                    <div class="row">
+                        <div class="col-md-4 mb-3 px-0">
+                            <cms:widgets name="widget_footer_2"></cms:widgets>
+                        </div>
+                        <div class="col-md-4 mb-3 px-0">
+                            <cms:widgets name="widget_footer_3"></cms:widgets>
+                        </div>
+                        <div class="col-md-4 mb-3 px-0">
+                            <cms:widgets name="widget_footer_4"></cms:widgets>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!-- JS Global Compulsory -->
+<script src="/themes/_bencana/assets/js/instagram.js" ></script>
+<script src="/themes/_bencana/assets/js/jquery-3.3.1.min.js" ></script>
+<script src="/themes/_bencana/assets/js/popper.min.js"></script>
+<script src="https://cdn.acehcms.id/bootstrap/4/js/bootstrap.min.js"></script>
+<script src="https://cdn.datatables.net/2.1.5/js/dataTables.js"></script>
+<!--<script src="https://cdn.datatables.net/1.10.19/js/jquery.dataTables.min.js" type="text/javascript" charset="utf8" ></script> -->
+<!--<script src="https://cdn.datatables.net/2.1.5/js/dataTables.bootstrap4.min.js" ></script> -->
+
+<!-- JS Implementing Plugins -->
+<script src="/themes/_bencana/assets/vendor/slick/slick.min.js"></script>
+<script src="/themes/_bencana/assets/vendor/svg-injector/dist/svg-injector.min.js"></script>
+<script src="/themes/_bencana/assets/js/jquery.fancybox.min.js"></script>
+
+<!-- JS RFVenom Corebase -->
+<script src="/themes/_bencana/assets/js/RFVenom.core.js"></script>
+<script src="/themes/_bencana/assets/js/rf-component/rf.slick-carousel.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/progressive-image.js/dist/progressive-image.js"></script>
+<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.min.js"></script>
+<script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.plugins.min.js"></script>
+<!-- JS AcehCMS -->
+<script src="/themes/_bencana/script.js"></script>
+
+<script src="/widgets.js"></script>
+<script src="/acehcms.js"></script>
+<script src="/custom.js"></script>
+
+<!-- JS Plugins Init. -->
+
+<script type="text/javascript">
+
+    CMS.Loaded(function(){
+        fetch("/cuaca.json").then(function (response) {
+            if (response.status != 200) {
+                console.log("JSON Cuaca sedang tidak dapat diakses.")
+                return;
+            }
+
+            response.json().then(function (data) {
+                let kota_id = (CMS_Setting('theme_config')['kota_id'] === "") ? '501397'
+                    : (CMS_Setting('theme_config')['kota_id'] == null) ? '501397'
+                        : CMS_Setting('theme_config')['kota_id'];
+                let date = Object.keys(data[kota_id])[1];
+                let h = new Date().getHours();
+
+                const filter = Object.assign({}, ...data[kota_id][date].filter(data => h >= data.hour && h < data.hour + 6));
+                let kota = data[kota_id]['kota'];
+                let icon = filter.icon;
+                let suhu = filter.suhu;
+                let cuaca = '<img src="/assets/img/cuaca/' + icon + '.svg" class="weather-icon icon">';
+
+                
+                $('#temperatur').text(suhu);
+                $('#weather-area').text(kota);
+                $('#icon-weather').html(cuaca);
+
+            })
+        })
+    });
+    // Attach listener function on state changes
+
+    $(function () {
+        $('[data-toggle="tooltip"]').tooltip()
+    })
+
+    CMS.Loaded(function(){
+        window.instgrm.Embeds.process();
+        //Pengecekan SearchInput dan Disable Button 
+        $('#search').keyup(function(){
+          if($(this).val().length > 0 ){
+            $('#btn-search').removeAttr("disabled");
+          }else{
+            $('#btn-search').attr('disabled', 'disabled');
+          }
+        });
+
+        $( "#search" ).keypress(function(event) {
+            var keyCode = (event.keyCode ? event.keyCode : event.which);
+            if (keyCode == 13) {
+                search(document.getElementById('search').value);
+                document.getElementById('search').value = "";
+            }
+        });
+    });
+
+    CMS.Ready(function(){
+
+        $(".background-popup").fadeOut();
+
+        $(".cms-pejabat").removeClass('cms-list-scroll').addClass("js-carousel");
+        $('.cms-pejabat').attr('data-vertical', 'true');
+        $('.cms-pejabat').attr('data-autoplay', '4000');
+        $('.cms-pejabat').attr('data-infinite', 'true');
+        $('.cms-pejabat').attr('data-slides-show', '5');
+        $.RFVCore.components.RFVSlickCarousel.init('.js-carousel');
+        $('.lazy').lazy({
+            delay:1000,
+            effect: "fadeIn",
+            effectTime: 2000,
+            threshold: 0
+        }); 
+    });
+</script>

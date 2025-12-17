@@ -1,0 +1,2147 @@
+/*------------------------------------
+  Icons Styles
+------------------------------------*/
+.rf-icon-v1,
+.rf-icon-v2,
+.rf-icon-v3,
+.rf-icon-v4 {
+    position: relative;
+    display: inline-block;
+    text-align: center;
+    -webkit-transition: all .2s ease-in-out;
+    -o-transition: all .2s ease-in-out;
+    transition: all .2s ease-in-out;
+}
+
+.rf-icon-v1:hover,
+.rf-icon-v2:hover,
+.rf-icon-v3:hover,
+.rf-icon-v4:hover {
+    text-decoration: none;
+}
+
+.rf-icon-v1::before,
+.rf-icon-v2::before,
+.rf-icon-v3::before {
+    display: block;
+}
+
+.rf-icon-v1 > i,
+.rf-icon-v2 > i,
+.rf-icon-v3 > i,
+.rf-icon-v4 > span > i {
+    position: relative;
+    top: 50%;
+    display: block;
+    -webkit-transform: translateY(-50%);
+    -ms-transform: translateY(-50%);
+    transform: translateY(-50%);
+    z-index: 2;
+}
+
+[class*="rf-icon-v"] .rf-line-icon-pro {
+    -webkit-transform: translateY(-45%);
+    -ms-transform: translateY(-45%);
+    transform: translateY(-45%);
+}
+
+.rf-icon-rotation {
+    -webkit-transform: rotate(45deg);
+    -ms-transform: rotate(45deg);
+    transform: rotate(45deg);
+}
+
+.rf-icon-rotation .rf-icon__elem {
+    -webkit-transform: rotate(-45deg) translate(15%, -30%);
+    -ms-transform: rotate(-45deg) translate(15%, -30%);
+    transform: rotate(-45deg) translate(15%, -30%);
+}
+
+.rf-icon-rotation .rf-line-icon-pro {
+    -webkit-transform: rotate(-45deg) translate(25%, -30%);
+    -ms-transform: rotate(-45deg) translate(25%, -30%);
+    transform: rotate(-45deg) translate(25%, -30%);
+}
+
+/*------------------------------------
+  Icon-v1
+------------------------------------*/
+.rf-icon-v1,
+.rf-icon-v1 .rf-icon__elem-regular,
+.rf-icon-v1 .rf-icon__elem-hover {
+    width: 2.57143rem;
+    height: 2.57143rem;
+    font-size: 1.42857rem;
+}
+
+.rf-icon-v1.rf-icon-size--xs,
+.rf-icon-v1.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v1.rf-icon-size--xs .rf-icon__elem-hover {
+    width: 1.64286rem;
+    height: 1.64286rem;
+    font-size: 0.92857rem;
+}
+
+.rf-icon-v1.rf-icon-size--sm,
+.rf-icon-v1.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v1.rf-icon-size--sm .rf-icon__elem-hover {
+    width: 2.28571rem;
+    height: 2.28571rem;
+    font-size: 1.28571rem;
+}
+
+.rf-icon-v1.rf-icon-size--lg,
+.rf-icon-v1.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v1.rf-icon-size--lg .rf-icon__elem-hover {
+    width: 4.5rem;
+    height: 4.5rem;
+    font-size: 2.5rem;
+}
+
+.rf-icon-v1.rf-icon-size--xl,
+.rf-icon-v1.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v1.rf-icon-size--xl .rf-icon__elem-hover {
+    width: 5.14286rem;
+    height: 5.14286rem;
+    font-size: 2.85714rem;
+}
+
+.rf-icon-v1.rf-icon-size--2xl,
+.rf-icon-v1.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v1.rf-icon-size--2xl .rf-icon__elem-hover {
+    width: 5.85714rem;
+    height: 5.85714rem;
+    font-size: 3.57143rem;
+}
+
+.rf-icon-v1.rf-icon-size--3xl,
+.rf-icon-v1.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v1.rf-icon-size--3xl .rf-icon__elem-hover {
+    width: 8rem;
+    height: 8rem;
+    font-size: 5.71429rem;
+}
+
+/*------------------------------------
+  Icon-v2
+------------------------------------*/
+.rf-icon-v2, .rf-icon-v2 .rf-icon__elem-regular,
+.rf-icon-v2 .rf-icon__elem-hover, .rf-icon-v3, .rf-icon-v3 .rf-icon__elem-regular,
+.rf-icon-v3 .rf-icon__elem-hover, .rf-icon-v4 .rf-icon-v4-inner, .rf-icon-v4 .rf-icon__elem-regular,
+.rf-icon-v4 .rf-icon__elem-hover, .rf-icon-v5 {
+    width: 3.92857rem;
+    height: 3.92857rem;
+    font-size: 1.57143rem;
+}
+
+.rf-icon-v2.rf-icon-size--xs,
+.rf-icon-v2.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--xs .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--xs,
+.rf-icon-v3.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--xs .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--xs .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--xs .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--xs {
+    width: 2.14286rem;
+    height: 2.14286rem;
+    font-size: 0.92857rem;
+}
+
+.rf-icon-v2.rf-icon-size--sm,
+.rf-icon-v2.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--sm .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--sm,
+.rf-icon-v3.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--sm .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--sm .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--sm .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--sm {
+    width: 2.85714rem;
+    height: 2.85714rem;
+    font-size: 1.28571rem;
+}
+
+.rf-icon-v2.rf-icon-size--lg,
+.rf-icon-v2.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--lg .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--lg,
+.rf-icon-v3.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--lg .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--lg .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--lg .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--lg {
+    width: 5rem;
+    height: 5rem;
+    font-size: 2.14286rem;
+}
+
+.rf-icon-v2.rf-icon-size--xl,
+.rf-icon-v2.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--xl .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--xl,
+.rf-icon-v3.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--xl .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--xl .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--xl .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--xl {
+    width: 6.42857rem;
+    height: 6.42857rem;
+    font-size: 2.85714rem;
+}
+
+.rf-icon-v2.rf-icon-size--2xl,
+.rf-icon-v2.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--2xl .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--2xl,
+.rf-icon-v3.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--2xl .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--2xl .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--2xl .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--2xl {
+    width: 7.14286rem;
+    height: 7.14286rem;
+    font-size: 3.21429rem;
+}
+
+.rf-icon-v2.rf-icon-size--3xl,
+.rf-icon-v2.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--3xl .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--3xl,
+.rf-icon-v3.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--3xl .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--3xl .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--3xl .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--3xl {
+    width: 9.28571rem;
+    height: 9.28571rem;
+    font-size: 3.57143rem;
+}
+
+.rf-icon-v2 {
+    border-width: 1px;
+    border-style: solid;
+}
+
+.rf-icon-v2.rf-icon-size--2xl,
+.rf-icon-v2.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--2xl .rf-icon__elem-hover {
+    border-width: 1.5px;
+}
+
+.rf-icon-v2.rf-icon-size--3xl,
+.rf-icon-v2.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--3xl .rf-icon__elem-hover {
+    border-width: 1.5px;
+}
+
+/*------------------------------------
+  Icon-v3
+------------------------------------*/
+.rf-icon-v2, .rf-icon-v2 .rf-icon__elem-regular,
+.rf-icon-v2 .rf-icon__elem-hover, .rf-icon-v3, .rf-icon-v3 .rf-icon__elem-regular,
+.rf-icon-v3 .rf-icon__elem-hover, .rf-icon-v4 .rf-icon-v4-inner, .rf-icon-v4 .rf-icon__elem-regular,
+.rf-icon-v4 .rf-icon__elem-hover, .rf-icon-v5 {
+    width: 3.92857rem;
+    height: 3.92857rem;
+    font-size: 1.57143rem;
+}
+
+.rf-icon-v2.rf-icon-size--xs,
+.rf-icon-v2.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--xs .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--xs,
+.rf-icon-v3.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--xs .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--xs .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--xs .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--xs {
+    width: 2.14286rem;
+    height: 2.14286rem;
+    font-size: 0.92857rem;
+}
+
+.rf-icon-v2.rf-icon-size--sm,
+.rf-icon-v2.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--sm .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--sm,
+.rf-icon-v3.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--sm .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--sm .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--sm .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--sm {
+    width: 2.85714rem;
+    height: 2.85714rem;
+    font-size: 1.28571rem;
+}
+
+.rf-icon-v2.rf-icon-size--lg,
+.rf-icon-v2.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--lg .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--lg,
+.rf-icon-v3.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--lg .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--lg .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--lg .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--lg {
+    width: 5rem;
+    height: 5rem;
+    font-size: 2.14286rem;
+}
+
+.rf-icon-v2.rf-icon-size--xl,
+.rf-icon-v2.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--xl .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--xl,
+.rf-icon-v3.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--xl .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--xl .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--xl .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--xl {
+    width: 6.42857rem;
+    height: 6.42857rem;
+    font-size: 2.85714rem;
+}
+
+.rf-icon-v2.rf-icon-size--2xl,
+.rf-icon-v2.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--2xl .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--2xl,
+.rf-icon-v3.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--2xl .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--2xl .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--2xl .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--2xl {
+    width: 7.14286rem;
+    height: 7.14286rem;
+    font-size: 3.21429rem;
+}
+
+.rf-icon-v2.rf-icon-size--3xl,
+.rf-icon-v2.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--3xl .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--3xl,
+.rf-icon-v3.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--3xl .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--3xl .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--3xl .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--3xl {
+    width: 9.28571rem;
+    height: 9.28571rem;
+    font-size: 3.57143rem;
+}
+
+.rf-icon-v3 {
+    background-color: #eee;
+}
+
+/*------------------------------------
+  Icon-v4
+------------------------------------*/
+.rf-icon-v2, .rf-icon-v2 .rf-icon__elem-regular,
+.rf-icon-v2 .rf-icon__elem-hover, .rf-icon-v3, .rf-icon-v3 .rf-icon__elem-regular,
+.rf-icon-v3 .rf-icon__elem-hover, .rf-icon-v4 .rf-icon-v4-inner, .rf-icon-v4 .rf-icon__elem-regular,
+.rf-icon-v4 .rf-icon__elem-hover, .rf-icon-v5 {
+    width: 3.92857rem;
+    height: 3.92857rem;
+    font-size: 1.57143rem;
+}
+
+.rf-icon-v2.rf-icon-size--xs,
+.rf-icon-v2.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--xs .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--xs,
+.rf-icon-v3.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--xs .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--xs .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--xs .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--xs {
+    width: 2.14286rem;
+    height: 2.14286rem;
+    font-size: 0.92857rem;
+}
+
+.rf-icon-v2.rf-icon-size--sm,
+.rf-icon-v2.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--sm .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--sm,
+.rf-icon-v3.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--sm .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--sm .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--sm .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--sm {
+    width: 2.85714rem;
+    height: 2.85714rem;
+    font-size: 1.28571rem;
+}
+
+.rf-icon-v2.rf-icon-size--lg,
+.rf-icon-v2.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--lg .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--lg,
+.rf-icon-v3.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--lg .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--lg .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--lg .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--lg {
+    width: 5rem;
+    height: 5rem;
+    font-size: 2.14286rem;
+}
+
+.rf-icon-v2.rf-icon-size--xl,
+.rf-icon-v2.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--xl .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--xl,
+.rf-icon-v3.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--xl .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--xl .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--xl .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--xl {
+    width: 6.42857rem;
+    height: 6.42857rem;
+    font-size: 2.85714rem;
+}
+
+.rf-icon-v2.rf-icon-size--2xl,
+.rf-icon-v2.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--2xl .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--2xl,
+.rf-icon-v3.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--2xl .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--2xl .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--2xl .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--2xl {
+    width: 7.14286rem;
+    height: 7.14286rem;
+    font-size: 3.21429rem;
+}
+
+.rf-icon-v2.rf-icon-size--3xl,
+.rf-icon-v2.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--3xl .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--3xl,
+.rf-icon-v3.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--3xl .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--3xl .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--3xl .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--3xl {
+    width: 9.28571rem;
+    height: 9.28571rem;
+    font-size: 3.57143rem;
+}
+
+.rf-icon-v4 {
+    padding: 0.57143rem;
+    background: transparent !important;
+    border: solid 1px #eee;
+    -webkit-transition: all .1s ease-in-out;
+    -o-transition: all .1s ease-in-out;
+    transition: all .1s ease-in-out;
+}
+
+.rf-icon-v4-inner {
+    position: relative;
+    display: block;
+    overflow: hidden;
+    background-color: #eee;
+}
+
+.rf-icon-v4 .rf-icon-v4-inner {
+    z-index: 1;
+    -webkit-transition: all .2s ease-in-out;
+    -o-transition: all .2s ease-in-out;
+    transition: all .2s ease-in-out;
+}
+
+.rf-icon-v4-rounded-3,
+.rf-icon-v4-rounded-3 .rf-icon-v4-inner {
+    border-radius: 3px;
+}
+
+.rf-icon-v4-rounded-7,
+.rf-icon-v4-rounded-7 .rf-icon-v4-inner {
+    border-radius: 7px;
+}
+
+.rf-icon-v4-rounded-10,
+.rf-icon-v4-rounded-10 .rf-icon-v4-inner {
+    border-radius: 10px;
+}
+
+.rf-icon-v4-rounded-50x,
+.rf-icon-v4-rounded-50x .rf-icon-v4-inner {
+    border-radius: 50%;
+}
+
+.rf-icon-v4-bg-primary {
+    border-color: #72c02c;
+}
+
+.rf-icon-v4-bg-primary .rf-icon-v4-inner {
+    background: #72c02c;
+}
+
+.rf-icon-v4-bg-white {
+    border-color: #fff;
+}
+
+.rf-icon-v4-bg-white .rf-icon-v4-inner {
+    background: #fff;
+}
+
+.rf-icon-v4-bg-gray-light-v3 {
+    border-color: #ddd;
+}
+
+.rf-icon-v4-bg-gray-light-v3 .rf-icon-v4-inner {
+    background: #ddd;
+}
+
+.rf-icon-v4-bg-gray-dark-v3 {
+    border-color: #555;
+}
+
+.rf-icon-v4-bg-gray-dark-v3 .rf-icon-v4-inner {
+    background: #555;
+}
+
+.rf-icon-v4-bg-black {
+    border-color: #000;
+}
+
+.rf-icon-v4-bg-black .rf-icon-v4-inner {
+    background: #000;
+}
+
+.rf-icon-v4-bg-primary--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-primary--hover {
+    border-color: #72c02c;
+}
+
+.rf-icon-v4-bg-primary--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-primary--hover .rf-icon-v4-inner {
+    background: #72c02c;
+}
+
+.rf-icon-v4-bg-white--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-white--hover {
+    border-color: #fff;
+}
+
+.rf-icon-v4-bg-white--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-white--hover .rf-icon-v4-inner {
+    background: #fff;
+}
+
+.rf-icon-v4-bg-gray-light-v3--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-gray-light-v3--hover {
+    border-color: #ddd;
+}
+
+.rf-icon-v4-bg-gray-light-v3--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-gray-light-v3--hover .rf-icon-v4-inner {
+    background: #ddd;
+}
+
+.rf-icon-v4-bg-gray-dark-v3--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-gray-dark-v3--hover {
+    border-color: #555;
+}
+
+.rf-icon-v4-bg-gray-dark-v3--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-gray-dark-v3--hover .rf-icon-v4-inner {
+    background: #555;
+}
+
+.rf-icon-v4-bg-black--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-black--hover {
+    border-color: #000;
+}
+
+.rf-icon-v4-bg-black--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-black--hover .rf-icon-v4-inner {
+    background: #000;
+}
+
+/*------------------------------------
+  Icon-v4 Additional BG colors
+------------------------------------*/
+.rf-icon-v4-bg-red {
+    border-color: #f00;
+}
+
+.rf-icon-v4-bg-red .rf-icon-v4-inner {
+    background: #f00;
+}
+
+.rf-icon-v4-bg-lightred {
+    border-color: #e64b3b;
+}
+
+.rf-icon-v4-bg-lightred .rf-icon-v4-inner {
+    background: #e64b3b;
+}
+
+.rf-icon-v4-bg-darkred {
+    border-color: #a10f2b;
+}
+
+.rf-icon-v4-bg-darkred .rf-icon-v4-inner {
+    background: #a10f2b;
+}
+
+.rf-icon-v4-bg-blue {
+    border-color: #3398dc;
+}
+
+.rf-icon-v4-bg-blue .rf-icon-v4-inner {
+    background: #3398dc;
+}
+
+.rf-icon-v4-bg-indigo {
+    border-color: #4263a3;
+}
+
+.rf-icon-v4-bg-indigo .rf-icon-v4-inner {
+    background: #4263a3;
+}
+
+.rf-icon-v4-bg-purple {
+    border-color: #9a69cb;
+}
+
+.rf-icon-v4-bg-purple .rf-icon-v4-inner {
+    background: #9a69cb;
+}
+
+.rf-icon-v4-bg-darkpurple {
+    border-color: #6639b6;
+}
+
+.rf-icon-v4-bg-darkpurple .rf-icon-v4-inner {
+    background: #6639b6;
+}
+
+.rf-icon-v4-bg-pink {
+    border-color: #e81c62;
+}
+
+.rf-icon-v4-bg-pink .rf-icon-v4-inner {
+    background: #e81c62;
+}
+
+.rf-icon-v4-bg-orange {
+    border-color: #e57d20;
+}
+
+.rf-icon-v4-bg-orange .rf-icon-v4-inner {
+    background: #e57d20;
+}
+
+.rf-icon-v4-bg-deeporange {
+    border-color: #fe541e;
+}
+
+.rf-icon-v4-bg-deeporange .rf-icon-v4-inner {
+    background: #fe541e;
+}
+
+.rf-icon-v4-bg-aqua {
+    border-color: #29d6e6;
+}
+
+.rf-icon-v4-bg-aqua .rf-icon-v4-inner {
+    background: #29d6e6;
+}
+
+.rf-icon-v4-bg-yellow {
+    border-color: #ebc71d;
+}
+
+.rf-icon-v4-bg-yellow .rf-icon-v4-inner {
+    background: #ebc71d;
+}
+
+.rf-icon-v4-bg-cyan {
+    border-color: #00bed6;
+}
+
+.rf-icon-v4-bg-cyan .rf-icon-v4-inner {
+    background: #00bed6;
+}
+
+.rf-icon-v4-bg-teal {
+    border-color: #18ba9b;
+}
+
+.rf-icon-v4-bg-teal .rf-icon-v4-inner {
+    background: #18ba9b;
+}
+
+.rf-icon-v4-bg-brown {
+    border-color: #9c8061;
+}
+
+.rf-icon-v4-bg-brown .rf-icon-v4-inner {
+    background: #9c8061;
+}
+
+.rf-icon-v4-bg-bluegray {
+    border-color: #585f69;
+}
+
+.rf-icon-v4-bg-bluegray .rf-icon-v4-inner {
+    background: #585f69;
+}
+
+.rf-icon-v4-bg-red--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-red--hover {
+    border-color: #f00;
+}
+
+.rf-icon-v4-bg-red--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-red--hover .rf-icon-v4-inner {
+    background: #f00;
+}
+
+.rf-icon-v4-bg-lightred--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-lightred--hover {
+    border-color: #e64b3b;
+}
+
+.rf-icon-v4-bg-lightred--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-lightred--hover .rf-icon-v4-inner {
+    background: #e64b3b;
+}
+
+.rf-icon-v4-bg-darkred--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-darkred--hover {
+    border-color: #a10f2b;
+}
+
+.rf-icon-v4-bg-darkred--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-darkred--hover .rf-icon-v4-inner {
+    background: #a10f2b;
+}
+
+.rf-icon-v4-bg-blue--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-blue--hover {
+    border-color: #3398dc;
+}
+
+.rf-icon-v4-bg-blue--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-blue--hover .rf-icon-v4-inner {
+    background: #3398dc;
+}
+
+.rf-icon-v4-bg-indigo--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-indigo--hover {
+    border-color: #4263a3;
+}
+
+.rf-icon-v4-bg-indigo--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-indigo--hover .rf-icon-v4-inner {
+    background: #4263a3;
+}
+
+.rf-icon-v4-bg-purple--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-purple--hover {
+    border-color: #9a69cb;
+}
+
+.rf-icon-v4-bg-purple--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-purple--hover .rf-icon-v4-inner {
+    background: #9a69cb;
+}
+
+.rf-icon-v4-bg-darkpurple--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-darkpurple--hover {
+    border-color: #6639b6;
+}
+
+.rf-icon-v4-bg-darkpurple--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-darkpurple--hover .rf-icon-v4-inner {
+    background: #6639b6;
+}
+
+.rf-icon-v4-bg-pink--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-pink--hover {
+    border-color: #e81c62;
+}
+
+.rf-icon-v4-bg-pink--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-pink--hover .rf-icon-v4-inner {
+    background: #e81c62;
+}
+
+.rf-icon-v4-bg-orange--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-orange--hover {
+    border-color: #e57d20;
+}
+
+.rf-icon-v4-bg-orange--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-orange--hover .rf-icon-v4-inner {
+    background: #e57d20;
+}
+
+.rf-icon-v4-bg-deeporange--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-deeporange--hover {
+    border-color: #fe541e;
+}
+
+.rf-icon-v4-bg-deeporange--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-deeporange--hover .rf-icon-v4-inner {
+    background: #fe541e;
+}
+
+.rf-icon-v4-bg-aqua--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-aqua--hover {
+    border-color: #29d6e6;
+}
+
+.rf-icon-v4-bg-aqua--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-aqua--hover .rf-icon-v4-inner {
+    background: #29d6e6;
+}
+
+.rf-icon-v4-bg-yellow--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-yellow--hover {
+    border-color: #ebc71d;
+}
+
+.rf-icon-v4-bg-yellow--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-yellow--hover .rf-icon-v4-inner {
+    background: #ebc71d;
+}
+
+.rf-icon-v4-bg-cyan--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-cyan--hover {
+    border-color: #00bed6;
+}
+
+.rf-icon-v4-bg-cyan--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-cyan--hover .rf-icon-v4-inner {
+    background: #00bed6;
+}
+
+.rf-icon-v4-bg-teal--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-teal--hover {
+    border-color: #18ba9b;
+}
+
+.rf-icon-v4-bg-teal--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-teal--hover .rf-icon-v4-inner {
+    background: #18ba9b;
+}
+
+.rf-icon-v4-bg-brown--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-brown--hover {
+    border-color: #9c8061;
+}
+
+.rf-icon-v4-bg-brown--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-brown--hover .rf-icon-v4-inner {
+    background: #9c8061;
+}
+
+.rf-icon-v4-bg-bluegray--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-bluegray--hover {
+    border-color: #585f69;
+}
+
+.rf-icon-v4-bg-bluegray--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-bluegray--hover .rf-icon-v4-inner {
+    background: #585f69;
+}
+
+/*------------------------------------
+  Icon-v4 Social BG colors
+------------------------------------*/
+.rf-icon-v4-bg-facebook {
+    border-color: #3b5998;
+}
+
+.rf-icon-v4-bg-facebook .rf-icon-v4-inner {
+    background-color: #3b5998;
+}
+
+.rf-icon-v4-bg-twitter {
+    border-color: #00acee;
+}
+
+.rf-icon-v4-bg-twitter .rf-icon-v4-inner {
+    background-color: #00acee;
+}
+
+.rf-icon-v4-bg-google-plus {
+    border-color: #dd4b39;
+}
+
+.rf-icon-v4-bg-google-plus .rf-icon-v4-inner {
+    background-color: #dd4b39;
+}
+
+.rf-icon-v4-bg-vk {
+    border-color: #2b587a;
+}
+
+.rf-icon-v4-bg-vk .rf-icon-v4-inner {
+    background-color: #2b587a;
+}
+
+.rf-icon-v4-bg-linkedin {
+    border-color: #0e76a8;
+}
+
+.rf-icon-v4-bg-linkedin .rf-icon-v4-inner {
+    background-color: #0e76a8;
+}
+
+.rf-icon-v4-bg-instagram {
+    border-color: #3f729b;
+}
+
+.rf-icon-v4-bg-instagram .rf-icon-v4-inner {
+    background-color: #3f729b;
+}
+
+.rf-icon-v4-bg-pinterest {
+    border-color: #c8232c;
+}
+
+.rf-icon-v4-bg-pinterest .rf-icon-v4-inner {
+    background-color: #c8232c;
+}
+
+.rf-icon-v4-bg-vine {
+    border-color: #00bf8f;
+}
+
+.rf-icon-v4-bg-vine .rf-icon-v4-inner {
+    background-color: #00bf8f;
+}
+
+.rf-icon-v4-bg-youtube {
+    border-color: #c4302b;
+}
+
+.rf-icon-v4-bg-youtube .rf-icon-v4-inner {
+    background-color: #c4302b;
+}
+
+.rf-icon-v4-bg-skype {
+    border-color: #00aff0;
+}
+
+.rf-icon-v4-bg-skype .rf-icon-v4-inner {
+    background-color: #00aff0;
+}
+
+.rf-icon-v4-bg-dribbble {
+    border-color: #ea4c89;
+}
+
+.rf-icon-v4-bg-dribbble .rf-icon-v4-inner {
+    background-color: #ea4c89;
+}
+
+.rf-icon-v4-bg-facebook--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-facebook--hover {
+    border-color: #3b5998;
+}
+
+.rf-icon-v4-bg-facebook--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-facebook--hover .rf-icon-v4-inner {
+    background: #3b5998;
+}
+
+.rf-icon-v4-bg-twitter--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-twitter--hover {
+    border-color: #00acee;
+}
+
+.rf-icon-v4-bg-twitter--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-twitter--hover .rf-icon-v4-inner {
+    background: #00acee;
+}
+
+.rf-icon-v4-bg-google-plus--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-google-plus--hover {
+    border-color: #dd4b39;
+}
+
+.rf-icon-v4-bg-google-plus--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-google-plus--hover .rf-icon-v4-inner {
+    background: #dd4b39;
+}
+
+.rf-icon-v4-bg-vk--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-vk--hover {
+    border-color: #2b587a;
+}
+
+.rf-icon-v4-bg-vk--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-vk--hover .rf-icon-v4-inner {
+    background: #2b587a;
+}
+
+.rf-icon-v4-bg-linkedin--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-linkedin--hover {
+    border-color: #0e76a8;
+}
+
+.rf-icon-v4-bg-linkedin--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-linkedin--hover .rf-icon-v4-inner {
+    background: #0e76a8;
+}
+
+.rf-icon-v4-bg-instagram--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-instagram--hover {
+    border-color: #3f729b;
+}
+
+.rf-icon-v4-bg-instagram--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-instagram--hover .rf-icon-v4-inner {
+    background: #3f729b;
+}
+
+.rf-icon-v4-bg-pinterest--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-pinterest--hover {
+    border-color: #c8232c;
+}
+
+.rf-icon-v4-bg-pinterest--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4-bg-pinterest--hover .rf-icon-v4-inner {
+    background: #c8232c;
+}
+
+/*------------------------------------
+  Icon-v4 Gradient BG colors
+------------------------------------*/
+.rf-icon-v4-bg-lightblue-radialgradient-ellipse {
+    border-color: #d6e2ee;
+}
+
+.rf-icon-v4-bg-lightblue-radialgradient-ellipse .rf-icon-v4-inner {
+    background: -webkit-radial-gradient(center center, ellipse, #fff 22%, #d6e2ee 100%) repeat;
+    background: -o-radial-gradient(center center, ellipse, #fff 22%, #d6e2ee 100%) repeat;
+    background: radial-gradient(ellipse at center center, #fff 22%, #d6e2ee 100%) repeat;
+}
+
+.rf-icon-v4-bg-gray-radialgradient-ellipse {
+    border-color: #bbb;
+}
+
+.rf-icon-v4-bg-gray-radialgradient-ellipse .rf-icon-v4-inner {
+    background: -webkit-radial-gradient(center center, ellipse, #ddd 22%, #bbb 100%) repeat;
+    background: -o-radial-gradient(center center, ellipse, #ddd 22%, #bbb 100%) repeat;
+    background: radial-gradient(ellipse at center center, #ddd 22%, #bbb 100%) repeat;
+}
+
+.rf-icon-v4-bg-blue-radialgradient-circle {
+    border-color: #275296;
+}
+
+.rf-icon-v4-bg-blue-radialgradient-circle .rf-icon-v4-inner {
+    background: -webkit-radial-gradient(circle farthest-side at 100% 0, #2294d7, #275296) no-repeat;
+    background: -o-radial-gradient(circle farthest-side at 100% 0, #2294d7, #275296) no-repeat;
+    background: radial-gradient(circle farthest-side at 100% 0, #2294d7, #275296) no-repeat;
+}
+
+.rf-icon-v4-bg-darkgray-radialgradient-circle {
+    border-color: #31353e;
+}
+
+.rf-icon-v4-bg-darkgray-radialgradient-circle .rf-icon-v4-inner {
+    background: -webkit-radial-gradient(circle farthest-side at 110% 0, #596070, #31353e) no-repeat;
+    background: -o-radial-gradient(circle farthest-side at 110% 0, #596070, #31353e) no-repeat;
+    background: radial-gradient(circle farthest-side at 110% 0, #596070, #31353e) no-repeat;
+}
+
+/*------------------------------------
+  Icon-v5
+------------------------------------*/
+.rf-icon-v2, .rf-icon-v2 .rf-icon__elem-regular,
+.rf-icon-v2 .rf-icon__elem-hover, .rf-icon-v3, .rf-icon-v3 .rf-icon__elem-regular,
+.rf-icon-v3 .rf-icon__elem-hover, .rf-icon-v4 .rf-icon-v4-inner, .rf-icon-v4 .rf-icon__elem-regular,
+.rf-icon-v4 .rf-icon__elem-hover, .rf-icon-v5 {
+    width: 3.92857rem;
+    height: 3.92857rem;
+    font-size: 1.57143rem;
+}
+
+.rf-icon-v2.rf-icon-size--xs,
+.rf-icon-v2.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--xs .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--xs,
+.rf-icon-v3.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--xs .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--xs .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--xs .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--xs .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--xs {
+    width: 2.14286rem;
+    height: 2.14286rem;
+    font-size: 0.92857rem;
+}
+
+.rf-icon-v2.rf-icon-size--sm,
+.rf-icon-v2.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--sm .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--sm,
+.rf-icon-v3.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--sm .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--sm .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--sm .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--sm .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--sm {
+    width: 2.85714rem;
+    height: 2.85714rem;
+    font-size: 1.28571rem;
+}
+
+.rf-icon-v2.rf-icon-size--lg,
+.rf-icon-v2.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--lg .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--lg,
+.rf-icon-v3.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--lg .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--lg .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--lg .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--lg .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--lg {
+    width: 5rem;
+    height: 5rem;
+    font-size: 2.14286rem;
+}
+
+.rf-icon-v2.rf-icon-size--xl,
+.rf-icon-v2.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--xl .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--xl,
+.rf-icon-v3.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--xl .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--xl .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--xl .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--xl .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--xl {
+    width: 6.42857rem;
+    height: 6.42857rem;
+    font-size: 2.85714rem;
+}
+
+.rf-icon-v2.rf-icon-size--2xl,
+.rf-icon-v2.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--2xl .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--2xl,
+.rf-icon-v3.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--2xl .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--2xl .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--2xl .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--2xl .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--2xl {
+    width: 7.14286rem;
+    height: 7.14286rem;
+    font-size: 3.21429rem;
+}
+
+.rf-icon-v2.rf-icon-size--3xl,
+.rf-icon-v2.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v2.rf-icon-size--3xl .rf-icon__elem-hover, .rf-icon-v3.rf-icon-size--3xl,
+.rf-icon-v3.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v3.rf-icon-size--3xl .rf-icon__elem-hover, .rf-icon-v4.rf-icon-size--3xl .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-size--3xl .rf-icon__elem-regular,
+.rf-icon-v4.rf-icon-size--3xl .rf-icon__elem-hover, .rf-icon-v5.rf-icon-size--3xl {
+    width: 9.28571rem;
+    height: 9.28571rem;
+    font-size: 3.57143rem;
+}
+
+.rf-icon-v5 {
+    position: relative;
+}
+
+body .rf-icon-v5 {
+    background: transparent !important;
+}
+
+.rf-icon-v5::after {
+    content: "";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    margin: -.45em 0 0 -.4em;
+    width: .8em;
+    height: .8em;
+    background-color: #eee;
+    border-radius: 50%;
+    opacity: .7;
+}
+
+.rf-icon-v5 i {
+    position: relative;
+    z-index: 2;
+}
+
+.rf-icon-v5.g-bg-main::after {
+    background-color: #555;
+}
+
+.rf-icon-v5.g-bg-primary::after {
+    background-color: #72c02c;
+}
+
+.rf-icon-v5.g-bg-black::after {
+    background-color: #000;
+}
+
+.rf-icon-v5.g-bg-white::after {
+    background-color: #fff;
+}
+
+.rf-icon-v5.g-bg-gray-light-v1::after {
+    background-color: #bbb;
+}
+
+.rf-icon-v5.g-bg-gray-light-v2::after {
+    background-color: #ccc;
+}
+
+.rf-icon-v5.g-bg-gray-light-v3::after {
+    background-color: #ddd;
+}
+
+.rf-icon-v5.g-bg-gray-light-v4::after {
+    background-color: #eee;
+}
+
+.rf-icon-v5.g-bg-gray-light-v5::after {
+    background-color: #f7f7f7;
+}
+
+.rf-icon-v5.g-bg-gray-dark-v1::after {
+    background-color: #111;
+}
+
+.rf-icon-v5.g-bg-gray-dark-v2::after {
+    background-color: #333;
+}
+
+.rf-icon-v5.g-bg-gray-dark-v3::after {
+    background-color: #555;
+}
+
+.rf-icon-v5.g-bg-gray-dark-v4::after {
+    background-color: #777;
+}
+
+.rf-icon-v5.g-bg-gray-dark-v5::after {
+    background-color: #999;
+}
+
+.rf-icon-v5.g-bg-green::after {
+    background-color: #72c02c;
+}
+
+.rf-icon-v5.g-bg-blue::after {
+    background-color: #3398dc;
+}
+
+.rf-icon-v5.g-bg-lightblue::after {
+    background-color: #edf2f8;
+}
+
+.rf-icon-v5.g-bg-lightblue-v1::after {
+    background-color: #d6e2ee;
+}
+
+.rf-icon-v5.g-bg-darkblue::after {
+    background-color: #009;
+}
+
+.rf-icon-v5.g-bg-indigo::after {
+    background-color: #4263a3;
+}
+
+.rf-icon-v5.g-bg-red::after {
+    background-color: #f00;
+}
+
+.rf-icon-v5.g-bg-lightred::after {
+    background-color: #e64b3b;
+}
+
+.rf-icon-v5.g-bg-darkred::after {
+    background-color: #a10f2b;
+}
+
+.rf-icon-v5.g-bg-purple::after {
+    background-color: #9a69cb;
+}
+
+.rf-icon-v5.g-bg-darkpurple::after {
+    background-color: #6639b6;
+}
+
+.rf-icon-v5.g-bg-pink::after {
+    background-color: #e81c62;
+}
+
+.rf-icon-v5.g-bg-orange::after {
+    background-color: #e57d20;
+}
+
+.rf-icon-v5.g-bg-deeporange::after {
+    background-color: #fe541e;
+}
+
+.rf-icon-v5.g-bg-yellow::after {
+    background-color: #ebc71d;
+}
+
+.rf-icon-v5.g-bg-aqua::after {
+    background-color: #29d6e6;
+}
+
+.rf-icon-v5.g-bg-cyan::after {
+    background-color: #00bed6;
+}
+
+.rf-icon-v5.g-bg-teal::after {
+    background-color: #18ba9b;
+}
+
+.rf-icon-v5.g-bg-brown::after {
+    background-color: #9c8061;
+}
+
+.rf-icon-v5.g-bg-bluegray::after {
+    background-color: #585f69;
+}
+
+/*------------------------------------
+  Image Icons
+------------------------------------*/
+.rf-image-icon-size-xs,
+.rf-image-icon-size-sm,
+.rf-image-icon-size-md,
+.rf-image-icon-size-lg,
+.rf-image-icon-size-xl {
+    height: auto;
+}
+
+.rf-image-icon-size-xs {
+    width: 2.14286rem;
+}
+
+.rf-image-icon-size-sm {
+    width: 2.85714rem;
+}
+
+.rf-image-icon-size-md {
+    width: 3.92857rem;
+}
+
+.rf-image-icon-size-lg {
+    width: 5rem;
+}
+
+.rf-image-icon-size-xl {
+    width: 6.42857rem;
+}
+
+.rf-image-icon-size-2xl {
+    width: 7.14286rem;
+}
+
+/*------------------------------------
+  Hover Effect of Icon on Block Hover
+------------------------------------*/
+.rf-icon-block--hover:hover .g-opacity-0_5--hover {
+    opacity: .5;
+}
+
+.rf-icon-block--hover:hover .g-color-primary--hover {
+    color: #72c02c;
+}
+
+.rf-icon-block--hover:hover .g-brd-primary--hover {
+    border-color: #72c02c;
+}
+
+.rf-icon-block--hover:hover .g-bg-primary--hover {
+    background: #72c02c;
+}
+
+.rf-icon-block--hover:hover .g-color-white--hover {
+    color: #fff;
+}
+
+.rf-icon-block--hover:hover .g-brd-white--hover {
+    border-color: #fff;
+}
+
+.rf-icon-block--hover:hover .g-bg-white--hover {
+    background: #fff;
+}
+
+.rf-icon-block--hover:hover .g-color-black--hover {
+    color: #000;
+}
+
+.rf-icon-block--hover:hover .g-brd-black--hover {
+    border-color: #000;
+}
+
+.rf-icon-block--hover:hover .g-bg-black--hover {
+    background: #000;
+}
+
+.rf-icon-block--hover:hover .g-color-gray-dark-v4--hover {
+    color: #777;
+}
+
+.rf-icon-block--hover:hover .g-brd-gray-dark-v4--hover {
+    border-color: #777;
+}
+
+.rf-icon-block--hover:hover .g-bg-gray-dark-v4--hover {
+    background: #777;
+}
+
+.rf-icon-block-hover:hover .g-color-facebook--hover {
+    color: #3b5998;
+}
+
+.rf-icon-block-hover:hover .g-brd-facebook--hover {
+    border-color: #3b5998;
+}
+
+.rf-icon-block-hover:hover .g-bg-facebook--hover {
+    background: #3b5998;
+}
+
+.rf-icon-block-hover:hover .g-color-twitter--hover {
+    color: #00acee;
+}
+
+.rf-icon-block-hover:hover .g-brd-twitter--hover {
+    border-color: #00acee;
+}
+
+.rf-icon-block-hover:hover .g-bg-twitter--hover {
+    background: #00acee;
+}
+
+.rf-icon-block-hover:hover .g-color-google-plus--hover {
+    color: #dd4b39;
+}
+
+.rf-icon-block-hover:hover .g-brd-google-plus--hover {
+    border-color: #dd4b39;
+}
+
+.rf-icon-block-hover:hover .g-bg-google-plus--hover {
+    background: #dd4b39;
+}
+
+.rf-icon-block-hover:hover .g-color-vk--hover {
+    color: #2b587a;
+}
+
+.rf-icon-block-hover:hover .g-brd-vk--hover {
+    border-color: #2b587a;
+}
+
+.rf-icon-block-hover:hover .g-bg-vk--hover {
+    background: #2b587a;
+}
+
+.rf-icon-block-hover:hover .g-color-linkedin--hover {
+    color: #0e76a8;
+}
+
+.rf-icon-block-hover:hover .g-brd-linkedin--hover {
+    border-color: #0e76a8;
+}
+
+.rf-icon-block-hover:hover .g-bg-linkedin--hover {
+    background: #0e76a8;
+}
+
+.rf-icon-block-hover:hover .g-color-instagram--hover {
+    color: #3f729b;
+}
+
+.rf-icon-block-hover:hover .g-brd-instagram--hover {
+    border-color: #3f729b;
+}
+
+.rf-icon-block-hover:hover .g-bg-instagram--hover {
+    background: #3f729b;
+}
+
+.rf-icon-block-hover:hover .g-color-pinterest--hover {
+    color: #c8232c;
+}
+
+.rf-icon-block-hover:hover .g-brd-pinterest--hover {
+    border-color: #c8232c;
+}
+
+.rf-icon-block-hover:hover .g-bg-pinterest--hover {
+    background: #c8232c;
+}
+
+/*------------------------------------
+  Scale Effect
+------------------------------------*/
+.rf-icon-scale-1_2--hover:hover {
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+
+/*------------------------------------
+  Shadow Effect
+------------------------------------*/
+.rf-icon-shadow--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-shadow--hover {
+    -webkit-box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+}
+
+/*------------------------------------
+  Slide Effect v1
+------------------------------------*/
+.rf-icon-sliding--hover i::before {
+    display: block;
+}
+
+.rf-icon-sliding--hover:hover i::before,
+.rf-icon-block--hover:hover .rf-icon-sliding--hover i::before {
+    -webkit-animation: toTopFromBottom .3s forwards;
+    animation: toTopFromBottom .3s forwards;
+}
+
+@-webkit-keyframes toTopFromBottom {
+    49% {
+        -webkit-transform: translateY(-100%);
+        transform: translateY(-100%);
+    }
+    50% {
+        opacity: 0;
+        -webkit-transform: translateY(100%);
+        transform: translateY(100%);
+    }
+    51% {
+        opacity: 1;
+    }
+}
+
+@keyframes toTopFromBottom {
+    49% {
+        -webkit-transform: translateY(-100%);
+        transform: translateY(-100%);
+    }
+    50% {
+        opacity: 0;
+        -webkit-transform: translateY(100%);
+        transform: translateY(100%);
+    }
+    51% {
+        opacity: 1;
+    }
+}
+
+/*------------------------------------
+  Slide Effect v2
+------------------------------------*/
+.rf-icon__elem-regular,
+.rf-icon__elem-hover {
+    position: relative;
+    top: 0;
+    left: 0;
+    display: block;
+    -webkit-transition: all .3s ease-in-out;
+    -o-transition: all .3s ease-in-out;
+    transition: all .3s ease-in-out;
+}
+
+.rf-icon__elem-hover {
+    position: absolute !important;
+}
+
+.rf-icon-slide-up--hover,
+.rf-icon-slide-down--hover,
+.rf-icon-slide-left--hover,
+.rf-icon-slide-right--hover {
+    overflow: hidden;
+}
+
+.rf-icon-slide-up--hover .rf-icon__elem-regular {
+    -webkit-transform: translateY(-20%);
+    -ms-transform: translateY(-20%);
+    transform: translateY(-20%);
+}
+
+.rf-icon-slide-up--hover .rf-icon__elem-regular.rf-line-icon-pro {
+    -webkit-transform: translateY(-30%);
+    -ms-transform: translateY(-30%);
+    transform: translateY(-30%);
+}
+
+.rf-icon-slide-up--hover .rf-icon__elem-hover {
+    -webkit-transform: translateY(110%);
+    -ms-transform: translateY(110%);
+    transform: translateY(110%);
+}
+
+.rf-icon-slide-up--hover .rf-icon__elem-hover.rf-line-icon-pro {
+    -webkit-transform: translateY(120%);
+    -ms-transform: translateY(120%);
+    transform: translateY(120%);
+}
+
+.rf-icon-slide-up--hover:hover .rf-icon__elem-regular,
+.rf-icon-block--hover:hover .rf-icon-slide-up--hover .rf-icon__elem-regular {
+    -webkit-transform: translateY(-110%);
+    -ms-transform: translateY(-110%);
+    transform: translateY(-110%);
+}
+
+.rf-icon-slide-up--hover:hover .rf-icon__elem-regular.rf-line-icon-pro,
+.rf-icon-block--hover:hover .rf-icon-slide-up--hover .rf-icon__elem-regular.rf-line-icon-pro {
+    -webkit-transform: translateY(-120%);
+    -ms-transform: translateY(-120%);
+    transform: translateY(-120%);
+}
+
+.rf-icon-slide-up--hover:hover .rf-icon__elem-hover,
+.rf-icon-block--hover:hover .rf-icon-slide-up--hover .rf-icon__elem-hover {
+    -webkit-transform: translateY(-20%);
+    -ms-transform: translateY(-20%);
+    transform: translateY(-20%);
+}
+
+.rf-icon-slide-up--hover:hover .rf-icon__elem-hover.rf-line-icon-pro,
+.rf-icon-block--hover:hover .rf-icon-slide-up--hover .rf-icon__elem-hover.rf-line-icon-pro {
+    -webkit-transform: translateY(-30%);
+    -ms-transform: translateY(-30%);
+    transform: translateY(-30%);
+}
+
+.rf-icon-slide-down--hover .rf-icon__elem-regular {
+    -webkit-transform: translateY(-110%);
+    -ms-transform: translateY(-110%);
+    transform: translateY(-110%);
+}
+
+.rf-icon-slide-down--hover .rf-icon__elem-regular.rf-line-icon-pro {
+    -webkit-transform: translateY(-120%);
+    -ms-transform: translateY(-120%);
+    transform: translateY(-120%);
+}
+
+.rf-icon-slide-down--hover .rf-icon__elem-hover {
+    -webkit-transform: translateY(-20%);
+    -ms-transform: translateY(-20%);
+    transform: translateY(-20%);
+}
+
+.rf-icon-slide-down--hover .rf-icon__elem-hover.rf-line-icon-pro {
+    -webkit-transform: translateY(-30%);
+    -ms-transform: translateY(-30%);
+    transform: translateY(-30%);
+}
+
+.rf-icon-slide-down--hover:hover .rf-icon__elem-regular,
+.rf-icon-block--hover:hover .rf-icon-slide-down--hover .rf-icon__elem-regular {
+    -webkit-transform: translateY(-20%);
+    -ms-transform: translateY(-20%);
+    transform: translateY(-20%);
+}
+
+.rf-icon-slide-down--hover:hover .rf-icon__elem-regular.rf-line-icon-pro,
+.rf-icon-block--hover:hover .rf-icon-slide-down--hover .rf-icon__elem-regular.rf-line-icon-pro {
+    -webkit-transform: translateY(-30%);
+    -ms-transform: translateY(-30%);
+    transform: translateY(-30%);
+}
+
+.rf-icon-slide-down--hover:hover .rf-icon__elem-hover,
+.rf-icon-block--hover:hover .rf-icon-slide-down--hover .rf-icon__elem-hover {
+    -webkit-transform: translateY(80%);
+    -ms-transform: translateY(80%);
+    transform: translateY(80%);
+}
+
+.rf-icon-slide-down--hover:hover .rf-icon__elem-hover.rf-line-icon-pro,
+.rf-icon-block--hover:hover .rf-icon-slide-down--hover .rf-icon__elem-hover.rf-line-icon-pro {
+    -webkit-transform: translateY(90%);
+    -ms-transform: translateY(90%);
+    transform: translateY(90%);
+}
+
+.rf-icon-slide-left--hover .rf-icon__elem-regular {
+    -webkit-transform: translate(0, -20%);
+    -ms-transform: translate(0, -20%);
+    transform: translate(0, -20%);
+}
+
+.rf-icon-slide-left--hover .rf-icon__elem-regular.rf-line-icon-pro {
+    -webkit-transform: translate(0, -30%);
+    -ms-transform: translate(0, -30%);
+    transform: translate(0, -30%);
+}
+
+.rf-icon-slide-left--hover .rf-icon__elem-hover {
+    -webkit-transform: translate(110%, -20%);
+    -ms-transform: translate(110%, -20%);
+    transform: translate(110%, -20%);
+}
+
+.rf-icon-slide-left--hover .rf-icon__elem-hover.rf-line-icon-pro {
+    -webkit-transform: translate(110%, -30%);
+    -ms-transform: translate(110%, -30%);
+    transform: translate(110%, -30%);
+}
+
+.rf-icon-slide-left--hover:hover .rf-icon__elem-regular,
+.rf-icon-block--hover:hover .rf-icon-slide-left--hover .rf-icon__elem-regular {
+    -webkit-transform: translate(-110%, -20%);
+    -ms-transform: translate(-110%, -20%);
+    transform: translate(-110%, -20%);
+}
+
+.rf-icon-slide-left--hover:hover .rf-icon__elem-regular.rf-line-icon-pro,
+.rf-icon-block--hover:hover .rf-icon-slide-left--hover .rf-icon__elem-regular.rf-line-icon-pro {
+    -webkit-transform: translate(-110%, -30%);
+    -ms-transform: translate(-110%, -30%);
+    transform: translate(-110%, -30%);
+}
+
+.rf-icon-slide-left--hover:hover .rf-icon__elem-hover,
+.rf-icon-block--hover:hover .rf-icon-slide-left--hover .rf-icon__elem-hover {
+    -webkit-transform: translate(0, -20%);
+    -ms-transform: translate(0, -20%);
+    transform: translate(0, -20%);
+}
+
+.rf-icon-slide-left--hover:hover .rf-icon__elem-hover.rf-line-icon-pro,
+.rf-icon-block--hover:hover .rf-icon-slide-left--hover .rf-icon__elem-hover.rf-line-icon-pro {
+    -webkit-transform: translate(0, -30%);
+    -ms-transform: translate(0, -30%);
+    transform: translate(0, -30%);
+}
+
+.rf-icon-slide-right--hover .rf-icon__elem-regular {
+    -webkit-transform: translate(-110%, -20%);
+    -ms-transform: translate(-110%, -20%);
+    transform: translate(-110%, -20%);
+}
+
+.rf-icon-slide-right--hover .rf-icon__elem-regular.rf-line-icon-pro {
+    -webkit-transform: translate(-110%, -30%);
+    -ms-transform: translate(-110%, -30%);
+    transform: translate(-110%, -30%);
+}
+
+.rf-icon-slide-right--hover .rf-icon__elem-hover {
+    -webkit-transform: translate(0, -20%);
+    -ms-transform: translate(0, -20%);
+    transform: translate(0, -20%);
+}
+
+.rf-icon-slide-right--hover .rf-icon__elem-hover.rf-line-icon-pro {
+    -webkit-transform: translate(0, -30%);
+    -ms-transform: translate(0, -30%);
+    transform: translate(0, -30%);
+}
+
+.rf-icon-slide-right--hover:hover .rf-icon__elem-regular,
+.rf-icon-block--hover:hover .rf-icon-slide-right--hover .rf-icon__elem-regular {
+    -webkit-transform: translate(0, -20%);
+    -ms-transform: translate(0, -20%);
+    transform: translate(0, -20%);
+}
+
+.rf-icon-slide-right--hover:hover .rf-icon__elem-regular.rf-line-icon-pro,
+.rf-icon-block--hover:hover .rf-icon-slide-right--hover .rf-icon__elem-regular.rf-line-icon-pro {
+    -webkit-transform: translate(0, -30%);
+    -ms-transform: translate(0, -30%);
+    transform: translate(0, -30%);
+}
+
+.rf-icon-slide-right--hover:hover .rf-icon__elem-hover,
+.rf-icon-block--hover:hover .rf-icon-slide-right--hover .rf-icon__elem-hover {
+    -webkit-transform: translate(110%, -20%);
+    -ms-transform: translate(110%, -20%);
+    transform: translate(110%, -20%);
+}
+
+.rf-icon-slide-right--hover:hover .rf-icon__elem-hover.rf-line-icon-pro,
+.rf-icon-block--hover:hover .rf-icon-slide-right--hover .rf-icon__elem-hover.rf-line-icon-pro {
+    -webkit-transform: translate(110%, -30%);
+    -ms-transform: translate(110%, -30%);
+    transform: translate(110%, -30%);
+}
+
+/*------------------------------------
+  Zoom Effect v1
+------------------------------------*/
+.rf-icon-block--hover:hover .rf-icon-scale-1_2--hover {
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+
+.rf-icon-rotation.rf-icon-scale-1_2--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-rotation.rf-icon-scale-1_2--hover {
+    -webkit-transform: scale(1.2) rotate(45deg);
+    -ms-transform: scale(1.2) rotate(45deg);
+    transform: scale(1.2) rotate(45deg);
+}
+
+/*------------------------------------
+  Changing a shape Effect
+------------------------------------*/
+.rf-icon-square--hover:hover,
+.rf-icon-v4.rf-icon-square--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-square--hover,
+.rf-icon-block--hover:hover .rf-icon-v4.rf-icon-square--hover .rf-icon-v4-inner {
+    border-radius: 0;
+}
+
+.rf-icon-rounded-3--hover:hover,
+.rf-icon-v4.rf-icon-rounded-3--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-rounded-3--hover,
+.rf-icon-block--hover:hover .rf-icon-v4.rf-icon-rounded-3--hover .rf-icon-v4-inner {
+    border-radius: 3px;
+}
+
+.rf-icon-rounded-10--hover:hover,
+.rf-icon-v4.rf-icon-rounded-10--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-rounded-10--hover,
+.rf-icon-block--hover:hover .rf-icon-v4.rf-icon-rounded-10--hover .rf-icon-v4-inner {
+    border-radius: 10px;
+}
+
+.rf-icon-rounded-50x--hover:hover,
+.rf-icon-v4.rf-icon-rounded-50x--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-rounded-50x--hover,
+.rf-icon-block--hover:hover .rf-icon-v4.rf-icon-rounded-50x--hover .rf-icon-v4-inner {
+    border-radius: 50%;
+}
+
+/*------------------------------------
+  Effect v1
+------------------------------------*/
+.rf-icon-effect-v1-1--hover::after,
+.rf-icon-effect-v1-2--hover::after, .rf-icon-effect-v2--hover::after, .rf-icon-effect-v4--hover::after, .rf-icon-effect-v5--hover:after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    -webkit-box-sizing: content-box;
+    box-sizing: content-box;
+    pointer-events: none;
+}
+
+.rf-icon-effect-v1-1--hover,
+.rf-icon-effect-v1-2--hover {
+    position: relative;
+    overflow: inherit;
+}
+
+.rf-icon-effect-v1-1--hover::after,
+.rf-icon-effect-v1-2--hover::after {
+    top: -0.5rem;
+    left: -0.5rem;
+    padding: 0.5rem;
+    -webkit-box-shadow: 0 0 0 1px #72c02c;
+    box-shadow: 0 0 0 1px #72c02c;
+    -webkit-transition: all .2s ease-in-out;
+    -o-transition: all .2s ease-in-out;
+    transition: all .2s ease-in-out;
+    opacity: 0;
+}
+
+.rf-icon-effect-v1-1--hover:hover,
+.rf-icon-effect-v1-2--hover:hover,
+.rf-icon-v4.rf-icon-effect-v1-1--hover:hover .rf-icon-v4-inner,
+.rf-icon-v4.rf-icon-effect-v1-2--hover:hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-effect-v1-1--hover,
+.rf-icon-block--hover:hover .rf-icon-effect-v1-2--hover,
+.rf-icon-block--hover:hover .rf-icon-v4.rf-icon-effect-v1-1--hover .rf-icon-v4-inner,
+.rf-icon-block--hover:hover .rf-icon-v4.rf-icon-effect-v1-2--hover .rf-icon-v4-inner {
+    color: #fff;
+    border-color: #72c02c;
+    background: #72c02c !important;
+}
+
+.rf-icon-v4.rf-icon-effect-v1-1--hover:hover,
+.rf-icon-v4.rf-icon-effect-v1-2--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-v4.rf-icon-effect-v1-1--hover,
+.rf-icon-block--hover:hover .rf-icon-v4.rf-icon-effect-v1-2--hover {
+    border-color: transparent;
+}
+
+.rf-icon-effect-v1-1--hover::after {
+    -webkit-transform: scale(0.8);
+    -ms-transform: scale(0.8);
+    transform: scale(0.8);
+}
+
+.rf-icon-effect-v1-1--hover:hover::after,
+.rf-icon-block--hover:hover .rf-icon-effect-v1-1--hover::after {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+    opacity: 1;
+}
+
+.rf-icon-effect-v1-2--hover::after {
+    -webkit-transform: scale(1.2);
+    -ms-transform: scale(1.2);
+    transform: scale(1.2);
+}
+
+.rf-icon-effect-v1-2--hover:hover::after,
+.rf-icon-block--hover:hover .rf-icon-effect-v1-2--hover::after {
+    -webkit-transform: scale(1);
+    -ms-transform: scale(1);
+    transform: scale(1);
+    opacity: 1;
+}
+
+.rf-icon-v4.rf-icon-effect-v1-2--hover:hover::after,
+.rf-icon-block--hover:hover .rf-icon-v4.rf-icon-effect-v1-2--hover::after {
+    -webkit-transform: scale(0.8);
+    -ms-transform: scale(0.8);
+    transform: scale(0.8);
+}
+
+/*------------------------------------
+  Effect v2
+------------------------------------*/
+.rf-icon-effect-v1-1--hover::after,
+.rf-icon-effect-v1-2--hover::after, .rf-icon-effect-v2--hover::after, .rf-icon-effect-v4--hover::after, .rf-icon-effect-v5--hover:after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    -webkit-box-sizing: content-box;
+    box-sizing: content-box;
+    pointer-events: none;
+}
+
+.rf-icon-effect-v2--hover {
+    -webkit-transition: all .5s;
+    -o-transition: all .5s;
+    transition: all .5s;
+    overflow: inherit;
+}
+
+.rf-icon-effect-v2--hover::after {
+    top: -4px;
+    left: -4px;
+    padding: 4px;
+    z-index: -1;
+    -webkit-transition: all .5s;
+    -o-transition: all .5s;
+    transition: all .5s;
+}
+
+.rf-icon-effect-v2--hover:hover,
+.rf-icon-effect-v2--hover:hover::after {
+    background: #72c02c;
+}
+
+.rf-icon-effect-v2--hover:hover::after,
+.rf-icon-block--hover:hover .rf-icon-effect-v2--hover::after {
+    opacity: 0;
+    -webkit-transform: scale(1.5);
+    -ms-transform: scale(1.5);
+    transform: scale(1.5);
+}
+
+/*------------------------------------
+  Effect v3
+------------------------------------*/
+@-webkit-keyframes spinAround {
+    from {
+        -webkit-transform: translateY(-50%) rotate(0deg);
+        transform: translateY(-50%) rotate(0deg);
+    }
+    to {
+        -webkit-transform: translateY(-50%) rotate(360deg);
+        transform: translateY(-50%) rotate(360deg);
+    }
+}
+@keyframes spinAround {
+    from {
+        -webkit-transform: translateY(-50%) rotate(0deg);
+        transform: translateY(-50%) rotate(0deg);
+    }
+    to {
+        -webkit-transform: translateY(-50%) rotate(360deg);
+        transform: translateY(-50%) rotate(360deg);
+    }
+}
+
+.rf-icon-effect-v3--hover:hover i,
+.rf-icon-block--hover:hover .rf-icon-effect-v3--hover i {
+    -webkit-animation: spinAround 1s linear infinite;
+    animation: spinAround 1s linear infinite;
+}
+
+/*------------------------------------
+  Effect v4
+------------------------------------*/
+.rf-icon-effect-v1-1--hover::after,
+.rf-icon-effect-v1-2--hover::after, .rf-icon-effect-v2--hover::after, .rf-icon-effect-v4--hover::after, .rf-icon-effect-v5--hover:after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    -webkit-box-sizing: content-box;
+    box-sizing: content-box;
+    pointer-events: none;
+}
+
+.rf-icon-effect-v4--hover {
+    -webkit-transition: background .2s, -webkit-transform ease-out .1s;
+    transition: background .2s, -webkit-transform ease-out .1s;
+    -o-transition: transform ease-out .1s, background .2s;
+    transition: transform ease-out .1s, background .2s;
+    transition: transform ease-out .1s, background .2s, -webkit-transform ease-out .1s;
+    overflow: inherit;
+}
+
+.rf-icon-effect-v4--hover::after {
+    top: 0;
+    left: 0;
+    padding: 0;
+    -webkit-box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+    box-shadow: 0 0 0 2px rgba(0, 0, 0, 0.1);
+    opacity: 0;
+    z-index: -1;
+    -webkit-transform: scale(0.9);
+    -ms-transform: scale(0.9);
+    transform: scale(0.9);
+}
+
+.rf-icon-effect-v4--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-effect-v4--hover {
+    -webkit-transform: scale(1.1);
+    -ms-transform: scale(1.1);
+    transform: scale(1.1);
+}
+
+.rf-icon-rotation.rf-icon-effect-v4--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-rotation.rf-icon-effect-v4--hover {
+    -webkit-transform: scale(1.1) rotate(45deg);
+    -ms-transform: scale(1.1) rotate(45deg);
+    transform: scale(1.1) rotate(45deg);
+}
+
+.rf-icon-effect-v4--hover:hover::after {
+    -webkit-animation: sonarEffect-default 1.3s ease-out 75ms;
+    animation: sonarEffect-default 1.3s ease-out 75ms;
+}
+
+.rf-icon-effect-v4--hover.g-bg-primary:hover::after,
+.rf-icon-v2.rf-icon-effect-v4--hover.g-color-primary:hover::after,
+.rf-icon-block--hover:hover .rf-icon-effect-v4--hover.g-bg-primary::after,
+.rf-icon-block--hover:hover .rf-icon-v2.rf-icon-effect-v4--hover.g-color-primary::after {
+    -webkit-animation: sonarEffect-primary 1.3s ease-out 75ms;
+    animation: sonarEffect-primary 1.3s ease-out 75ms;
+}
+
+@-webkit-keyframes sonarEffect-default {
+    0% {
+        opacity: .3;
+    }
+    40% {
+        opacity: .5;
+        -webkit-box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #ddd, 0 0 0 10px rgba(255, 255, 255, 0.5);
+        box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #ddd, 0 0 0 10px rgba(255, 255, 255, 0.5);
+    }
+    100% {
+        -webkit-box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #ddd, 0 0 0 10px rgba(255, 255, 255, 0.5);
+        box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #ddd, 0 0 0 10px rgba(255, 255, 255, 0.5);
+        -webkit-transform: scale(1.5);
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+@keyframes sonarEffect-default {
+    0% {
+        opacity: .3;
+    }
+    40% {
+        opacity: .5;
+        -webkit-box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #ddd, 0 0 0 10px rgba(255, 255, 255, 0.5);
+        box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #ddd, 0 0 0 10px rgba(255, 255, 255, 0.5);
+    }
+    100% {
+        -webkit-box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #ddd, 0 0 0 10px rgba(255, 255, 255, 0.5);
+        box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #ddd, 0 0 0 10px rgba(255, 255, 255, 0.5);
+        -webkit-transform: scale(1.5);
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+@-webkit-keyframes sonarEffect-primary {
+    0% {
+        opacity: .3;
+    }
+    40% {
+        opacity: .5;
+        -webkit-box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #72c02c, 0 0 0 10px rgba(255, 255, 255, 0.5);
+        box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #72c02c, 0 0 0 10px rgba(255, 255, 255, 0.5);
+    }
+    100% {
+        -webkit-box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #72c02c, 0 0 0 10px rgba(255, 255, 255, 0.5);
+        box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #72c02c, 0 0 0 10px rgba(255, 255, 255, 0.5);
+        -webkit-transform: scale(1.5);
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+@keyframes sonarEffect-primary {
+    0% {
+        opacity: .3;
+    }
+    40% {
+        opacity: .5;
+        -webkit-box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #72c02c, 0 0 0 10px rgba(255, 255, 255, 0.5);
+        box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #72c02c, 0 0 0 10px rgba(255, 255, 255, 0.5);
+    }
+    100% {
+        -webkit-box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #72c02c, 0 0 0 10px rgba(255, 255, 255, 0.5);
+        box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.1), 0 0 10px 10px #72c02c, 0 0 0 10px rgba(255, 255, 255, 0.5);
+        -webkit-transform: scale(1.5);
+        transform: scale(1.5);
+        opacity: 0;
+    }
+}
+
+/*------------------------------------
+  Effect v5
+------------------------------------*/
+.rf-icon-effect-v1-1--hover::after,
+.rf-icon-effect-v1-2--hover::after, .rf-icon-effect-v2--hover::after, .rf-icon-effect-v4--hover::after, .rf-icon-effect-v5--hover:after {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: inherit;
+    -webkit-box-sizing: content-box;
+    box-sizing: content-box;
+    pointer-events: none;
+}
+
+.rf-icon-effect-v5--hover {
+    -webkit-transition: -webkit-box-shadow .2s;
+    transition: -webkit-box-shadow .2s;
+    -o-transition: box-shadow .2s;
+    transition: box-shadow .2s;
+    transition: box-shadow .2s, -webkit-box-shadow .2s;
+    overflow: inherit;
+}
+
+.rf-icon-effect-v5--hover:after {
+    top: 0;
+    left: 0;
+    padding: 0;
+    -webkit-transition: opacity .2s, -webkit-transform .2s;
+    transition: opacity .2s, -webkit-transform .2s;
+    -o-transition: transform .2s, opacity .2s;
+    transition: transform .2s, opacity .2s;
+    transition: transform .2s, opacity .2s, -webkit-transform .2s;
+}
+
+.rf-icon-v3.rf-icon-effect-v5--hover:after {
+    -webkit-box-shadow: 0 0 0 3px #fff;
+    box-shadow: 0 0 0 3px #fff;
+}
+
+.rf-icon-effect-v5--hover:hover:after,
+.rf-icon-block--hover:hover .rf-icon-effect-v5--hover:after {
+    -webkit-transform: scale(0.85);
+    -ms-transform: scale(0.85);
+    transform: scale(0.85);
+    opacity: .5;
+}
+
+.rf-icon-effect-v5--hover:hover,
+.rf-icon-block--hover:hover .rf-icon-effect-v5--hover {
+    -webkit-box-shadow: 0 0 10px 10px #ddd;
+    box-shadow: 0 0 10px 10px #ddd;
+}
+
+.rf-icon-effect-v5--hover.g-bg-primary:hover,
+.rf-icon-block--hover:hover .rf-icon-effect-v5--hover.g-bg-primary,
+.rf-icon-effect-v5--hover.g-color-primary:hover,
+.rf-icon-block--hover:hover .rf-icon-effect-v5--hover.g-color-primary {
+    -webkit-box-shadow: 0 0 10px 10px #72c02c;
+    box-shadow: 0 0 10px 10px #72c02c;
+}

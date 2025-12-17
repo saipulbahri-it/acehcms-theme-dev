@@ -1,0 +1,291 @@
+<cms:pre:render>CMS_Include('header.html')</cms:pre:render>
+
+<main role="main">
+    <div class="container mt-2 mt-md-0">
+        <div class="col-md-12">
+            <div class="row">
+                <div class="col-md-12 px-0">
+                    <nav aria-label="breadcrumb" style="width: 100%">
+                        <cms:render> return generate_breadcrumb(); </cms:render>
+                    </nav>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-8 px-0">
+                    <div class="daftar-berita">
+                        <div class="card " style="width: 100%">
+                            <div class="card-header">
+                                <h1 class="card-title judul-halaman">
+                                    <cms:render> return judulHalaman('Daftar'); </cms:render>
+                                </h1>
+                            </div>
+                        </div>
+                        <div class="daftar-galeri row"></div>
+                        <table id="ceudah" class="display list-berita" style="width:100%;">
+                            <thead>
+                                <tr>
+                                    <th></th>
+                                </tr>
+                            </thead>
+                        </table>
+                        <div id="tabel-pagination"></div>
+                        <div id="komentar"></div>
+                    </div>
+                </div>
+                <div class="col-md-4 px-0">
+                    <cms:widgets name="widget_sidebar"></cms:widgets>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <cms:pre:render>CMS_Include('footer.html')</cms:pre:render>
+
+</main>
+
+<script type="text/javascript">
+    CMS.Loaded(function () {
+
+        setTitle(("Daftar " + judulHalaman()));
+        setIcon(CMS_Setting('icon'))
+
+        var json = '/json' + cleanSlash(window.location.pathname) + '.json';
+
+        fetch(json + "?mode=origin").then(function (response) {
+            if (response.status != 200) {
+                var page = Page404();
+                $(".daftar-berita").html(page);
+                return;
+            }
+            // Examine the text in the response
+            response.json().then(function (data) {
+                if (data.data.length == 0) {
+                    var page = Page404();
+                    $(".daftar-berita").html(page);
+                    return;
+                }
+                tipe = data.tipe;
+                subtipe = data.sub_tipe;
+                if (tipe == 'berita') {
+                    if (segments().length == 2) {
+                        var kolom =
+                            [
+                                {
+                                    "data": "judul",
+                                    "render": function (data, type, row) {
+                                        return `<article class="d-block card card-list rf-cursor-pointer mb-3 py-3 p-md-3">
+                                            <div class="card-body p-0">
+                                                <div class="row">
+                                                    <div class="col-sm-5 my-auto">
+                                                        <img class='article-img object-cover w-100 rounded' src='`+ ((row.gambar) ? '' + row.gambar : `//placehold.it/50x50.png`) + `' />
+                                                    </div>
+                                                    <div class="col-sm-7">
+                                                        <div class="pt-1 d-flex flex-column h-100">
+                                                            <div class="media-body rf-max-h-140 mb-auto overflow-hidden">
+                                                                <h5 class="judul-list"><a class="link-berita" href="`+ row.slug + `">` + row.judul + `</a></h5>
+                                                                <span class="deskripsi-list">
+                                                                    `+ row.deskripsi + `
+                                                                </span>
+                                                            </div>
+                                                            <div class="">
+                                                                <a href="`+ row.slug + `" class="label-more">Lihat Selengkapnya »</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </article>`;
+                                    }
+                                },
+                                {
+                                    "data": "slug",
+                                    "render": function (data, type, row) {
+                                        return `<span></span>`
+                                    }
+                                }
+                            ];
+                    } else {
+                        var kolom =
+                            [
+                                {
+                                    "data": "judul",
+                                    "render": function (data, type, row) {
+                                        return `<article class="d-block card card-list rf-cursor-pointer mb-3 py-3 p-md-3">
+                                            <div class="card-body p-0">
+                                                <div class="row">
+                                                    <div class="col-sm-5 my-auto">
+                                                        <img class='article-img object-cover w-100 rounded' src='`+ ((row.gambar) ? '' + row.gambar : `//placehold.it/50x50.png`) + `' />
+                                                    </div>
+                                                    <div class="col-sm-7">
+                                                        <div class="pt-1 d-flex flex-column h-100">
+                                                            <div class="media-body rf-max-h-140 mb-auto overflow-hidden">
+                                                                <h5 class="judul-list"><a class="link-berita" href="`+ row.slug + `">` + row.judul + `</a></h5>
+                                                                <small class="d-block text-muted mb-1">
+                                                                    <span class="mr-2"> <i class="fas fa-tags"></i> <a href="`+ row.kategori.slug + `" >` + row.kategori.nama + `</a> </span>
+                                                                    <span> <i class="far fa-calendar-alt"></i> `+ row.tanggal + `</span>
+                                                                </small>
+                                                                <span class="deskripsi-list">
+                                                                    `+ row.deskripsi + `
+                                                                </span>
+                                                            </div>
+                                                            <div class="">
+                                                                <a href="`+ row.slug + `" class="label-more">Lihat Selengkapnya »</a>
+                                                            </div>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </article>`;
+                                    }
+                                },
+                                {
+                                    "data": "slug",
+                                    "render": function (data, type, row) {
+                                        return `<span></span>`
+                                    }
+                                }
+                            ];
+                    }
+                }
+                if (tipe == 'halaman') {
+                    var kolom =
+                        [
+                            {
+                                "data": "judul",
+                                "render": function (data, type, row) {
+                                    return "<img class='logo-header-img' src='" + ((row.gambar) ? '/thumbnail/150x80' + row.gambar : "//placehold.it/150x80.png") + "' width='150' height='80' />"
+                                }
+                            },
+                            {
+                                "data": "slug",
+                                "render": function (data, type, row) {
+                                    return `<div class="col-md-12">
+                                        <h5 class="judul-list"><a class="link-berita" href="`+ row.slug + `">` + row.judul + `</a></h5>
+                                    </div>
+                                    <div class="col-md-12 deskripsi-list" style="margin-top:0.5rem; margin-bottom:0.5rem;">
+                                        `+ row.deskripsi + `
+                                    </div>
+                                    <div class="col-md-12">
+                                        <a href="`+ row.slug + `" class="label-more">Lihat Selengkapnya »</a>
+                                    </div>`
+                                }
+                            }
+                        ];
+                }
+                if (tipe == 'pejabat') {
+                    var kolom =
+                        [
+                            {
+                                "data": "judul",
+                                "render": function (data, type, row) {
+                                    return "<img class='logo-header-img' src='" + ((row.gambar) ? '/thumbnail/70x80' + row.gambar : "//placehold.it/70x80.png") + "' width='70' height='80' />"
+                                }
+                            },
+                            {
+                                "data": "slug",
+                                "render": function (data, type, row) {
+                                    return `<div class="col-md-12">
+                                        <h5 class="judul-list"><a class="link-berita" href="`+ row.slug + `">` + row.nama + `</a></h5>
+                                    </div>
+                                    <div class="col-md-12 deskripsi-list" style="margin-top:0.5rem; margin-bottom:0.5rem;">
+                                        `+ row.jabatan_lengkap + `<br/><a class="meta-kategori" href="` + row.slug_jabatan + `">` + row.jabatan + `</a>
+                                    </div>
+                                    <div class="col-md-12">
+                                        <a href="`+ row.slug + `" class="label-more">Lihat Selengkapnya »</a>
+                                    </div>`
+                                }
+                            }
+                        ];
+                }
+                if (tipe == 'agenda') {
+                    var kolom =
+                        [
+                            {
+                                "data": "judul",
+                                "render": function (data, type, row) {
+                                    return `<div class="agenda-tanggal">
+                                            <h5 class="agenda-hari">`+ row.detil_tanggal.tanggal + `</h5>
+                                            <span class="agenda-bulan">`+ row.detil_tanggal.bulan + ` ` + row.detil_tanggal.tahun + `</span>
+                                        </div>`;
+                                }
+                            },
+                            {
+                                "data": "slug",
+                                "render": function (data, type, row) {
+                                    return `<div class="col-md-12">
+                                            <h5 class="judul-list"><a class="link-berita" href="`+ row.slug + `">` + row.judul + `</a></h5>
+                                        </div>
+                                        <div class="col-md-12">
+                                            <div class="meta">
+                                                <p class="agenda-tanggal-detil"> `+ row.detil_tanggal.hari + `</p>
+                                                <p class="deskripsi-list"> `+ row.deskripsi + `</p>
+                                            </div>
+                                        </div>`
+                                }
+                            }
+                        ];
+                }
+
+                if (tipe != 'galeri') {
+                    dataTables_init(json, kolom);
+                } else {
+                    galeri(data.data, subtipe);
+                }
+            });
+
+        })
+    });
+
+    async function galeri(json, subtipe) {
+        var html = "";
+
+        json.forEach(function (item, index, array) {
+            if (subtipe == "gambar") {
+                if (segments(3) == "") {
+                    html += `
+                    <div class="col-md-4 mb-3">
+                        <a class="card galeri" style="width: 100%" href="`+ item.slug + `">
+                            <img src="/thumbnail/200x200`+ item.gambar + `" alt="` + item.album + `">
+                            <h5 class="judul-album">`+ item.album + `</h5>
+                        </a>
+                    </div>`;
+                } else {
+                    html += `
+                    <div class="col-md-4 mb-3">
+                        <a data-fancybox="gallery" data-caption="`+ item.gambar_caption + `" title="` + item.gambar_caption + `" class="card galeri" href="` + item.gambar + `">
+                            <img src="/thumbnail/200x200`+ item.gambar + `">
+                            <p class="deskripsi-list" style="margin: 2px;text-align: center; color: #333;">`+ item.gambar_caption + `<p>
+                        </a>
+                    </div>`;
+                }
+            }
+
+            if (subtipe == "video") {
+                if (segments(3) == "") {
+                    html += `
+                    <div class="col-md-4 mb-3">
+                        <a class="card galeri" style="width: 100%" href="`+ item.slug + `">
+                            <img src="https://img.youtube.com/vi/`+ item.video_id + `/hqdefault.jpg" height="200" alt="` + item.album + `">
+                            <h5 class="judul-album">`+ item.album + `</h5>
+                        </a>
+                    </div>`;
+                } else {
+                    html += `
+                    <div class="col-md-4 mb-3">
+                        <a data-fancybox href="//youtu.be/`+ item.video_id + `" title="` + item.gambar_caption + `" class="card galeri">
+                            <img src="https://img.youtube.com/vi/`+ item.video_id + `/hqdefault.jpg" height="200" alt="` + item.album + `">
+                            <p class="deskripsi-list" style="margin: 2px;text-align: center; color: #333;">`+ item.gambar_caption + `<p>
+                        </a>
+                    </div>`;
+                }
+            }
+            $(".daftar-galeri").html(html);
+            CMS.Comment("#komentar");
+        })
+
+    }
+</script>
+
+</body>
+
+</html>

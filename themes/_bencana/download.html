@@ -1,0 +1,54 @@
+<cms:pre:render>CMS_Include('header.html')</cms:pre:render>
+
+<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.10.21/css/jquery.dataTables.min.css">
+<link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/responsive/2.2.5/css/responsive.dataTables.min.css">
+<main role="main">
+    <div class="container mt-2 mt-md-0">
+        <div class="col-md-12">
+            <div class="row">
+                <div class="col-md-12 px-0">
+                    <nav aria-label="breadcrumb" style="width: 100%">
+                        <cms:render> return generate_breadcrumb(); </cms:render>
+                    </nav>
+                </div>
+            </div>
+            <div class="row">
+                <div class="col-md-10 px-0">
+
+                    <h4 class=" mt-4 text-center mb-4" id="judul_download"></h4>
+                    <div class="col-md-12 card-input">
+                        <input type="text" class="global_filter form-control" id="global_filter" placeholder="Telusuri Dokumen">
+                    </div>
+                    <table id="dl_dokumen" class="display" style="width:100%">
+                        <thead>
+                            <tr>
+                                <th></th>
+                                <th>Nama</th>
+                                <th id="tipe_download">Tipe File</th>
+                                <th>Ukuran</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        
+                    </table>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <cms:pre:render>CMS_Include('footer.html')</cms:pre:render>
+</main>
+
+<!-- <script src="https://code.jquery.com/jquery-3.5.1.js" type="text/javascript"></script> -->
+<script src="https://cdn.datatables.net/1.10.21/js/jquery.dataTables.min.js" type="text/javascript"></script>
+<script src="https://cdn.datatables.net/responsive/2.2.5/js/dataTables.responsive.min.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+    CMS.Loaded(function(){        
+        dataTables_download();                        
+    } );
+</script>
+
+</body>
+</html>

@@ -1,0 +1,1962 @@
+/*------------------------------------
+  Background Colors
+------------------------------------*/
+/* Basic Colors
+------------------------------------*/
+/* Main Colors */
+.rf-bg-main {
+    background-color: #fff !important;
+}
+
+/* Main Secondary */
+.rf-bg-secondary {
+    background-color: #fafafa !important;
+}
+
+/* Primary Colors */
+.rf-bg-primary {
+    background-color: #72c02c !important;
+}
+
+.rf-bg-primary--hover:hover {
+    background-color: #72c02c !important;
+}
+
+.rf-block-hover:hover .rf-bg-primary--hover {
+    background-color: #72c02c;
+}
+
+.rf-parent:hover .rf-bg-primary--parent-hover {
+    background-color: #72c02c !important;
+}
+
+.rf-bg-primary--active.active,
+.active .rf-bg-primary--active {
+    background-color: #72c02c !important;
+}
+
+.rf-parent.active .rf-bg-primary--parent-active {
+    background-color: #72c02c !important;
+}
+
+.rf-bg-primary--before::before, .rf-bg-primary--after::after {
+    background-color: #72c02c !important;
+}
+
+.rf-bg-primary-dark-v1 {
+    background-color: #6db82a !important;
+}
+
+.rf-bg-primary-dark-v2 {
+    background-color: #66ab27 !important;
+}
+
+.rf-bg-primary-dark-v3 {
+    background-color: #599722 !important;
+}
+
+.rf-bg-primary-opacity-0_1 {
+    background-color: rgba(114, 192, 44, 0.1) !important;
+}
+
+.rf-bg-primary-opacity-0_2 {
+    background-color: rgba(114, 192, 44, 0.2) !important;
+}
+
+.rf-bg-primary-opacity-0_2--hover:hover {
+    background-color: rgba(114, 192, 44, 0.2) !important;
+}
+
+.rf-bg-primary-opacity-0_2--hover--after:hover::after {
+    background-color: rgba(114, 192, 44, 0.2) !important;
+}
+
+.active .rf-bg-primary-opacity-0_2--active {
+    background-color: rgba(114, 192, 44, 0.2) !important;
+}
+
+.rf-bg-primary-opacity-0_2--before::before, .rf-bg-primary-opacity-0_2--after::after {
+    background-color: rgba(114, 192, 44, 0.2) !important;
+}
+
+.rf-bg-primary-opacity-0_3 {
+    background-color: rgba(114, 192, 44, 0.3) !important;
+}
+
+.rf-bg-primary-opacity-0_3--hover:hover {
+    background-color: rgba(114, 192, 44, 0.3) !important;
+}
+
+.rf-bg-primary-opacity-0_3--hover--after:hover::after {
+    background-color: rgba(114, 192, 44, 0.3) !important;
+}
+
+.active .rf-bg-primary-opacity-0_3--active {
+    background-color: rgba(114, 192, 44, 0.3) !important;
+}
+
+.rf-bg-primary-opacity-0_3--before::before, .rf-bg-primary-opacity-0_3--after::after {
+    background-color: rgba(114, 192, 44, 0.3) !important;
+}
+
+.rf-bg-primary-opacity-0_4 {
+    background-color: rgba(114, 192, 44, 0.4) !important;
+}
+
+.rf-bg-primary-opacity-0_4--hover:hover {
+    background-color: rgba(114, 192, 44, 0.4) !important;
+}
+
+.rf-bg-primary-opacity-0_4--hover--after:hover::after {
+    background-color: rgba(114, 192, 44, 0.4) !important;
+}
+
+.rf-bg-primary-opacity-0_4--after::after {
+    background-color: rgba(114, 192, 44, 0.4) !important;
+}
+
+.rf-bg-primary-opacity-0_6 {
+    background-color: rgba(114, 192, 44, 0.6) !important;
+}
+
+.rf-bg-primary-opacity-0_6--hover:hover {
+    background-color: rgba(114, 192, 44, 0.6) !important;
+}
+
+.rf-bg-primary-opacity-0_6--hover--after:hover::after {
+    background-color: rgba(114, 192, 44, 0.6) !important;
+}
+
+.rf-bg-primary-opacity-0_6--after::after {
+    background-color: rgba(114, 192, 44, 0.6) !important;
+}
+
+.rf-bg-primary-opacity-0_8 {
+    background-color: rgba(114, 192, 44, 0.8) !important;
+}
+
+.rf-bg-primary-opacity-0_8--hover:hover {
+    background-color: rgba(114, 192, 44, 0.8) !important;
+}
+
+.rf-bg-primary-opacity-0_8--hover--after:hover::after {
+    background-color: rgba(114, 192, 44, 0.8) !important;
+}
+
+.rf-bg-primary-opacity-0_8--before::after, .rf-bg-primary-opacity-0_8--after::after {
+    background-color: rgba(114, 192, 44, 0.8) !important;
+}
+
+.rf-bg-primary-opacity-0_8--before--hover:hover::after, .rf-bg-primary-opacity-0_8--after--hover:hover::after {
+    background-color: rgba(114, 192, 44, 0.8) !important;
+}
+
+.rf-bg-primary-opacity-0_9 {
+    background-color: rgba(114, 192, 44, 0.9) !important;
+}
+
+.rf-bg-primary-opacity-0_9--hover:hover {
+    background-color: rgba(114, 192, 44, 0.9) !important;
+}
+
+.rf-bg-primary-opacity-0_9--hover--after:hover::after {
+    background-color: rgba(114, 192, 44, 0.9) !important;
+}
+
+.rf-bg-primary-opacity-0_9--before::after, .rf-bg-primary-opacity-0_9--after::after {
+    background-color: rgba(114, 192, 44, 0.9) !important;
+}
+
+.rf-bg-primary-opacity-0_9--before--hover:hover::after, .rf-bg-primary-opacity-0_9--after--hover:hover::after {
+    background-color: rgba(114, 192, 44, 0.9) !important;
+}
+
+/* Black Colors */
+.rf-bg-black {
+    background-color: #000 !important;
+}
+
+.rf-bg-black--hover:hover {
+    background-color: #000 !important;
+}
+
+.rf-bg-black--after::after {
+    background-color: #000 !important;
+}
+
+.rf-bg-black-opacity-0_1 {
+    background-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+.rf-bg-black-opacity-0_1--after::after {
+    background-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+.rf-bg-black-opacity-0_2 {
+    background-color: rgba(0, 0, 0, 0.2) !important;
+}
+
+.rf-bg-black-opacity-0_2--after::after {
+    background-color: rgba(0, 0, 0, 0.2) !important;
+}
+
+.rf-bg-black-opacity-0_3 {
+    background-color: rgba(0, 0, 0, 0.3) !important;
+}
+
+.rf-bg-black-opacity-0_3--hover:hover {
+    background-color: rgba(0, 0, 0, 0.3) !important;
+}
+
+.rf-bg-black-opacity-0_3--after::after, .rf-bg-black-opacity-0_3--before::before {
+    background-color: rgba(0, 0, 0, 0.3) !important;
+}
+
+.rf-bg-black-opacity-0_3--hover--after:hover::after {
+    background-color: rgba(0, 0, 0, 0.3) !important;
+}
+
+.rf-bg-black-opacity-0_4 {
+    background-color: rgba(0, 0, 0, 0.4) !important;
+}
+
+.rf-bg-black-opacity-0_4--after::after {
+    background-color: rgba(0, 0, 0, 0.4) !important;
+}
+
+.rf-bg-black-opacity-0_5 {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+.rf-bg-black-opacity-0_5--hover:hover {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+.rf-bg-black-opacity-0_5--after::after {
+    background-color: rgba(0, 0, 0, 0.5) !important;
+}
+
+.rf-bg-black-opacity-0_6 {
+    background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+.rf-bg-black-opacity-0_6--hover:hover {
+    background-color: rgba(0, 0, 0, 0.7) !important;
+}
+
+.rf-bg-black-opacity-0_6--after::after {
+    background-color: rgba(0, 0, 0, 0.6) !important;
+}
+
+.rf-bg-black-opacity-0_7 {
+    background-color: rgba(0, 0, 0, 0.7) !important;
+}
+
+.rf-bg-black-opacity-0_7--hover:hover {
+    background-color: rgba(0, 0, 0, 0.7) !important;
+}
+
+.rf-bg-black-opacity-0_7--after::after {
+    background-color: rgba(0, 0, 0, 0.7) !important;
+}
+
+.rf-bg-black-opacity-0_8 {
+    background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.rf-bg-black-opacity-0_8--after::after {
+    background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.rf-bg-black-opacity-0_8--hover:hover {
+    background-color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.rf-bg-black-opacity-0_9 {
+    background-color: rgba(0, 0, 0, 0.9) !important;
+}
+
+.rf-bg-black-opacity-0_9--after::after {
+    background-color: rgba(0, 0, 0, 0.9) !important;
+}
+
+.rf-bg-black-opacity-0_9--hover:hover {
+    background-color: rgba(0, 0, 0, 0.9) !important;
+}
+
+.rf-block-hover:hover .rf-bg-black--hover {
+    background-color: #000 !important;
+}
+
+/* White Colors */
+.rf-bg-white {
+    background-color: #fff !important;
+}
+
+.rf-bg-white--before::before, .rf-bg-white--after::after {
+    background-color: #fff !important;
+}
+
+.rf-bg-white--hover:hover, .rf-bg-white--active.active {
+    background-color: #fff !important;
+}
+
+.rf-parent:hover .rf-bg-white--parent-hover {
+    background-color: #fff !important;
+}
+
+.rf-bg-white--disabled:disabled {
+    background-color: #fff !important;
+}
+
+.rf-bg-white--before::before, .rf-bg-white--after::after {
+    background-color: #fff !important;
+}
+
+.rf-parent:hover .rf-bg-white-opacity-0--after--parent-hover::after {
+    background-color: rgba(255, 255, 255, 0) !important;
+}
+
+.rf-bg-white-opacity-0_05 {
+    background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+.rf-bg-white-opacity-0_1 {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.rf-bg-white-opacity-0_1--after::after {
+    background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.rf-bg-white-opacity-0_2 {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.rf-bg-white-opacity-0_2--hover:hover {
+    background-color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.rf-bg-white-opacity-0_3 {
+    background-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.rf-bg-white-opacity-0_3--hover:hover {
+    background-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.rf-bg-white-opacity-0_3--after::after {
+    background-color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.rf-bg-white-opacity-0_4 {
+    background-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.rf-bg-white-opacity-0_4--hover:hover {
+    background-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+.rf-bg-white-opacity-0_5 {
+    background-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.rf-bg-white-opacity-0_5--after::after {
+    background-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.rf-bg-white-opacity-0_7 {
+    background-color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.rf-bg-white-opacity-0_7--hover:hover {
+    background-color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.rf-bg-white-opacity-0_7--after::after {
+    background-color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.rf-bg-white-opacity-0_8 {
+    background-color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.rf-bg-white-opacity-0_8--hover:hover {
+    background-color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.rf-bg-white-opacity-0_8--after::after {
+    background-color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.rf-bg-white-opacity-0_8--hover--after:hover::after {
+    background-color: rgba(114, 192, 44, 0.8) !important;
+}
+
+.rf-bg-white-opacity-0_9 {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.rf-bg-white-opacity-0_9--hover:hover {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.rf-bg-white-opacity-0_9--after::after {
+    background-color: rgba(255, 255, 255, 0.9) !important;
+}
+
+/* Gray Colors */
+.rf-bg-gray-dark-v1 {
+    background-color: #111 !important;
+}
+
+.rf-bg-gray-dark-v1--hover:hover {
+    background-color: #111 !important;
+}
+
+.rf-bg-gray-dark-v2 {
+    background-color: #333 !important;
+}
+
+.rf-bg-gray-dark-v2--hover:hover {
+    background-color: #333 !important;
+}
+
+.rf-bg-gray-dark-v3 {
+    background-color: #555 !important;
+}
+
+.rf-bg-gray-dark-v3--hover:hover {
+    background-color: #555 !important;
+}
+
+.rf-bg-gray-dark-v4 {
+    background-color: #777 !important;
+}
+
+.rf-bg-gray-dark-v4--hover:hover {
+    background-color: #777 !important;
+}
+
+.rf-bg-gray-dark-v5 {
+    background-color: #999 !important;
+}
+
+.rf-bg-gray-dark-v5--hover:hover {
+    background-color: #999 !important;
+}
+
+.rf-bg-gray-light-v1 {
+    background-color: #bbb !important;
+}
+
+.rf-bg-gray-light-v1--hover:hover {
+    background-color: #bbb !important;
+}
+
+.rf-bg-gray-light-v2 {
+    background-color: #ccc !important;
+}
+
+.rf-bg-gray-light-v2--hover:hover {
+    background-color: #ccc !important;
+}
+
+.rf-bg-gray-light-v3 {
+    background-color: #ddd !important;
+}
+
+.rf-bg-gray-light-v3--hover:hover {
+    background-color: #ddd !important;
+}
+
+.rf-bg-gray-light-v4 {
+    background-color: #eee !important;
+}
+
+.rf-bg-gray-light-v4--hover:hover {
+    background-color: #eee !important;
+}
+
+.rf-bg-gray-light-v5 {
+    background-color: #f7f7f7 !important;
+}
+
+.rf-bg-gray-light-v5--hover:hover {
+    background-color: #f7f7f7 !important;
+}
+
+.rf-bg-gray-light-v5--active.active,
+.active .rf-bg-gray-light-v5--active {
+    background-color: #f7f7f7 !important;
+}
+
+/* Transparent */
+.rf-bg-transparent {
+    background-color: transparent !important;
+}
+
+.rf-bg-transparent--hover:hover {
+    background-color: transparent !important;
+}
+
+.rf-bg-transparent--hover--after:hover::after {
+    background-color: transparent !important;
+}
+
+.rf-parent:hover .rf-bg-transparent--parent-hover {
+    background-color: transparent !important;
+}
+/*------------------------------------
+  Opacity
+------------------------------------*/
+.opacity-0 {
+    opacity: 0 !important;
+}
+
+.rf-opacity-0_3 {
+    opacity: .3 !important;
+}
+
+.rf-opacity-0_4 {
+    opacity: .4 !important;
+}
+
+.rf-opacity-0_5 {
+    opacity: .5 !important;
+}
+
+.rf-opacity-0_6 {
+    opacity: .6 !important;
+}
+
+.rf-opacity-0_7 {
+    opacity: .7 !important;
+}
+
+.rf-opacity-0_8 {
+    opacity: .8 !important;
+}
+
+.rf-opacity-1 {
+    opacity: 1 !important;
+}
+
+.opacity-0--hover:hover {
+    opacity: 0 !important;
+}
+
+.rf-parent:hover .opacity-0--parent-hover {
+    opacity: 0 !important;
+}
+
+.rf-opacity-0_3--hover:hover {
+    opacity: .3 !important;
+}
+
+.rf-parent:hover .rf-opacity-0_3--parent-hover {
+    opacity: .3 !important;
+}
+
+.rf-opacity-0_5--hover:hover {
+    opacity: .5 !important;
+}
+
+.rf-parent:hover .rf-opacity-0_5--parent-hover {
+    opacity: .5 !important;
+}
+
+.rf-opacity-0_6--hover:hover {
+    opacity: .6 !important;
+}
+
+.rf-parent:hover .rf-opacity-0_6--parent-hover {
+    opacity: .6 !important;
+}
+
+.rf-opacity-0_7--hover:hover {
+    opacity: .7 !important;
+}
+
+.rf-parent:hover .rf-opacity-0_7--parent-hover {
+    opacity: .7 !important;
+}
+
+.rf-opacity-0_8--hover:hover {
+    opacity: .8 !important;
+}
+
+.rf-parent:hover .rf-opacity-0_8--parent-hover {
+    opacity: .8 !important;
+}
+
+.rf-block-hover:hover .rf-opacity-1--hover, .rf-opacity-1--hover:hover {
+    opacity: 1 !important;
+}
+
+.rf-parent:hover .rf-opacity-1--parent-hover {
+    opacity: 1 !important;
+}
+
+.selected .rf-opacity-1--parents-selected {
+    opacity: 1 !important;
+}
+
+/*------------------------------------
+  Colors
+------------------------------------*/
+/* Basic Colors
+------------------------------------*/
+/* Inherit Colors */
+.rf-color-inherit {
+    color: inherit !important;
+}
+
+/* Main Colors */
+.rf-color-main {
+    color: #555 !important;
+}
+
+.rf-color-main--hover:hover {
+    color: #555 !important;
+}
+
+/* Primary Colors */
+.rf-color-primary {
+    color: #72c02c !important;
+}
+
+.rf-block-hover:hover .rf-color-primary--hover, .rf-color-primary--hover:hover {
+    color: #72c02c !important;
+}
+
+.rf-parent:hover .rf-color-primary--parent-hover {
+    color: #72c02c !important;
+}
+
+.rf-color-primary-opacity-0_3 {
+    color: rgba(114, 192, 44, 0.3) !important;
+}
+
+.rf-color-primary-opacity-0_4 {
+    color: rgba(114, 192, 44, 0.4) !important;
+}
+
+.rf-color-primary--active.active {
+    color: #72c02c !important;
+}
+
+.active .rf-color-primary--parent-active {
+    color: #72c02c !important;
+}
+
+.rf-color-primary--before::before, .rf-color-primary--after::after {
+    color: #72c02c;
+}
+
+/* Secondary Colors */
+.rf-color-secondary {
+    color: #e74b3c !important;
+}
+
+.rf-block-hover:hover .rf-color-secondary--hover, .rf-color-secondary--hover:hover {
+    color: #e74b3c !important;
+}
+
+.rf-parent:hover .rf-color-secondary--parent-hover {
+    color: #e74b3c !important;
+}
+
+/* Black Colors */
+.rf-color-black {
+    color: #000 !important;
+}
+
+.rf-color-black--hover:hover {
+    color: #000 !important;
+}
+
+.rf-parent:hover .rf-color-black--parent-hover {
+    color: #000 !important;
+}
+
+.rf-color-black--active.active {
+    color: #000 !important;
+}
+
+.rf-color-black-opacity-0_1 {
+    color: rgba(0, 0, 0, 0.1) !important;
+}
+
+.rf-color-black-opacity-0_3 {
+    color: rgba(0, 0, 0, 0.3) !important;
+}
+
+.rf-color-black-opacity-0_5 {
+    color: rgba(0, 0, 0, 0.5) !important;
+}
+
+.rf-color-black-opacity-0_6 {
+    color: rgba(0, 0, 0, 0.6) !important;
+}
+
+.rf-color-black-opacity-0_7 {
+    color: rgba(0, 0, 0, 0.7) !important;
+}
+
+.rf-color-black-opacity-0_8 {
+    color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.rf-color-black-opacity-0_8--child * {
+    color: rgba(0, 0, 0, 0.8) !important;
+}
+
+.rf-color-black-opacity-0_9 {
+    color: rgba(0, 0, 0, 0.9) !important;
+}
+
+/* White Colors */
+.rf-color-white {
+    color: #fff !important;
+}
+
+.rf-color-white--opened-menu:not(.collapsed) {
+    color: #fff !important;
+}
+
+.rf-block-hover:hover .rf-color-white--hover, .rf-color-white--hover:hover {
+    color: #fff !important;
+}
+
+.rf-parent:hover .rf-color-white--parent-hover {
+    color: #fff !important;
+}
+
+.rf-color-white--active.active {
+    color: #fff !important;
+}
+
+.active .rf-color-white--parent-active {
+    color: #fff !important;
+}
+
+.rf-color-white--child * {
+    color: #fff !important;
+}
+
+.rf-color-white-opacity-0_1 {
+    color: rgba(255, 255, 255, 0.1) !important;
+}
+
+.rf-color-white-opacity-0_2 {
+    color: rgba(255, 255, 255, 0.2) !important;
+}
+
+.rf-color-white-opacity-0_3 {
+    color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.rf-color-white-opacity-0_5, .rf-color-white-opacity-0_5--hover:hover {
+    color: rgba(255, 255, 255, 0.5) !important;
+}
+
+.rf-color-white-opacity-0_6 {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.rf-parent:hover .rf-color-white-opacity-0_6--parent-hover {
+    color: rgba(255, 255, 255, 0.6) !important;
+}
+
+.rf-color-white-opacity-0_7, .rf-color-white-opacity-0_7--hover:hover {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+.rf-color-white-opacity-0_75 {
+    color: rgba(255, 255, 255, 0.75) !important;
+}
+
+.rf-color-white-opacity-0_8 {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.rf-color-white-opacity-0_8--child * {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.rf-color-white-opacity-0_9, .rf-color-white-opacity-0_9--hover:hover {
+    color: rgba(255, 255, 255, 0.9) !important;
+}
+
+.rf-block-hover:hover .rf-color-white-opacity-0_7--hover {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+/* Gray Colors */
+.rf-color-gray-light-v1 {
+    color: #bbb !important;
+}
+
+.rf-color-gray-light-v1--hover:hover {
+    color: #bbb !important;
+}
+
+.rf-color-gray-light-v2 {
+    color: #ccc !important;
+}
+
+.rf-color-gray-light-v2--hover:hover {
+    color: #ccc !important;
+}
+
+.rf-color-gray-light-v3 {
+    color: #ddd !important;
+}
+
+.rf-color-gray-light-v3--hover:hover {
+    color: #ddd !important;
+}
+
+.rf-color-gray-light-v4 {
+    color: #eee !important;
+}
+
+.rf-color-gray-light-v4--hover:hover {
+    color: #eee !important;
+}
+
+.rf-color-gray-light-v4-opacity-0_6 {
+    color: rgba(238, 238, 238, 0.6) !important;
+}
+
+.rf-color-gray-light-v5 {
+    color: #f7f7f7 !important;
+}
+
+.rf-color-gray-light-v5--hover:hover {
+    color: #f7f7f7 !important;
+}
+
+.rf-color-gray-dark-v1 {
+    color: #111 !important;
+}
+
+.rf-color-gray-dark-v1--hover:hover {
+    color: #111 !important;
+}
+
+.rf-color-gray-dark-v2 {
+    color: #333 !important;
+}
+
+.rf-color-gray-dark-v2--hover:hover {
+    color: #333 !important;
+}
+
+.rf-color-gray-dark-v2-opacity-0_75 {
+    color: rgba(51, 51, 51, 0.75) !important;
+}
+
+.rf-color-gray-dark-v3 {
+    color: #555 !important;
+}
+
+.rf-color-gray-dark-v3--hover:hover {
+    color: #555 !important;
+}
+
+.rf-color-gray-dark-v4 {
+    color: #777 !important;
+}
+
+.rf-color-gray-dark-v4--hover:hover {
+    color: #777 !important;
+}
+
+.rf-color-gray-dark-v5 {
+    color: #999 !important;
+}
+
+.rf-color-gray-dark-v5--hover:hover {
+    color: #999 !important;
+}
+
+.rf-parent:hover .rf-color-gray-dark-v5--parent-hover {
+    color: #999 !important;
+}
+
+/* Complementary Colors
+------------------------------------*/
+/* Color Green */
+.rf-color-green {
+    color: #72c02c !important;
+}
+
+.rf-color-green--hover:hover {
+    color: #72c02c !important;
+}
+
+/* Color Blue */
+.rf-color-blue {
+    color: #3398dc !important;
+}
+
+.rf-color-blue--hover:hover {
+    color: #3398dc !important;
+}
+
+.rf-color-blue-dark-v1 {
+    color: #175a88 !important;
+}
+
+/* Color Light Blue */
+.rf-color-lightblue {
+    color: #edf2f8 !important;
+}
+
+.rf-color-lightblue--hover:hover {
+    color: #edf2f8 !important;
+}
+
+.rf-color-lightblue-v1 {
+    color: #d6e2ee !important;
+}
+
+.rf-color-lightblue-v1--hover:hover {
+    color: #d6e2ee !important;
+}
+
+/* Color Dark Blue */
+.rf-color-darkblue {
+    color: #009 !important;
+}
+
+.rf-color-darkblue--hover:hover {
+    color: #009 !important;
+}
+
+/* Color Indigo */
+.rf-color-indigo {
+    color: #4263a3 !important;
+}
+
+.rf-color-indigo--hover:hover {
+    color: #4263a3 !important;
+}
+
+/* Color Red */
+.rf-color-red {
+    color: #f00 !important;
+}
+
+.rf-color-red--hover:hover {
+    color: #f00 !important;
+}
+
+*:hover > .rf-color-red--parent-hover {
+    color: #f00 !important;
+}
+
+/* Color Light Red */
+.rf-color-lightred {
+    color: #e64b3b !important;
+}
+
+.rf-color-lightred--hover:hover {
+    color: #e64b3b !important;
+}
+
+/* Color Dark Red */
+.rf-color-darkred {
+    color: #a10f2b !important;
+}
+
+.rf-color-darkred--hover:hover {
+    color: #a10f2b !important;
+}
+
+/* Color Purple */
+.rf-color-purple {
+    color: #9a69cb;
+}
+
+.rf-color-purple--hover:hover {
+    color: #9a69cb !important;
+}
+
+.rf-color-purple-dark-v1 {
+    color: #552c7e !important;
+}
+
+/* Color Dark Purple */
+.rf-color-darkpurple {
+    color: #6639b6 !important;
+}
+
+.rf-color-darkpurple--hover:hover {
+    color: #6639b6 !important;
+}
+
+/* Color Pink */
+.rf-color-pink {
+    color: #e81c62;
+}
+
+.rf-color-pink--hover:hover {
+    color: #e81c62 !important;
+}
+
+.rf-color-pink-dark-v1 {
+    color: #6f0b2d !important;
+}
+
+/* Color Orange */
+.rf-color-orange {
+    color: #e57d20 !important;
+}
+
+.rf-color-orange--hover:hover {
+    color: #e57d20 !important;
+}
+
+/* Color Deep Orange */
+.rf-color-deeporange {
+    color: #fe541e !important;
+}
+
+.rf-color-deeporange--hover:hover {
+    color: #fe541e !important;
+}
+
+/* Color Yellow */
+.rf-color-yellow {
+    color: #ebc71d !important;
+}
+
+.rf-color-yellow--hover:hover {
+    color: #ebc71d !important;
+}
+
+/* Color Aqua */
+.rf-color-aqua {
+    color: #29d6e6;
+}
+
+.rf-color-aqua--hover:hover {
+    color: #29d6e6 !important;
+}
+
+.rf-color-aqua-dark-v1 {
+    color: #11848e !important;
+}
+
+/* Color Cyan */
+.rf-color-cyan {
+    color: #00bed6 !important;
+}
+
+.rf-color-cyan--hover:hover {
+    color: #00bed6 !important;
+}
+
+/* Color Teal */
+.rf-color-teal {
+    color: #18ba9b !important;
+}
+
+.rf-color-teal--hover:hover {
+    color: #18ba9b !important;
+}
+
+/* Color Brown */
+.rf-color-brown {
+    color: #9c8061 !important;
+}
+
+.rf-color-brown--hover:hover {
+    color: #9c8061 !important;
+}
+
+/* Color Blue Gray */
+.rf-color-bluegray {
+    color: #585f69 !important;
+}
+
+.rf-color-bluegray--hover:hover {
+    color: #585f69 !important;
+}
+
+/*------------------------------------
+  Social Colors
+------------------------------------*/
+/* Facebook */
+.rf-color-facebook {
+    color: #3b5998;
+}
+
+.rf-color-facebook:hover {
+    color: #344e86;
+}
+
+.rf-color-facebook--hover:hover {
+    color: #3b5998 !important;
+}
+
+/* Twitter */
+.rf-color-twitter {
+    color: #00acee;
+}
+
+.rf-color-twitter:hover {
+    color: #009ad5;
+}
+
+.rf-color-twitter--hover:hover {
+    color: #00acee !important;
+}
+
+/* Skype */
+.rf-color-skype {
+    color: #00aff0;
+}
+
+.rf-color-skype:hover {
+    color: #009cd7;
+}
+
+.rf-color-skype--hover:hover {
+    color: #00aff0 !important;
+}
+
+/* Pinterest */
+.rf-color-pinterest {
+    color: #c8232c;
+}
+
+.rf-color-pinterest:hover {
+    color: #b21f27;
+}
+
+.rf-color-pinterest--hover:hover {
+    color: #c8232c !important;
+}
+
+/* Vine */
+.rf-color-vine {
+    color: #00bf8f;
+}
+
+.rf-color-vine:hover {
+    color: #00a67c;
+}
+
+.rf-color-vine--hover:hover {
+    color: #00bf8f !important;
+}
+
+/* Youtube */
+.rf-color-youtube {
+    color: #c4302b;
+}
+
+.rf-color-youtube:hover {
+    color: #af2b26;
+}
+
+.rf-color-youtube--hover:hover {
+    color: #c4302b !important;
+}
+
+/* Google plus */
+.rf-color-google-plus {
+    color: #dd4b39;
+}
+
+.rf-color-google-plus:hover {
+    color: #d73925;
+}
+
+.rf-color-google-plus--hover:hover {
+    color: #dd4b39 !important;
+}
+
+/* Dribbble */
+.rf-color-dribbble {
+    color: #ea4c89;
+}
+
+.rf-color-dribbble:hover {
+    color: #e7357a;
+}
+
+.rf-color-dribbble--hover:hover {
+    color: #ea4c89 !important;
+}
+
+/* VK */
+.rf-color-vk {
+    color: #2b587a;
+}
+
+.rf-color-vk:hover {
+    color: #244a67;
+}
+
+.rf-color-vk--hover:hover {
+    color: #2b587a !important;
+}
+
+/* Linkedin */
+.rf-color-linkedin {
+    color: #0e76a8;
+}
+
+.rf-color-linkedin:hover {
+    color: #0c6590;
+}
+
+.rf-color-linkedin--hover:hover {
+    color: #0e76a8 !important;
+}
+
+/* Instagram */
+.rf-color-instagram {
+    color: #3f729b;
+}
+
+.rf-color-instagram:hover {
+    color: #386589;
+}
+
+.rf-color-instagram--hover:hover {
+    color: #3f729b !important;
+}
+
+/* Complementary Colors
+------------------------------------*/
+/* Beige Colors */
+.rf-bg-beige {
+    background-color: #e5e1de !important;
+}
+
+/* Color Green */
+.rf-bg-green {
+    background-color: #72c02c !important;
+}
+
+.rf-bg-green-opacity-0_1 {
+    background-color: rgba(114, 192, 44, 0.1) !important;
+}
+
+.rf-bg-green--hover:hover {
+    background-color: #72c02c !important;
+}
+
+/* Color Blue */
+.rf-bg-blue {
+    background-color: #3398dc !important;
+}
+
+.rf-bg-blue-opacity-0_1 {
+    background-color: rgba(51, 152, 220, 0.1) !important;
+}
+
+.rf-bg-blue-opacity-0_7 {
+    background-color: rgba(51, 152, 220, 0.7) !important;
+}
+
+.rf-bg-blue-opacity-0_9 {
+    background-color: rgba(51, 152, 220, 0.9) !important;
+}
+
+.rf-bg-blue--hover:hover {
+    background-color: #3398dc !important;
+}
+
+/* Color Light Blue */
+.rf-bg-lightblue {
+    background-color: #edf2f8 !important;
+}
+
+.rf-bg-lightblue-opacity-0_1 {
+    background-color: rgba(237, 242, 248, 0.1) !important;
+}
+
+.rf-bg-lightblue-v1 {
+    background-color: #d6e2ee !important;
+}
+
+.rf-bg-lightblue-v1-opacity-0_1 {
+    background-color: rgba(214, 226, 238, 0.1) !important;
+}
+
+/* Color Dark Blue */
+.rf-bg-darkblue {
+    background-color: #009 !important;
+}
+
+.rf-bg-darkblue-opacity-0_1 {
+    background-color: rgba(0, 0, 153, 0.1) !important;
+}
+
+/* Color Indigo */
+.rf-bg-indigo {
+    background-color: #4263a3 !important;
+}
+
+.rf-bg-indigo-opacity-0_1 {
+    background-color: rgba(66, 99, 163, 0.1) !important;
+}
+
+/* Color Red */
+.rf-bg-red {
+    background-color: #f00 !important;
+}
+
+.rf-bg-red-opacity-0_1 {
+    background-color: rgba(255, 0, 0, 0.1) !important;
+}
+
+.rf-bg-red-opacity-0_2 {
+    background-color: rgba(255, 0, 0, 0.2) !important;
+}
+
+.rf-bg-red-opacity-0_5 {
+    background-color: rgba(255, 0, 0, 0.5) !important;
+}
+
+.rf-bg-red-opacity-0_8 {
+    background-color: rgba(255, 0, 0, 0.8) !important;
+}
+
+.rf-bg-red--hover:hover {
+    background-color: #f00 !important;
+}
+
+/* Color Light Red */
+.rf-bg-lightred {
+    background-color: #e64b3b !important;
+}
+
+.rf-bg-lightred-opacity-0_1 {
+    background-color: rgba(230, 75, 59, 0.1) !important;
+}
+
+.rf-bg-lightred--hover:hover {
+    background-color: #e64b3b !important;
+}
+
+/* Color Dark Red */
+.rf-bg-darkred {
+    background-color: #a10f2b !important;
+}
+
+.rf-bg-darkred-opacity-0_1 {
+    background-color: rgba(161, 15, 43, 0.1) !important;
+}
+
+/* Color Purple */
+.rf-bg-purple {
+    background-color: #9a69cb !important;
+}
+
+.rf-bg-purple-opacity-0_1 {
+    background-color: rgba(154, 105, 203, 0.1) !important;
+}
+
+.rf-bg-purple-opacity-0_7 {
+    background-color: rgba(154, 105, 203, 0.7) !important;
+}
+
+.rf-bg-purple-opacity-0_9 {
+    background-color: rgba(154, 105, 203, 0.9) !important;
+}
+
+.rf-bg-purple-opacity-0_9--after::after {
+    background-color: rgba(154, 105, 203, 0.9) !important;
+}
+
+.rf-bg-purple--hover:hover {
+    background-color: #9a69cb !important;
+}
+
+/* Color Dark Purple */
+.rf-bg-darkpurple {
+    background-color: #6639b6 !important;
+}
+
+.rf-bg-darkpurple-opacity-0_1 {
+    background-color: rgba(102, 57, 182, 0.1) !important;
+}
+
+/* Color Pink */
+.rf-bg-pink {
+    background-color: #e81c62 !important;
+}
+
+.rf-bg-pink-opacity-0_1 {
+    background-color: rgba(232, 28, 98, 0.1) !important;
+}
+
+.rf-bg-pink-opacity-0_9 {
+    background-color: rgba(232, 28, 98, 0.9) !important;
+}
+
+.rf-bg-pink--hover:hover {
+    background-color: #e81c62 !important;
+}
+
+.rf-bg-pink--before::after, .rf-bg-pink--after::after {
+    background-color: #e81c62 !important;
+}
+
+.rf-bg-pink--before--hover:hover::after, .rf-bg-pink--after--hover:hover::after {
+    background-color: #e81c62 !important;
+}
+
+/* Color Orange */
+.rf-bg-orange {
+    background-color: #e57d20 !important;
+}
+
+.rf-bg-orange-opacity-0_1 {
+    background-color: rgba(229, 125, 32, 0.1) !important;
+}
+
+.rf-bg-orange-opacity-0_2 {
+    background-color: rgba(229, 125, 32, 0.2) !important;
+}
+
+.rf-bg-orange--hover:hover {
+    background-color: #e57d20 !important;
+}
+
+/* Color Deep Orange */
+.rf-bg-deeporange {
+    background-color: #fe541e !important;
+}
+
+.rf-bg-deeporange-opacity-0_1 {
+    background-color: rgba(254, 84, 30, 0.1) !important;
+}
+
+.rf-bg-deeporange--hover:hover {
+    background-color: #fe541e !important;
+}
+
+/* Color Yellow */
+.rf-bg-yellow {
+    background-color: #ebc71d !important;
+}
+
+.rf-bg-yellow-opacity-0_1 {
+    background-color: rgba(235, 199, 29, 0.1) !important;
+}
+
+.rf-bg-yellow-opacity-0_7 {
+    background: rgba(235, 199, 29, 0.7) !important;
+}
+
+.rf-bg-yellow--hover:hover {
+    background-color: #ebc71d !important;
+}
+
+/* Color Aqua */
+.rf-bg-aqua {
+    background-color: #29d6e6 !important;
+}
+
+.rf-bg-aqua-opacity-0_1 {
+    background-color: rgba(41, 214, 230, 0.1) !important;
+}
+
+.rf-bg-aqua-opacity-0_9 {
+    background-color: rgba(41, 214, 230, 0.9) !important;
+}
+
+.rf-bg-aqua--hover:hover {
+    background-color: #29d6e6 !important;
+}
+
+/* Color Cyan */
+.rf-bg-cyan {
+    background-color: #00bed6 !important;
+}
+
+.rf-bg-cyan-opacity-0_1 {
+    background-color: rgba(0, 190, 214, 0.1) !important;
+}
+
+.rf-bg-cyan-opacity-0_9 {
+    background-color: rgba(0, 190, 214, 0.9) !important;
+}
+
+.rf-bg-cyan-opacity-0_9--after::after {
+    background-color: rgba(0, 190, 214, 0.9) !important;
+}
+
+.rf-bg-cyan--hover:hover {
+    background-color: #00bed6 !important;
+}
+
+/* Color Teal */
+.rf-bg-teal {
+    background-color: #18ba9b !important;
+}
+
+.rf-bg-teal-opacity-0_1 {
+    background-color: rgba(24, 186, 155, 0.1) !important;
+}
+
+.rf-bg-teal-opacity-0_9 {
+    background-color: rgba(24, 186, 155, 0.9) !important;
+}
+
+.rf-bg-teal-opacity-0_9--after::after {
+    background-color: rgba(24, 186, 155, 0.9) !important;
+}
+
+.rf-bg-teal--hover:hover {
+    background-color: #18ba9b !important;
+}
+
+/* Color Brown */
+.rf-bg-brown {
+    background-color: #9c8061 !important;
+}
+
+.rf-bg-brown-opacity-0_1 {
+    background-color: rgba(156, 128, 97, 0.1) !important;
+}
+
+.rf-bg-brown--hover:hover {
+    background-color: #9c8061 !important;
+}
+
+/* Color Blue Gray */
+.rf-bg-bluegray {
+    background-color: #585f69 !important;
+}
+
+.rf-bg-bluegray-opacity-0_1 {
+    background-color: rgba(88, 95, 105, 0.1) !important;
+}
+
+.rf-bg-bluegray-opacity-0_2--before::before, .rf-bg-bluegray-opacity-0_2--after::after {
+    background-color: rgba(88, 95, 105, 0.2) !important;
+}
+
+.rf-bg-bluegray-opacity-0_3--before::before, .rf-bg-bluegray-opacity-0_3--after::after {
+    background-color: rgba(88, 95, 105, 0.3) !important;
+}
+
+.rf-bg-bluegray-opacity-0_5, .rf-bg-bluegray-opacity-0_5--after::after {
+    background-color: rgba(88, 95, 105, 0.5) !important;
+}
+
+.rf-bg-bluegray-opacity-0_7 {
+    background-color: rgba(88, 95, 105, 0.7) !important;
+}
+
+.rf-bg-bluegray--hover:hover {
+    background-color: #585f69 !important;
+}
+
+.rf-grayscale-100x {
+    filter: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><filter id='grayscale'><feColorMatrix type='matrix' values='0.3333 0.3333 0.3333 0 0 0.3333 0.3333 0.3333 0 0 0.3333 0.3333 0.3333 0 0 0 0 0 1 0'/></filter></svg>#grayscale");
+    /* Firefox 10+, Firefox on Android */
+    filter: gray;
+    -webkit-filter: grayscale(100%);
+}
+
+.rf-parent:hover .rf-grayscale-0--parent-hover {
+    filter: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><filter id='grayscale'><feColorMatrix type='matrix' values='1 0 0 0 0, 0 1 0 0 0, 0 0 1 0 0, 0 0 0 1 0'/></filter></svg>#grayscale");
+    -webkit-filter: grayscale(0%);
+}
+
+.rf-grayscale-0--hover:hover {
+    filter: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg'><filter id='grayscale'><feColorMatrix type='matrix' values='1 0 0 0 0, 0 1 0 0 0, 0 0 1 0 0, 0 0 0 1 0'/></filter></svg>#grayscale");
+    -webkit-filter: grayscale(0%);
+}
+
+/* O */
+@media (min-width: 576px) {
+    .rf-bg-transparent--sm {
+        background-color: transparent !important;
+    }
+}
+
+/*------------------------------------
+  Background Colors Extended
+------------------------------------*/
+.js-header-change-moment .rf-bg-primary--scrolling {
+    background-color: #72c02c !important;
+}
+
+/*------------------------------------
+  Social Background Colors
+------------------------------------*/
+/* Facebook */
+.rf-bg-facebook {
+    background-color: #3b5998;
+}
+
+.rf-block-hover:hover .rf-bg-facebook--hover, .rf-bg-facebook--hover:hover {
+    background-color: #344e86 !important;
+}
+
+/* Twitter */
+.rf-bg-twitter {
+    background-color: #00acee;
+}
+
+.rf-block-hover:hover .rf-bg-twitter--hover, .rf-bg-twitter--hover:hover {
+    background-color: #009ad5 !important;
+}
+
+/* Skype */
+.rf-bg-skype {
+    background-color: #00aff0;
+}
+
+.rf-block-hover:hover .rf-bg-skype--hover, .rf-bg-skype--hover:hover {
+    background-color: #009cd7 !important;
+}
+
+/* Pinterest */
+.rf-bg-pinterest {
+    background-color: #c8232c;
+}
+
+.rf-block-hover:hover .rf-bg-pinterest--hover, .rf-bg-pinterest--hover:hover {
+    background-color: #b21f27 !important;
+}
+
+/* Vine */
+.rf-bg-vine {
+    background-color: #00bf8f;
+}
+
+.rf-block-hover:hover .rf-bg-vine--hover, .rf-bg-vine--hover:hover {
+    background-color: #00a67c !important;
+}
+
+/* Youtube */
+.rf-bg-youtube {
+    background-color: #c4302b;
+}
+
+.rf-block-hover:hover .rf-bg-youtube--hover, .rf-bg-youtube--hover:hover {
+    background-color: #af2b26 !important;
+}
+
+/* Google plus */
+.rf-bg-google-plus {
+    background-color: #dd4b39;
+}
+
+.rf-block-hover:hover .rf-bg-google-plus--hover, .rf-bg-google-plus--hover:hover {
+    background-color: #d73925 !important;
+}
+
+/* Dribbble */
+.rf-bg-dribbble {
+    background-color: #ea4c89;
+}
+
+.rf-block-hover:hover .rf-bg-dribbble--hover, .rf-bg-dribbble--hover:hover {
+    background-color: #e7357a !important;
+}
+
+/* VK */
+.rf-bg-vk {
+    background-color: #2b587a;
+}
+
+.rf-block-hover:hover .rf-bg-vk--hover, .rf-bg-vk--hover:hover {
+    background-color: #244a67 !important;
+}
+
+/* Linkedin */
+.rf-bg-linkedin {
+    background-color: #0e76a8;
+}
+
+.rf-block-hover:hover .rf-bg-linkedin--hover, .rf-bg-linkedin--hover:hover {
+    background-color: #0c6590 !important;
+}
+
+/* Instagram */
+.rf-bg-instagram {
+    background-color: #3f729b;
+}
+
+.rf-block-hover:hover .rf-bg-instagram--hover, .rf-bg-instagram--hover:hover {
+    background-color: #386589 !important;
+}
+
+/*------------------------------------
+  Images Grid
+------------------------------------*/
+/*.rf-bg-grid-v1--before::before {*/
+/*    background-image: url(../img/bg/grid/wave.png);*/
+/*}*/
+
+/*.rf-bg-grid-v2--before::after {*/
+/*    background-image: url(../img/bg/grid/tile-left.png);*/
+/*}*/
+
+/*.rf-bg-grid-v3--before::after {*/
+/*    background-image: url(../img/bg/grid/tile-right.png);*/
+/*}*/
+
+/*.rf-bg-grid-v4--before::after {*/
+/*    background-image: url(../img/bg/grid/diagonal-left.png);*/
+/*}*/
+
+/*.rf-bg-grid-v5--before::after {*/
+/*    background-image: url(../img/bg/grid/diagonal-right.png);*/
+/*}*/
+
+/*.rf-bg-grid-v6--before::after {*/
+/*    background-image: url(../img/bg/grid/zigzag-left.png);*/
+/*}*/
+
+/*.rf-bg-grid-v7--before::after {*/
+/*    background-image: url(../img/bg/grid/zigzag-right.png);*/
+/*}*/
+
+/*------------------------------------
+  Covers
+------------------------------------*/
+.rf-bg-cover {
+    position: relative;
+}
+
+.rf-bg-cover::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+}
+
+.rf-bg-cover-v1::after {
+    position: absolute;
+    top: 0.35714rem;
+    right: 0.35714rem;
+    bottom: 0.35714rem;
+    left: 0.35714rem;
+}
+
+.rf-bg-cover__inner {
+    z-index: 1;
+    position: relative;
+}
+
+/*------------------------------------
+  Background Image Style
+------------------------------------*/
+.rf-bg-img-hero {
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/*------------------------------------
+  Background Patterns
+------------------------------------*/
+/*.rf-bg-pattern-green {*/
+/*    background-image: url("../img/bg/pattern--green.png");*/
+/*}*/
+
+/*------------------------------------
+  Background Position
+------------------------------------*/
+.rf-bg-pos-center {
+    background-position: center;
+}
+
+.rf-bg-pos-left-center {
+    background-position: left center;
+}
+
+.rf-bg-pos-top-left {
+    background-position: top left;
+}
+
+.rf-bg-pos-top-right {
+    background-position: top right;
+}
+
+.rf-bg-pos-top-center {
+    background-position: top center;
+}
+
+.rf-bg-pos-bottom-center {
+    background-position: bottom center;
+}
+
+/*------------------------------------
+  Background Repeat
+------------------------------------*/
+.rf-bg-no-repeat {
+    background-repeat: no-repeat;
+}
+
+/*------------------------------------
+  Background Size
+------------------------------------*/
+.rf-bg-size-cover {
+    background-size: cover !important;
+}
+
+.rf-bg-size-100x {
+    background-size: 100% !important;
+}
+
+.rf-bg-size-100x--hover:hover {
+    background-size: 100% !important;
+}
+
+.rf-parent:hover .rf-bg-size-100x--parent-hover {
+    background-size: 100% !important;
+}
+
+.rf-bg-size-120x {
+    background-size: 120% !important;
+}
+
+.rf-bg-size-120x--hover {
+    background-size: 120% !important;
+}
+
+.rf-parent:hover .rf-bg-size-120x--parent-hover {
+    background-size: 120% !important;
+}
+
+.rf-bg-repeat {
+    background-repeat: repeat !important;
+    /* P */
+    background-size: auto !important;
+}
+
+/* Primary Colors */
+.rf-fill-primary {
+    fill: #72c02c !important;
+}
+
+.rf-fill-primary path,
+.rf-fill-primary polygon {
+    fill: #72c02c !important;
+}
+
+.rf-fill-primary--hover:hover path,
+.rf-fill-primary--hover:hover polygon {
+    fill: #72c02c !important;
+}
+
+*:hover > * > .rf-fill-primary--hover-parent svg path,
+*:hover > * > .rf-fill-primary--hover-parent svg polygon {
+    fill: #72c02c !important;
+}
+
+.rf-fill-white {
+    fill: #fff !important;
+}
+
+.rf-fill-white path,
+.rf-fill-white polygon {
+    fill: #fff !important;
+}
+
+.rf-fill-white--opened-menu:not(.collapsed) path,
+.rf-fill-white--opened-menu:not(.collapsed) polygon {
+    fill: #fff !important;
+}
+
+*:not(.collapsed) > .rf-fill-white--parent-opened-menu path,
+*:not(.collapsed) > .rf-fill-white--parent-opened-menu polygon {
+    fill: #fff !important;
+}
+
+.rf-fill-white--hover:hover path,
+.rf-fill-white--hover:hover polygon {
+    fill: #fff !important;
+}
+
+*:hover > * > .rf-fill-white--hover-parent svg path,
+*:hover > * > .rf-fill-white--hover-parent svg polygon {
+    fill: #fff !important;
+}
+
+.rf-fill-main {
+    fill: #555 !important;
+}
+
+.rf-fill-main path,
+.rf-fill-main polygon {
+    fill: #555 !important;
+}
+
+.rf-fill-main--opened-menu:not(.collapsed) path,
+.rf-fill-main--opened-menu:not(.collapsed) polygon {
+    fill: #555 !important;
+}
+
+*:not(.collapsed) > .rf-fill-main--parent-opened-menu path,
+*:not(.collapsed) > .rf-fill-main--parent-opened-menu polygon {
+    fill: #555 !important;
+}
+
+.rf-fill-main--hover:hover path,
+.rf-fill-main--hover:hover polygon {
+    fill: #555 !important;
+}
+
+*:hover > * > .rf-fill-main--hover-parent svg path,
+*:hover > * > .rf-fill-main--hover-parent svg polygon {
+    fill: #fff !important;
+}
+
+.rf-fill-gray-light-v4 path,
+.rf-fill-gray-light-v4 polygon {
+    fill: #eee !important;
+}
+
+.rf-fill-gray-light-v4--hover:hover path,
+.rf-fill-gray-light-v4--hover:hover polygon {
+    fill: #eee !important;
+}
+
+*:hover > * > .rf-fill-gray-light-v4--hover-parent svg path,
+*:hover > * > .rf-fill-gray-light-v4--hover-parent svg polygon {
+    fill: #eee !important;
+}
+
+.rf-fill-red path,
+.rf-fill-red polygon {
+    fill: #f00 !important;
+}
+
+.rf-fill-red--hover:hover path,
+.rf-fill-red--hover:hover polygon {
+    fill: #f00 !important;
+}
+
+*:hover > * > .rf-fill-red--hover-parent path,
+*:hover > * > .rf-fill-red--hover-parent polygon {
+    fill: #f00 !important;
+}
+
+*:hover > .rf-fill-red--parent-hover path,
+*:hover > .rf-fill-red--parent-hover polygon {
+    fill: #f00 !important;
+}
+
+*:hover > * > * > .rf-fill-red--parent-parent-parent-hover path,
+*:hover > * > * > .rf-fill-red--parent-parent-parent-hover polygon {
+    fill: #f00 !important;
+}

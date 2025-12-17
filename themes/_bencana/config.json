@@ -1,0 +1,484 @@
+{
+    "template_name": "Bencana",
+    "template_description": "Template Ceudah",
+    "widget_layouts": [
+        {
+            "layout_name": "widget_home_kiri_atas",
+            "layout_description": "Home Kiri Atas"
+        },
+        {
+            "layout_name": "widget_home_kanan_atas",
+            "layout_description": "Home Kanan Atas"
+        },
+        {
+            "layout_name": "widget_home_kiri_bawah",
+            "layout_description": "Home Kiri Bawah"
+        },
+        {
+            "layout_name": "widget_home_kanan_bawah",
+            "layout_description": "Home Kanan Bawah"
+        },
+        {
+            "layout_name": "widget_footer_1",
+            "layout_description": "Footer 1"
+        },
+        {
+            "layout_name": "widget_footer_2",
+            "layout_description": "Footer 2"
+        },
+        {
+            "layout_name": "widget_footer_3",
+            "layout_description": "Footer 3"
+        },
+        {
+            "layout_name": "widget_footer_4",
+            "layout_description": "Footer 4"
+        },
+        {
+            "layout_name": "widget_sidebar_home",
+            "layout_description": "Sidebar Home"
+        },
+        {
+            "layout_name": "widget_sidebar",
+            "layout_description": "Sidebar"
+        }
+    ],
+    "widget_layouts_default": {
+        "widget_home_kiri_atas": [
+            {
+                "widget_name": "berita_terkini",
+                "widget_label": "Berita Terkini",
+                "widget_option": [
+                    {
+                        "name": "judul",
+                        "label": "Judul",
+                        "type": "string",
+                        "value": "Berita Pemerintahan"
+                    },
+                    {
+                        "name": "nama_kategori",
+                        "label": "Kategori Berita",
+                        "type": "daftar_kategori_berita",
+                        "value": null
+                    },
+                    {
+                        "name": "limit",
+                        "label": "Jumlah Tampil",
+                        "type": "numeric",
+                        "value": "4"
+                    },
+                    {
+                        "name": "tampil_tanggal",
+                        "label": "Tampilkan Tanggal",
+                        "type": "boolean",
+                        "value": true
+                    },
+                    {
+                        "name": "tampil_thumbnail",
+                        "label": "Tampilkan Thumbnail",
+                        "type": "boolean",
+                        "value": true
+                    },
+                    {
+                        "name": "tampil_deskripsi",
+                        "label": "Tampilkan Deskripsi",
+                        "type": "boolean",
+                        "value": false
+                    },
+                    {
+                        "name": "tampil_thumbnail_besar",
+                        "label": "Tampilkan Thumbnail Besar",
+                        "type": "boolean",
+                        "value": true
+                    }
+                ]
+            }
+        ],
+        "widget_home_kanan_atas": [
+            {
+                "widget_name": "berita_terkini",
+                "widget_label": "Berita Terkini",
+                "widget_option": [
+                    {
+                        "name": "judul",
+                        "label": "Judul",
+                        "type": "string",
+                        "value": "Berita Kesehatan"
+                    },
+                    {
+                        "name": "nama_kategori",
+                        "label": "Kategori Berita",
+                        "type": "daftar_kategori_berita",
+                        "value": null
+                    },
+                    {
+                        "name": "limit",
+                        "label": "Jumlah Tampil",
+                        "type": "numeric",
+                        "value": "6"
+                    },
+                    {
+                        "name": "tampil_tanggal",
+                        "label": "Tampilkan Tanggal",
+                        "type": "boolean",
+                        "value": true
+                    },
+                    {
+                        "name": "tampil_thumbnail",
+                        "label": "Tampilkan Thumbnail",
+                        "type": "boolean",
+                        "value": true
+                    },
+                    {
+                        "name": "tampil_deskripsi",
+                        "label": "Tampilkan Deskripsi",
+                        "type": "boolean",
+                        "value": false
+                    },
+                    {
+                        "name": "tampil_thumbnail_besar",
+                        "label": "Tampilkan Thumbnail Besar",
+                        "type": "boolean",
+                        "value": false
+                    }
+                ]
+            }
+        ],
+        "widget_home_kiri_bawah": [
+            {
+                "widget_name": "berita_terkini",
+                "widget_label": "Berita Terkini",
+                "widget_option": [
+                    {
+                        "name": "judul",
+                        "label": "Judul",
+                        "type": "string",
+                        "value": "Berita Sosial"
+                    },
+                    {
+                        "name": "nama_kategori",
+                        "label": "Kategori Berita",
+                        "type": "daftar_kategori_berita",
+                        "value": null
+                    },
+                    {
+                        "name": "limit",
+                        "label": "Jumlah Tampil",
+                        "type": "numeric",
+                        "value": "3"
+                    },
+                    {
+                        "name": "tampil_tanggal",
+                        "label": "Tampilkan Tanggal",
+                        "type": "boolean",
+                        "value": false
+                    },
+                    {
+                        "name": "tampil_thumbnail",
+                        "label": "Tampilkan Thumbnail",
+                        "type": "boolean",
+                        "value": false
+                    },
+                    {
+                        "name": "tampil_deskripsi",
+                        "label": "Tampilkan Deskripsi",
+                        "type": "boolean",
+                        "value": true
+                    },
+                    {
+                        "name": "tampil_thumbnail_besar",
+                        "label": "Tampilkan Thumbnail Besar",
+                        "type": "boolean",
+                        "value": true
+                    }
+                ]
+            }
+        ],
+        "widget_home_kanan_bawah": [
+            {
+                "widget_name": "berita_terkini",
+                "widget_label": "Berita Terkini",
+                "widget_option": [
+                    {
+                        "name": "judul",
+                        "label": "Judul",
+                        "type": "string",
+                        "value": "Berita Olah Raga"
+                    },
+                    {
+                        "name": "nama_kategori",
+                        "label": "Kategori Berita",
+                        "type": "daftar_kategori_berita",
+                        "value": null
+                    },
+                    {
+                        "name": "limit",
+                        "label": "Jumlah Tampil",
+                        "type": "numeric",
+                        "value": "10"
+                    },
+                    {
+                        "name": "tampil_tanggal",
+                        "label": "Tampilkan Tanggal",
+                        "type": "boolean",
+                        "value": false
+                    },
+                    {
+                        "name": "tampil_thumbnail",
+                        "label": "Tampilkan Thumbnail",
+                        "type": "boolean",
+                        "value": false
+                    },
+                    {
+                        "name": "tampil_deskripsi",
+                        "label": "Tampilkan Deskripsi",
+                        "type": "boolean",
+                        "value": false
+                    },
+                    {
+                        "name": "tampil_thumbnail_besar",
+                        "label": "Tampilkan Thumbnail Besar",
+                        "type": "boolean",
+                        "value": false
+                    }
+                ]
+            }
+        ],
+        "widget_footer_1": [
+            {
+                "widget_name": "custom_html",
+                "widget_label": "Custom HTML",
+                "widget_option": [
+                    {
+                        "name": "html",
+                        "label": "HTML",
+                        "type": "textarea",
+                        "value": "&lt;h5&gt;Alamat&lt;/h5&gt;&lt;p&gt;Jl. Pocut Baren, Laksana, Kec. Kuta Alam, Kota Banda Aceh, Aceh 24415&lt;/p&gt; "
+                    }
+                ]
+            }
+        ],
+        "widget_footer_2": [
+            {
+                "widget_name": "custom_menu",
+                "widget_label": "Custom Menu",
+                "widget_option": [
+                    {
+                        "name": "judul",
+                        "label": "Judul",
+                        "type": "string",
+                        "value": "Custom Menu"
+                    },
+                    {
+                        "name": "menu",
+                        "label": "Menu",
+                        "type": "daftar_menu",
+                        "value": "header"
+                    }
+                ]
+            }
+        ],
+        "widget_footer_3": [
+            {
+                "widget_name": "daftar_halaman",
+                "widget_label": "Daftar Halaman",
+                "widget_option": [
+                    {
+                        "name": "judul",
+                        "label": "Judul",
+                        "type": "string",
+                        "value": "Daftar Halaman"
+                    }
+                ]
+            }
+        ],
+        "widget_footer_4": [
+            {
+                "widget_name": "daftar_kategori",
+                "widget_label": "Daftar Kategori",
+                "widget_option": [
+                    {
+                        "name": "judul",
+                        "label": "Judul",
+                        "type": "string",
+                        "value": "Daftar Kategori"
+                    }
+                ]
+            }
+        ],
+        "widget_sidebar_home": [
+            {
+                "widget_name": "agenda_terkini",
+                "widget_label": "Agenda Terkini",
+                "widget_option": [
+                    {
+                        "name": "judul",
+                        "label": "Title Widget",
+                        "type": "string",
+                        "value": "Agenda Terkini"
+                    }
+                ]
+            },
+            {
+                "widget_name": "custom_html",
+                "widget_label": "Custom HTML",
+                "widget_option": [
+                    {
+                        "name": "html",
+                        "label": "HTML",
+                        "type": "textarea",
+                        "value": "&lt;h6 style=\"margin-bottom:10px !important\"&gt;Gedung Bidang E-Government&lt;/h6&gt;&lt;iframe src=\"https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1985.5180114808084!2d95.32222219368774!3d5.561679338723509!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3040373900758855%3A0xcca61fba58e69da9!2sUPTD%20Telematika!5e0!3m2!1sen!2sid!4v1568996257241!5m2!1sen!2sid\" width=\"340\" height=\"220\" frameborder=\"0\" style=\"border:0;\" allowfullscreen=\"\"&gt;&lt;/iframe&gt;"
+                    }
+                ]
+            },
+            {
+                "widget_name": "custom_html",
+                "widget_label": "Custom HTML",
+                "widget_option": [
+                    {
+                        "name": "html",
+                        "label": "HTML",
+                        "type": "textarea",
+                        "value": "&lt;h6 style=\"margin-top:30px;margin-bottom:10px !important\"&gt;JDIH Award&lt;/h6&gt;&lt;iframe width=\"340\" height=\"220\" src=\"https://www.youtube.com/embed/Mpj_3SQDD6M\" frameborder=\"0\" allow=\"accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture\" allowfullscreen&gt;&lt;/iframe&gt;"
+                    }
+                ]
+            },
+            {
+                "widget_name": "daftar_pejabat",
+                "widget_label": "Daftar Pejabat",
+                "widget_option": [
+                    {
+                        "name": "judul",
+                        "label": "Judul",
+                        "type": "string",
+                        "value": "Daftar Pejabat"
+                    },
+                    {
+                        "name": "nama_jabatan",
+                        "label": "Jabatan",
+                        "type": "daftar_jabatan",
+                        "value": null
+                    }
+                ]
+            },
+            {
+                "widget_name": "gpr_kominfo",
+                "widget_label": "GPR Kominfo",
+                "widget_option": [
+                    {
+                        "name": "judul",
+                        "label": "Judul",
+                        "type": "string",
+                        "value": "GPR Kominfo"
+                    }
+                ]
+            }
+        ],
+        "widget_sidebar": [
+            {
+                "widget_name": "berita_terkini",
+                "widget_label": "Berita Terkini",
+                "widget_option": [
+                    {
+                        "name": "judul",
+                        "label": "Judul",
+                        "type": "string",
+                        "value": "Berita Terkini"
+                    },
+                    {
+                        "name": "nama_kategori",
+                        "label": "Kategori Berita",
+                        "type": "daftar_kategori_berita",
+                        "value": null
+                    },
+                    {
+                        "name": "limit",
+                        "label": "Jumlah Tampil",
+                        "type": "numeric",
+                        "value": "5"
+                    },
+                    {
+                        "name": "tampil_tanggal",
+                        "label": "Tampilkan Tanggal",
+                        "type": "boolean",
+                        "value": true
+                    },
+                    {
+                        "name": "tampil_thumbnail",
+                        "label": "Tampilkan Thumbnail",
+                        "type": "boolean",
+                        "value": true
+                    },
+                    {
+                        "name": "tampil_deskripsi",
+                        "label": "Tampilkan Deskripsi",
+                        "type": "boolean",
+                        "value": true
+                    },
+                    {
+                        "name": "tampil_thumbnail_besar",
+                        "label": "Tampilkan Thumbnail Besar",
+                        "type": "boolean",
+                        "value": true
+                    }
+                ]
+            },
+            {
+                "widget_name": "gpr_kominfo",
+                "widget_label": "GPR Kominfo",
+                "widget_option": [
+                    {
+                        "name": "judul",
+                        "label": "Judul",
+                        "type": "string",
+                        "value": "GPR Kominfo"
+                    }
+                ]
+            }
+        ]
+    },
+    "config": [
+        {
+            "label": "Kalimat di bawah Home slider",
+            "name": "welcome_text",
+            "type": "string",
+            "default": "Selamat Datang di Website Pemerintah Aceh",
+            "help_text": ""
+        },
+        {
+            "label": "Marquee (text berjalan) di Home Slider",
+            "name": "welcome_running",
+            "type": "boolean",
+            "default": false,
+            "help_text": "digunakan untuk kalimat di bawah home slider"
+        },
+        {
+            "label": "Tampilkan slide berita terkini",
+            "name": "home_news_slider",
+            "type": "boolean",
+            "default": true,
+            "help_text": ""
+        },
+        {
+            "label": "Tampilkan thumbnail besar di detail berita",
+            "name": "thumbnail_as_large_image",
+            "type": "boolean",
+            "default": true,
+            "help_text": ""
+        },
+        {
+            "label": "Tutup popup setelah berapa detik.",
+            "name": "sleep_timeout_speed",
+            "type": "string",
+            "default": "10",
+            "help_text": "dalam waktu detik"
+        },
+        {
+            "label": "Kota/Kabupaten",
+            "name": "kota_id",
+            "type": "kota",
+            "default": "501397",
+            "help_text": "Pilih kota/kabupaten."
+        }
+    ]
+}

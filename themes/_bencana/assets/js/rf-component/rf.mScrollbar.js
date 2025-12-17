@@ -1,0 +1,11 @@
+/**
+ * RFV -- ScrollBar component.
+ *
+ * @author RFVenom Design SIAT Dev (Ryan Fitra -- RFV --)
+ *
+ * @version 1.0 -- 15 April 2019
+ *
+ * @requires malihu jquery custom scrollbar plugin (req: v3.1.5.)
+ *
+ */
+!function(a){"use strict";a.RFVCore.components.RFVmScrollBar={_baseConfig:{scrollInertia:150,theme:"minimal-dark"},_pageCollection:a(),init:function(t,e){if(t&&t.length){var l=this;return e=e&&a.isPlainObject(e)?a.extend(!0,{},e,this._baseConfig):this._baseConfig,t.each(function(t,s){var o,n,r=a(s),i=a.extend(!0,{},e,r.data());r.mCustomScrollbar(i),o=r.find(".mCSB_scrollTools"),n=r.find(".mCSB_dragger_bar"),o.length&&r.data("scroll-classes")&&o.addClass(r.data("scroll-classes")),n.length&&r.data("scroll-thumb-classes")&&n.addClass(r.data("scroll-thumb-classes")),l._pageCollection=l._pageCollection.add(r)})}},destroy:function(t){if(!t&&!t.length)return a();var e=this;return t.each(function(t,l){var s=a(l);s.mCustomScrollbar("destroy"),e._pageCollection=e._pageCollection.not(s)})}}}(jQuery);
