@@ -1,52 +1,210 @@
 <cms:pre:render>CMS_Include('header.html')</cms:pre:render>
 <main role="main">
-    <div class="container mt-2 mt-md-0">
-        <div class="col-md-12 px-0 px-md-3">
-            <div class="row">
-                <div class="col-md-12">
-                    <nav aria-label="breadcrumb" style="width: 100%">
-                        <cms:render> return generate_breadcrumb(); </cms:render>
-                    </nav>
+    <!-- Dashboard Layout -->
+    <div id="dashboard-container" style="display: none;">
+        <div class="min-h-screen bg-gray-50">
+            <!-- Dashboard Header -->
+            <div class="bg-white shadow-sm border-b border-gray-200">
+                <div class="px-4 sm:px-6 lg:px-8 py-4">
+                    <h1 class="text-2xl font-bold text-gray-900 dashboard-title">Dashboard</h1>
+                    <p class="text-sm text-gray-500 mt-1 dashboard-subtitle">Sistem Informasi Terpadu</p>
                 </div>
             </div>
-            <div class="row">
-                <div class="col-md-8">
-                    <div class="single-berita">
-                        <div class="card" style="width: 100%; display: none;">
-                            <div class="card-header">
-                                <div class="gambar-caption"></div>
-                                <h1 class="card-title judul-berita">Title</h1>
-                                <div class="meta">
-                                    <span class="tanggal-meta tanggal-berita"></span>
-                                    <span class="author-meta author-berita"></span>
-                                    <div class="meta-right share-link"><span>Bagikan: </span></div>
-                                    <div style="margin-top: 10px;">
-                                        <a href='#' class="meta-kategori tr-uppercase label-putih"></a>
-                                    </div>
-                                </div>
+
+            <!-- Dashboard Content -->
+            <div class="px-4 sm:px-6 lg:px-8 py-6">
+                <!-- Dashboard Stats Grid -->
+                <div id="dashboard-stats" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-6">
+                    <!-- Stats akan diisi via JavaScript -->
+                </div>
+
+                <!-- Dashboard iFrame Container -->
+                <div class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+                    <div class="p-4 border-b border-gray-200 bg-gray-50">
+                        <h2 class="text-lg font-semibold text-gray-900">Data Dashboard</h2>
+                    </div>
+                    <div id="dashboard-iframe-wrapper" class="relative" style="min-height: 600px;">
+                        <div id="dashboard-loading" class="flex items-center justify-center h-96">
+                            <div class="text-center">
+                                <svg class="animate-spin h-12 w-12 text-blue-600 mx-auto mb-4" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                                    <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                                    <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                                </svg>
+                                <p class="text-gray-600">Memuat dashboard...</p>
                             </div>
-                            <div class="card-body isi-berita"></div>
-                            <div class="meta-tags" style="font-size: 10pt;">
-                                <span class="font-weight-600"><i class="fas fa-tags"></i></span>
-                                <span class="tags tags-berita"></span>
-                            </div>
-                            <div id="komentar"></div>
                         </div>
+                        <iframe id="dashboard-iframe" class="w-full border-0" style="display: none; min-height: 600px;" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-presentation"></iframe>
                     </div>
                 </div>
-                <div class="col-md-4">
-                    <cms:widgets name="widget_sidebar"></cms:widgets>
+
+                <!-- Additional Dashboard Content -->
+                <div id="dashboard-content" class="mt-6 grid grid-cols-1 lg:grid-cols-3 gap-6">
+                    <!-- Content akan diisi via JavaScript -->
                 </div>
             </div>
         </div>
     </div>
-    <cms:pre:render>CMS_Include('footer.html')</cms:pre:render>
+
+    <!-- Standard Single Page Layout -->
+    <div id="standard-container">
+        <div class="container mt-2 mt-md-0">
+            <div class="col-md-12 px-0 px-md-3">
+                <div class="row">
+                    <div class="col-md-12">
+                        <nav aria-label="breadcrumb" style="width: 100%">
+                            <cms:render> return generate_breadcrumb(); </cms:render>
+                        </nav>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-8">
+                        <div class="single-berita">
+                            <div class="card" style="width: 100%; display: none;">
+                                <div class="card-header">
+                                    <div class="gambar-caption"></div>
+                                    <h1 class="card-title judul-berita">Title</h1>
+                                    <div class="meta">
+                                        <span class="tanggal-meta tanggal-berita"></span>
+                                        <span class="author-meta author-berita"></span>
+                                        <div class="meta-right share-link"><span>Bagikan: </span></div>
+                                        <div style="margin-top: 10px;">
+                                            <a href='#' class="meta-kategori tr-uppercase label-putih"></a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="card-body isi-berita"></div>
+                                <div class="meta-tags" style="font-size: 10pt;">
+                                    <span class="font-weight-600"><i class="fas fa-tags"></i></span>
+                                    <span class="tags tags-berita"></span>
+                                </div>
+                                <div id="komentar"></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <cms:widgets name="widget_sidebar"></cms:widgets>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <cms:pre:render>CMS_Include('footer.html')</cms:pre:render>
+    </div>
 </main><!-- /.container -->
 
 <script type="text/javascript">
 
     CMS.Loaded(function(){
         setIcon(CMS_Setting('icon'))
+
+        // Dashboard initialization function
+        function initDashboard(json) {
+            // Hide standard container, show dashboard
+            document.getElementById('standard-container').style.display = 'none';
+            document.getElementById('dashboard-container').style.display = 'block';
+
+            // Set dashboard title
+            setTitle("Dashboard - " + json.judul);
+            document.querySelector('.dashboard-title').textContent = json.judul || 'Dashboard';
+
+            // Parse dashboard configuration from json.konten
+            const tempDiv = document.createElement('div');
+            tempDiv.innerHTML = json.konten;
+
+            // Extract iframe URLs from content
+            const iframes = tempDiv.querySelectorAll('iframe');
+            const dashboardConfig = {
+                iframeUrl: '',
+                stats: [],
+                content: json.konten
+            };
+
+            // Get first iframe URL if exists
+            if (iframes.length > 0) {
+                dashboardConfig.iframeUrl = iframes[0].src;
+            }
+
+            // Try to parse JSON config if present in content
+            try {
+                const configScript = tempDiv.querySelector('script[type="application/json"]');
+                if (configScript) {
+                    const config = JSON.parse(configScript.textContent);
+                    Object.assign(dashboardConfig, config);
+                }
+            } catch (e) {
+                console.log('No JSON config found, using defaults');
+            }
+
+            // Load dashboard stats if configured
+            if (dashboardConfig.stats && dashboardConfig.stats.length > 0) {
+                renderDashboardStats(dashboardConfig.stats);
+            }
+
+            // Load iframe if URL is provided
+            if (dashboardConfig.iframeUrl) {
+                loadDashboardIframe(dashboardConfig.iframeUrl);
+            } else {
+                // No iframe, show content directly
+                document.getElementById('dashboard-loading').style.display = 'none';
+                document.getElementById('dashboard-iframe-wrapper').innerHTML =
+                    '<div class="p-6">' + json.konten + '</div>';
+            }
+        }
+
+        function renderDashboardStats(stats) {
+            const statsContainer = document.getElementById('dashboard-stats');
+            statsContainer.innerHTML = '';
+
+            stats.forEach(stat => {
+                const statCard = `
+                    <div class="bg-white rounded-lg shadow-sm border border-gray-200 p-6">
+                        <div class="flex items-center justify-between">
+                            <div>
+                                <p class="text-sm font-medium text-gray-600">${stat.label}</p>
+                                <p class="text-3xl font-bold text-gray-900 mt-2">${stat.value}</p>
+                                ${stat.change ? `<p class="text-sm text-${stat.change > 0 ? 'green' : 'red'}-600 mt-1">
+                                    ${stat.change > 0 ? '↑' : '↓'} ${Math.abs(stat.change)}%
+                                </p>` : ''}
+                            </div>
+                            ${stat.icon ? `<div class="text-4xl text-blue-600">
+                                <i class="${stat.icon}"></i>
+                            </div>` : ''}
+                        </div>
+                    </div>
+                `;
+                statsContainer.innerHTML += statCard;
+            });
+        }
+
+        function loadDashboardIframe(url) {
+            const iframe = document.getElementById('dashboard-iframe');
+            const loading = document.getElementById('dashboard-loading');
+
+            iframe.src = url;
+
+            iframe.onload = function() {
+                loading.style.display = 'none';
+                iframe.style.display = 'block';
+
+                // Try to auto-resize iframe based on content
+                try {
+                    const iframeDoc = iframe.contentDocument || iframe.contentWindow.document;
+                    const height = iframeDoc.documentElement.scrollHeight;
+                    iframe.style.height = height + 'px';
+                } catch (e) {
+                    // Cross-origin iframe, set default height
+                    iframe.style.height = '800px';
+                }
+            };
+
+            iframe.onerror = function() {
+                loading.innerHTML = `
+                    <div class="text-center text-red-600">
+                        <i class="fas fa-exclamation-triangle text-4xl mb-4"></i>
+                        <p>Gagal memuat dashboard. Silakan coba lagi.</p>
+                    </div>
+                `;
+            };
+        }
 
         function sosmed(judul){
             var url = window.location.href,
@@ -102,6 +260,12 @@
                 $(".meta-kategori").css('display','none');
                 $(".meta-tags").css('display','none');
                 $(".share-link").removeClass('meta-right');
+
+                // Check if this is dashboard page
+                if (segments(2) == 'dashboard'){
+                    initDashboard(json);
+                    return; // Stop further processing
+                }
             }
 
             if (segments(1) == 'halaman' || segments(1) == 'berita'){

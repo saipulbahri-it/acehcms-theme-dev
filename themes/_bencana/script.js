@@ -68,6 +68,53 @@ function setTitle(data) {
     document.title = judul + " | " + data;
 }
 
+// Dashboard helper functions
+function isDashboardPage() {
+    return segments(1) === 'halaman' && segments(2) === 'dashboard';
+}
+
+function loadDashboardData(config) {
+    // Helper function to load external dashboard data
+    if (config.dataUrl) {
+        return fetch(config.dataUrl)
+            .then(response => response.json())
+            .catch(err => {
+                console.error('Error loading dashboard data:', err);
+                return null;
+            });
+    }
+    return Promise.resolve(null);
+}
+
+function updateDashboardStats(data) {
+    // Update dashboard statistics dynamically
+    const statsContainer = document.getElementById('dashboard-stats');
+    if (!statsContainer || !data) return;
+
+    statsContainer.innerHTML = '';
+    if (data.stats && Array.isArray(data.stats)) {
+        data.stats.forEach(stat => {
+            const statCard = document.createElement('div');
+            statCard.className = 'bg-white rounded-lg shadow-sm border border-gray-200 p-6';
+            statCard.innerHTML = `
+                <div class="flex items-center justify-between">
+                    <div>
+                        <p class="text-sm font-medium text-gray-600">${stat.label || 'N/A'}</p>
+                        <p class="text-3xl font-bold text-gray-900 mt-2">${stat.value || '0'}</p>
+                        ${stat.change ? `<p class="text-sm text-${stat.change > 0 ? 'green' : 'red'}-600 mt-1">
+                            ${stat.change > 0 ? '↑' : '↓'} ${Math.abs(stat.change)}%
+                        </p>` : ''}
+                    </div>
+                    ${stat.icon ? `<div class="text-4xl text-blue-600">
+                        <i class="${stat.icon}"></i>
+                    </div>` : ''}
+                </div>
+            `;
+            statsContainer.appendChild(statCard);
+        });
+    }
+}
+
 function generate_breadcrumb() {
     var path = cleanSlash(window.location.pathname)
     segment = path.split('/')

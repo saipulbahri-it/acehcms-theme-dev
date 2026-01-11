@@ -99,6 +99,18 @@
     <link href="/themes/_bencana/assets/css/style.min.css?v=10.9.24" rel="stylesheet">
     <link href="/custom.css" rel="stylesheet">
 
+    <!-- Tailwind CSS for Dashboard -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            prefix: '',
+            important: false,
+            corePlugins: {
+                preflight: false
+            }
+        }
+    </script>
+
     <title></title>
 
     <cms:pre:render>CMS_Setting('custom_head')</cms:pre:render>
