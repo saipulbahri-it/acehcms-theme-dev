@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="en">
+
 <head>
     <!-- Required meta tags -->
     <meta charset="utf-8">
@@ -27,7 +28,9 @@
     <meta content="all" name="spiders">
     <meta content="all" name="WEBCRAWLERS">
 
-    <meta content="Googlebot, Yahoo, YandexBot, Baiduspider, DuckDuckBot, facebot, ia_archiver, Teaoma, Bingbot, Slurp, Soso Spider, Exa Bot, Sogou Spider, Alexa, AOL, AllTheWeb, Anzwers, Canada, DirectHit, EuroSeek, Overture, HotBot, InfoMak, Kanoodle, MasterSite, National Directory, Northern Light, SearchIt, SimpleSearch, WebsMostLinked, WebTop, What-U-Seek, WebCrawler, Infoseek, Excite, Magellan, LookSmart, CNET" name="search engines">
+    <meta
+        content="Googlebot, Yahoo, YandexBot, Baiduspider, DuckDuckBot, facebot, ia_archiver, Teaoma, Bingbot, Slurp, Soso Spider, Exa Bot, Sogou Spider, Alexa, AOL, AllTheWeb, Anzwers, Canada, DirectHit, EuroSeek, Overture, HotBot, InfoMak, Kanoodle, MasterSite, National Directory, Northern Light, SearchIt, SimpleSearch, WebsMostLinked, WebTop, What-U-Seek, WebCrawler, Infoseek, Excite, Magellan, LookSmart, CNET"
+        name="search engines">
 
     <!-- Verifications -->
     <meta content="<cms:pre:render>CMS_Setting('google_site')</cms:pre:render>" name="google-site-verification">
@@ -42,8 +45,8 @@
     <meta content="<cms:pre:render>CMS_Meta('author')</cms:pre:render>" name="author">
     <link href="<cms:pre:render>CMS_Setting('icon')</cms:pre:render>" rel="shortcut icon" id="image-icon">
 
-    <meta content='id_ID' property='og:locale'/>
-    <meta content='en_US' property='og:locale:alternate'/>
+    <meta content='id_ID' property='og:locale' />
+    <meta content='en_US' property='og:locale:alternate' />
 
     <!-- Social Media -->
     <meta content="<cms:pre:render>CMS_Setting('fb_appid')</cms:pre:render>" property="fb:pages">
@@ -61,7 +64,7 @@
     <meta content="<cms:pre:render>CMS_Meta('title')</cms:pre:render>" property="og:title" />
     <meta content="<cms:pre:render>CMS_Meta('description')</cms:pre:render>" property="og:description" />
     <meta content="<cms:pre:render>CMS_Meta('image')</cms:pre:render>" property="og:image" />
-    
+
     <meta content="<cms:pre:render>CMS_Meta('image', 1200, 630)</cms:pre:render>" property="og:image" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
@@ -84,19 +87,19 @@
     <!-- <link rel="stylesheet" type="text/css" href="https://cdn.datatables.net/1.10.19/css/dataTables.bootstrap.min.css"> -->
     <link rel="stylesheet" href="https://cdn.datatables.net/2.1.5/css/dataTables.dataTables.css" />
     <!-- <link href="https://cdn.datatables.net/1.10.19/css/dataTables.bootstrap4.min.css" rel="stylesheet" type="text/css"> -->
-    <link href="/themes/_bencana/assets/js/jquery.fancybox.min.css" rel="stylesheet">
-    <link href="/themes/_bencana/assets/vendor/slick/slick.css" rel="stylesheet">
+    <link href="/themes/_dashboard/assets/js/jquery.fancybox.min.css" rel="stylesheet">
+    <link href="/themes/_dashboard/assets/vendor/slick/slick.css" rel="stylesheet">
 
     <!-- CSS RFV Component Style -->
-    <link href="/themes/_bencana/assets/css/rf-component/rf.background-gradient.min.css" rel="stylesheet">
-<!--    <link href="/themes/_bencana/assets/css/rf-component/rf.space.min.css" rel="stylesheet">-->
-    <link href="/themes/_bencana/assets/css/rf-component/rf.slick-carousel.css" rel="stylesheet">
+    <link href="/themes/_dashboard/assets/css/rf-component/rf.background-gradient.min.css" rel="stylesheet">
+    <!--    <link href="/themes/_dashboard/assets/css/rf-component/rf.space.min.css" rel="stylesheet">-->
+    <link href="/themes/_dashboard/assets/css/rf-component/rf.slick-carousel.css" rel="stylesheet">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/progressive-image.js/dist/progressive-image.css">
     <script src="https://cdn.jsdelivr.net/npm/progressive-image.js/dist/progressive-image.js"></script>
-    
+
     <!-- CSS AcehCMS -->
     <link href="/acehcms.css?v=29.5.20" rel="stylesheet">
-    <link href="/themes/_bencana/assets/css/style.min.css?v=10.9.24" rel="stylesheet">
+    <link href="/themes/_dashboard/assets/css/style.min.css?v=10.9.24" rel="stylesheet">
     <link href="/custom.css" rel="stylesheet">
 
     <!-- Tailwind CSS for Dashboard -->
@@ -116,7 +119,7 @@
         /* Modern Dropdown Menu Styles */
         .dropdown-menu-modern {
             border: none;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
             border-radius: 8px;
             padding: 8px 0;
             margin-top: 8px;
@@ -128,6 +131,7 @@
                 opacity: 0;
                 transform: translateY(-10px);
             }
+
             to {
                 opacity: 1;
                 transform: translateY(0);
@@ -163,7 +167,7 @@
             position: relative;
         }
 
-        .dropdown-submenu > .dropdown-menu {
+        .dropdown-submenu>.dropdown-menu {
             top: 0;
             left: 100%;
             margin-top: -8px;
@@ -171,7 +175,7 @@
             display: none;
         }
 
-        .dropdown-submenu:hover > .dropdown-menu {
+        .dropdown-submenu:hover>.dropdown-menu {
             display: block;
         }
 
@@ -185,7 +189,7 @@
         }
 
         .nav-menu-detail .nav-link:hover {
-            background-color: rgba(255,255,255,0.1);
+            background-color: rgba(255, 255, 255, 0.1);
             border-radius: 6px;
         }
 
@@ -239,22 +243,51 @@
                 flex-basis: auto;
             }
 
-            .nav-item.dropdown:hover > .dropdown-menu {
+            .nav-item.dropdown:hover>.dropdown-menu {
                 display: block;
             }
         }
 
-        /* Ensure menu is visible */
-        .navbar-collapse.collapse {
+        /* Ensure menu is visible - Override Bootstrap collapse */
+        .nav-menu-detail .navbar-collapse.collapse {
             display: flex !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            height: auto !important;
+        }
+
+        .nav-menu-detail .navbar-collapse.collapsing {
+            display: flex !important;
+            visibility: visible !important;
+            opacity: 1 !important;
+            height: auto !important;
+        }
+
+        /* Fix dropdown menu styling - override old CSS */
+        #navbarCollapse ul.navbar-nav > li > ul {
+            display: none !important;
+        }
+
+        #navbarCollapse .dropdown-menu {
+            display: none;
+            position: absolute !important;
+            background: #fff !important;
+            list-style: none;
+            padding: 8px 0 !important;
+            min-width: 200px;
+            font-size: 14px;
+        }
+
+        #navbarCollapse .dropdown:hover > .dropdown-menu {
+            display: block !important;
         }
 
         @media (max-width: 768px) {
-            .navbar-collapse.collapse {
+            .nav-menu-detail .navbar-collapse.collapse {
                 display: none !important;
             }
 
-            .navbar-collapse.collapse.show {
+            .nav-menu-detail .navbar-collapse.collapse.show {
                 display: block !important;
             }
 
@@ -266,6 +299,11 @@
                 display: block;
                 width: 100%;
             }
+
+            #navbarCollapse .dropdown-menu {
+                position: static !important;
+                background: transparent !important;
+            }
         }
 
         /* Mobile Menu Improvements */
@@ -273,7 +311,7 @@
             .dropdown-menu-modern {
                 border: none;
                 box-shadow: none;
-                background-color: rgba(255,255,255,0.05);
+                background-color: rgba(255, 255, 255, 0.05);
                 margin-top: 0;
             }
 
@@ -283,20 +321,20 @@
             }
 
             .dropdown-menu-modern .dropdown-item:hover {
-                background-color: rgba(255,255,255,0.1);
+                background-color: rgba(255, 255, 255, 0.1);
             }
 
-            .dropdown-submenu > .dropdown-menu {
+            .dropdown-submenu>.dropdown-menu {
                 position: static;
                 float: none;
                 width: 100%;
                 margin-left: 0;
                 display: none;
-                background-color: rgba(255,255,255,0.03);
+                background-color: rgba(255, 255, 255, 0.03);
             }
 
             .navbar-collapse {
-                background-color: rgba(0,0,0,0.9);
+                background-color: rgba(0, 0, 0, 0.9);
                 padding: 15px;
                 margin-top: 10px;
                 border-radius: 8px;
@@ -308,43 +346,50 @@
 
     <cms:pre:render>CMS_Setting('custom_head')</cms:pre:render>
 </head>
+
 <body>
-<!--     <span itemprop="image" itemscope itemtype="image/jpeg"> 
+    <!--     <span itemprop="image" itemscope itemtype="image/jpeg"> 
       <link itemprop="url" href="<cms:pre:render>CMS_Meta('image')</cms:pre:render>"> 
     </span> -->
     <cms:pre:render>CMS_Setting('custom_body')</cms:pre:render>
-<header>
+    <header>
 
-    <div class="background-popup" id="background-popup">
-        <div style="position: absolute; top: 50%; width: 100%;">
-            <img src="/themes/_bencana/assets/images/spinner.svg">
-        </div>
-    </div>
-
-    <nav class="navbar navbar-expand-md navbar-dark navbar-main">
-        <div class="container">
-
-        <a class="navbar-brand mr-md-auto" href="/">
-        <cms:render>
-            return  `<img class="logo-header-img-single" cms-lazy-src="/thumbnail/0x40` + CMS_Setting('logo_header') + `" />`
-        </cms:render>
-        <div class="logo-text-single">
-            <h3><cms:render>return CMS_Setting('judul')</cms:render></h3>
-            <cms:render>return CMS_Setting('tagline')</cms:render>
-        </div>
-        </a>
-
-        <div class="form-inline nav-search-single my-2 my-lg-4">
-            <div class="input-group ">
-                <input id="search" class="form-control flex-md-fill form-search-cover" type="text" placeholder="Ketik untuk mencari..." aria-label="Search">
-                <div class="input-group-append">
-                    <button class="btn btn-outline-success btn-cover" id="btn-search" onclick="search(document.getElementById('search').value)" disabled="disabled"><i class="fas fa-search"></i></button>
-                </div>
+        <div class="background-popup" id="background-popup">
+            <div style="position: absolute; top: 50%; width: 100%;">
+                <img src="/themes/_dashboard/assets/images/spinner.svg">
             </div>
         </div>
 
+        <nav class="navbar navbar-expand-md navbar-dark navbar-main">
+            <div class="container">
 
-        <!-- <form class="form-inline nav-search-single my-2 mt-5 pt-3 my-lg-0">
+                <a class="navbar-brand mr-md-auto" href="/">
+                    <cms:render>
+                        return `<img class="logo-header-img-single"
+                            cms-lazy-src="/thumbnail/0x40` + CMS_Setting('logo_header') + `" />`
+                    </cms:render>
+                    <div class="logo-text-single">
+                        <h3>
+                            <cms:render>return CMS_Setting('judul')</cms:render>
+                        </h3>
+                        <cms:render>return CMS_Setting('tagline')</cms:render>
+                    </div>
+                </a>
+
+                <div class="form-inline nav-search-single my-2 my-lg-4">
+                    <div class="input-group ">
+                        <input id="search" class="form-control flex-md-fill form-search-cover" type="text"
+                            placeholder="Ketik untuk mencari..." aria-label="Search">
+                        <div class="input-group-append">
+                            <button class="btn btn-outline-success btn-cover" id="btn-search"
+                                onclick="search(document.getElementById('search').value)" disabled="disabled"><i
+                                    class="fas fa-search"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- <form class="form-inline nav-search-single my-2 mt-5 pt-3 my-lg-0">
             <div class="input-group ">
                 <form  class="form-inline mt-2 mt-md-0">
                     <div id="search" class="input-group">
@@ -358,108 +403,145 @@
             </div>
         </form> -->
 
-        </div>
-    </nav>
-    <nav class="navbar navbar-expand-md navbar-dark nav-menu-detail">
-        <div class="container">
-            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon"></span>
-            </button>
-            <cms:render>return menus()</cms:render>
-        </div>
-    </nav>
-</header>
+            </div>
+        </nav>
+        <nav class="navbar navbar-expand-md navbar-dark nav-menu-detail">
+            <div class="container">
+                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarCollapse"
+                    aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <cms:render>return menus()</cms:render>
+            </div>
+        </nav>
+    </header>
 
-<script type="text/javascript">
-    function search(query){
-        console.log(query);
-        if(query.slice(0, 8) == "https://"){
-            window.open(query, "_blank");
+    <script type="text/javascript">
+        function search(query) {
+            console.log(query);
+            if (query.slice(0, 8) == "https://") {
+                window.open(query, "_blank");
+            }
+            else {
+                window.open("https://www.google.com/search?q=" + query + "+site%3A" + window.location.hostname, "_blank");
+            }
         }
-        else{
-            window.open("https://www.google.com/search?q=" + query + "+site%3A"+window.location.hostname, "_blank");
-        }
-    }
 
-    // Enhanced Menu Functionality
-    document.addEventListener('DOMContentLoaded', function() {
-        // Initialize Bootstrap tooltips for menu items
-        $('[data-toggle="tooltip"]').tooltip();
+        // Enhanced Menu Functionality
+        document.addEventListener('DOMContentLoaded', function () {
+            // Prevent Bootstrap from collapsing menu on desktop
+            if (window.innerWidth >= 769) {
+                $('#navbarCollapse').addClass('show');
+                $('#navbarCollapse').css({
+                    'display': 'flex',
+                    'visibility': 'visible',
+                    'opacity': '1'
+                });
+            }
 
-        // Desktop dropdown on hover
-        if (window.innerWidth >= 769) {
-            $('.nav-item.dropdown').hover(
-                function() {
-                    $(this).find('.dropdown-menu').first().stop(true, true).fadeIn(200);
-                },
-                function() {
-                    $(this).find('.dropdown-menu').first().stop(true, true).fadeOut(200);
+            // Prevent collapse animation on desktop
+            $('#navbarCollapse').on('show.bs.collapse hide.bs.collapse', function (e) {
+                if (window.innerWidth >= 769) {
+                    e.preventDefault();
+                    e.stopPropagation();
+                    return false;
                 }
-            );
-        }
+            });
 
-        // Mobile: Handle dropdown toggle click
-        $('.nav-item.dropdown > .nav-link').on('click', function(e) {
-            if (window.innerWidth < 769) {
-                e.preventDefault();
-                e.stopPropagation();
-
-                var $dropdown = $(this).next('.dropdown-menu');
-                var $parent = $(this).parent();
-
-                // Close other dropdowns
-                $('.nav-item.dropdown').not($parent).find('.dropdown-menu').slideUp(200);
-
-                // Toggle current dropdown
-                $dropdown.slideToggle(200);
-
-                // Toggle icon
-                var $icon = $(this).find('.fa-angle-down');
-                if ($icon.length) {
-                    $icon.toggleClass('fa-rotate-180');
+            // Re-check on window resize
+            $(window).on('resize', function () {
+                if (window.innerWidth >= 769) {
+                    $('#navbarCollapse').addClass('show').css({
+                        'display': 'flex',
+                        'visibility': 'visible',
+                        'opacity': '1'
+                    });
+                } else {
+                    $('#navbarCollapse').removeClass('show').css({
+                        'display': '',
+                        'visibility': '',
+                        'opacity': ''
+                    });
                 }
+            });
+
+            // Initialize Bootstrap tooltips for menu items
+            $('[data-toggle="tooltip"]').tooltip();
+
+            // Desktop dropdown on hover
+            if (window.innerWidth >= 769) {
+                $('.nav-item.dropdown').hover(
+                    function () {
+                        $(this).find('.dropdown-menu').first().stop(true, true).fadeIn(200);
+                    },
+                    function () {
+                        $(this).find('.dropdown-menu').first().stop(true, true).fadeOut(200);
+                    }
+                );
             }
+
+            // Mobile: Handle dropdown toggle click
+            $('.nav-item.dropdown > .nav-link').on('click', function (e) {
+                if (window.innerWidth < 769) {
+                    e.preventDefault();
+                    e.stopPropagation();
+
+                    var $dropdown = $(this).next('.dropdown-menu');
+                    var $parent = $(this).parent();
+
+                    // Close other dropdowns
+                    $('.nav-item.dropdown').not($parent).find('.dropdown-menu').slideUp(200);
+
+                    // Toggle current dropdown
+                    $dropdown.slideToggle(200);
+
+                    // Toggle icon
+                    var $icon = $(this).find('.fa-angle-down');
+                    if ($icon.length) {
+                        $icon.toggleClass('fa-rotate-180');
+                    }
+                }
+            });
+
+            // Handle submenu dropdown on mobile
+            $('.dropdown-submenu > .dropdown-item').on('click', function (e) {
+                if (window.innerWidth < 769) {
+                    e.preventDefault();
+                    e.stopPropagation();
+
+                    var $submenu = $(this).next('.dropdown-menu');
+
+                    // Close other submenus
+                    $('.dropdown-submenu').not($(this).parent()).find('.dropdown-menu').slideUp(200);
+
+                    // Toggle submenu
+                    $submenu.slideToggle(200);
+
+                    // Toggle arrow icon
+                    var $icon = $(this).find('.fa-angle-right');
+                    $icon.toggleClass('fa-angle-right fa-angle-down');
+                }
+            });
+
+            // Prevent dropdown from closing when clicking submenu items
+            $('.dropdown-menu').on('click', function (e) {
+                if ($(e.target).hasClass('dropdown-submenu') || $(e.target).closest('.dropdown-submenu').length) {
+                    e.stopPropagation();
+                }
+            });
+
+            // Close all dropdowns on mobile when clicking outside
+            $(document).on('click', function (e) {
+                if (!$(e.target).closest('.navbar').length) {
+                    $('.dropdown-menu').slideUp(200);
+                }
+            });
+
+            // Close mobile menu after clicking a link (not dropdown toggle)
+            $('.dropdown-item, .nav-link:not(.dropdown-toggle)').on('click', function () {
+                if (window.innerWidth < 769 && !$(this).hasClass('dropdown-toggle')) {
+                    $('#navbarCollapse').collapse('hide');
+                }
+            });
         });
-
-        // Handle submenu dropdown on mobile
-        $('.dropdown-submenu > .dropdown-item').on('click', function(e) {
-            if (window.innerWidth < 769) {
-                e.preventDefault();
-                e.stopPropagation();
-
-                var $submenu = $(this).next('.dropdown-menu');
-
-                // Close other submenus
-                $('.dropdown-submenu').not($(this).parent()).find('.dropdown-menu').slideUp(200);
-
-                // Toggle submenu
-                $submenu.slideToggle(200);
-
-                // Toggle arrow icon
-                var $icon = $(this).find('.fa-angle-right');
-                $icon.toggleClass('fa-angle-right fa-angle-down');
-            }
-        });
-
-        // Prevent dropdown from closing when clicking submenu items
-        $('.dropdown-menu').on('click', function(e) {
-            if ($(e.target).hasClass('dropdown-submenu') || $(e.target).closest('.dropdown-submenu').length) {
-                e.stopPropagation();
-            }
-        });
-
-        // Close all dropdowns on mobile when clicking outside
-        $(document).on('click', function(e) {
-            if (!$(e.target).closest('.navbar').length) {
-                $('.dropdown-menu').slideUp(200);
-            }
-        });
-
-        // Close mobile menu after clicking a link (not dropdown toggle)
-        $('.dropdown-item, .nav-link:not(.dropdown-toggle)').on('click', function() {
-            if (window.innerWidth < 769 && !$(this).hasClass('dropdown-toggle')) {
-                $('#navbarCollapse').collapse('hide');
-            }
-        });
-    });
-</script>
+    </script>
