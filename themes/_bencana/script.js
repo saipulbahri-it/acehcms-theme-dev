@@ -170,8 +170,8 @@ function menus() {
     var menus_data = CMS_Setting('menus');
     var list_menu = loadMenu(menus_data.header);
 
-    var menus = `<div class=" collapse navbar-collapse" id="navbarCollapse">
-    <ul class="navbar-nav">` + list_menu + `</ul></div>`;
+    var menus = `<div class="collapse navbar-collapse" id="navbarCollapse">
+    <ul class="navbar-nav mr-auto">` + list_menu + `</ul></div>`;
 
     return menus;
 }
@@ -180,6 +180,10 @@ function loadMenu(data) {
     let value = '';
     if (data) {
         data.forEach(function (item, index, array) {
+            // Check if menu has children for dropdown
+            const hasChildren = item.childs && item.childs.length > 0;
+            const liClass = hasChildren ? 'nav-item dropdown' : 'nav-item';
+
             if (typeof item.tipe != 'undefined') {
                 if (typeof item.target == 'undefined') {
                     item.target = '_self';
@@ -189,28 +193,88 @@ function loadMenu(data) {
                     item.deskripsi_menu = '';
                 }
 
+                // Base nav-link class with dropdown toggle if has children
+                const linkClass = hasChildren ? 'nav-link dropdown-toggle' : 'nav-link';
+                const dropdownAttr = hasChildren ? 'data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"' : '';
+
                 switch (item.tipe) {
                     case '1':
-                        value += '<li><a class="nav-link" href="' + item.url + '" target="' + item.target + '" data-toggle="tooltip" title="' + item.deskripsi_menu + '"><img src="' + item.icon + '" loading="lazy" class="img-circle" width="15px" style="margin-right:5px;">' + (item.judul).toUpperCase() + '</a>';
+                        value += `<li class="${liClass}">
+                            <a class="${linkClass}" href="${item.url}" target="${item.target}"
+                               data-toggle="${hasChildren ? 'dropdown' : 'tooltip'}"
+                               title="${item.deskripsi_menu}" ${dropdownAttr}>
+                                <img src="${item.icon}" loading="lazy" class="img-circle"
+                                     width="16px" style="margin-right:7px; vertical-align: middle;">
+                                <span class="menu-text">${item.judul.toUpperCase()}</span>
+                                ${hasChildren ? '<i class="fas fa-angle-down ml-1" style="font-size: 12px;"></i>' : ''}
+                            </a>`;
                         break;
                     case '2':
-                        value += '<li><a class="nav-link" href="' + item.url + '" target="' + item.target + '" data-toggle="tooltip" title="' + item.deskripsi_menu + '"><span style="width: 20px;" class ="' + item.icon + '"></span>' + (item.judul).toUpperCase() + '</a>';
+                        value += `<li class="${liClass}">
+                            <a class="${linkClass}" href="${item.url}" target="${item.target}"
+                               data-toggle="${hasChildren ? 'dropdown' : 'tooltip'}"
+                               title="${item.deskripsi_menu}" ${dropdownAttr}>
+                                <i class="${item.icon}" style="margin-right:7px; font-size: 14px;"></i>
+                                <span class="menu-text">${item.judul.toUpperCase()}</span>
+                                ${hasChildren ? '<i class="fas fa-angle-down ml-1" style="font-size: 12px;"></i>' : ''}
+                            </a>`;
                         break;
                     default:
-                        value += '<li><a class="nav-link" href="' + item.url + '" target="' + item.target + '" data-toggle="tooltip" title="' + item.deskripsi_menu + '">' + (item.judul).toUpperCase() + '</a>';
+                        value += `<li class="${liClass}">
+                            <a class="${linkClass}" href="${item.url}" target="${item.target}"
+                               data-toggle="${hasChildren ? 'dropdown' : 'tooltip'}"
+                               title="${item.deskripsi_menu}" ${dropdownAttr}>
+                                <span class="menu-text">${item.judul.toUpperCase()}</span>
+                                ${hasChildren ? '<i class="fas fa-angle-down ml-1" style="font-size: 12px;"></i>' : ''}
+                            </a>`;
                 }
             } else {
-                value += '<li><a class="nav-link" href="' + item.url + '">' + (item.judul).toUpperCase() + '</a>';
+                const linkClass = hasChildren ? 'nav-link dropdown-toggle' : 'nav-link';
+                const dropdownAttr = hasChildren ? 'data-toggle="dropdown" aria-haspopup="true" aria-expanded="false"' : '';
+
+                value += `<li class="${liClass}">
+                    <a class="${linkClass}" href="${item.url}" ${dropdownAttr}>
+                        <span class="menu-text">${item.judul.toUpperCase()}</span>
+                        ${hasChildren ? '<i class="fas fa-angle-down ml-1" style="font-size: 12px;"></i>' : ''}
+                    </a>`;
             }
 
-            if (item.childs.length > 0) {
-                value += '<ul>';
-                value += this.loadMenu(item.childs);
-                value += '</ul>';
+            if (hasChildren) {
+                value += '<div class="dropdown-menu dropdown-menu-modern">';
+                value += loadSubmenu(item.childs);
+                value += '</div>';
             }
             value += '</li>';
-
         })
+    }
+    return value;
+}
+
+function loadSubmenu(data) {
+    let value = '';
+    if (data) {
+        data.forEach(function (item, index) {
+            const hasGrandchildren = item.childs && item.childs.length > 0;
+
+            if (hasGrandchildren) {
+                value += `<div class="dropdown-submenu">
+                    <a class="dropdown-item dropdown-toggle" href="${item.url || '#'}">
+                        ${item.icon ? `<i class="${item.icon}" style="margin-right:8px; width:16px;"></i>` : ''}
+                        ${item.judul}
+                        <i class="fas fa-angle-right float-right mt-1"></i>
+                    </a>
+                    <div class="dropdown-menu">
+                        ${loadSubmenu(item.childs)}
+                    </div>
+                </div>`;
+            } else {
+                value += `<a class="dropdown-item" href="${item.url || '#'}"
+                            ${item.target ? `target="${item.target}"` : ''}>
+                    ${item.icon ? `<i class="${item.icon}" style="margin-right:8px; width:16px;"></i>` : ''}
+                    ${item.judul}
+                </a>`;
+            }
+        });
     }
     return value;
 }
