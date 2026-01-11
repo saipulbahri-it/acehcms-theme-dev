@@ -5,7 +5,7 @@ const cors = require('cors');
 const mockData = require('./mock-data');
 
 const app = express();
-const PORT = process.env.PORT || 3000;
+const PORT = process.env.PORT || 4000;
 const PRODUCTION_BASE_URL = process.env.PRODUCTION_BASE_URL || 'https://bencana.acehprov.go.id';
 
 // Helper function untuk preprocessing CMS tags

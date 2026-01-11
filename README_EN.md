@@ -384,7 +384,7 @@ document.head.append(script);
 
 ### Complete Documentation
 
-See [CLAUDE.md](CLAUDE.md) for complete technical documentation including:
+See [GUIDE.md](GUIDE.md) for complete technical documentation including:
 
 - System architecture
 - API reference

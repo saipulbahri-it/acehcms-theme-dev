@@ -384,7 +384,7 @@ document.head.append(script);
 
 ### Dokumentasi Lengkap
 
-Lihat [CLAUDE.md](CLAUDE.md) untuk dokumentasi teknis lengkap termasuk:
+Lihat [GUIDE.md](GUIDE.md) untuk dokumentasi teknis lengkap termasuk:
 
 - Arsitektur sistem
 - API reference
